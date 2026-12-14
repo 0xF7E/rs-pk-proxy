@@ -25,7 +25,41 @@
 
         <div id="results" role="listbox" aria-label="Printings" hidden></div>
       </div>
+      <button
+        id="advanced"
+        aria-controls="filters"
+        aria-expanded="false"
+        disabled
+      >
+        Advanced
+      </button>
       <button id="edit" disabled>Import decklist</button>
+      <form id="filters" hidden>
+        <div id="fields"></div>
+        <div class="line">
+          <label
+            ><input type="checkbox" name="legal" value="render" /> Renderable
+            only</label
+          >
+          <button type="button" id="syntax">Edit as query</button>
+          <button type="reset">Reset</button>
+          <button type="submit" id="show">Show results</button>
+        </div>
+        <details>
+          <summary>Search syntax</summary>
+          <p>
+            Combine filters with spaces, use OR for alternatives and - to
+            exclude.
+          </p>
+          <code>type:water (stage:basic OR stage:1) hp&gt;=80 -is:ex</code>
+          <code>ref:lunatone OR evolves:eevee</code>
+          <code>category:trainer is:supporter rarity:uncommon</code>
+          <code>move:"Energy Ball" resist:fighting</code>
+          <code>text:"draw a card" has:power legal:render</code>
+          <code>set:RS is:ex retreat&lt;=2 weak:lightning artist:arita</code>
+        </details>
+      </form>
+      <div id="advanced-results"></div>
     </header>
     <main>
       <aside>

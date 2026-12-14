@@ -10,6 +10,7 @@ from PIL import Image
 from proxy_calibration import InkTarget, damage_mark, ink_parts
 from proxy_photocraft import owner_prefix
 from web_crops import REVIEWED
+from web_search import search_index
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "web/public"
@@ -33,7 +34,9 @@ def stage():
     for folder in ("fonts", "dark", "layers"):
         shutil.copytree(PUBLIC / folder, SITE / folder)
     graphics = set()
+    facts = search_index()
     for card in cards:
+        card["facts"] = facts[card["id"]]
         if card.get("unsupported"):
             continue
         cid = card["id"]

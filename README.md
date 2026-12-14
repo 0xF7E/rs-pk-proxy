@@ -68,6 +68,23 @@ Of 1,683 supported printings, 1,654 use TCGdex. The 27 lettered and exclamation-
 
 Live scans can differ from hand-prepared desktop artwork, particularly the colours of Arcanine ex LM 83 and Dark Dragonite TRR 15. Use **Replace art** for a preferred illustration.
 
+### Advanced search
+
+Open **Advanced** to combine filters with the main search. Closing the panel suspends its filters until you reopen it. **Edit as query** moves the filters into the search bar. Typed queries work with the panel open or closed. Scroll for more results. A card is only selected when you click it or use the arrow keys and press Enter.
+
+| Query | Matches |
+|---|---|
+| `type:water stage:basic hp>=100 retreat<=3 is:ex` | Basic Water Pokémon ex with at least 100 HP and at most three retreat cost |
+| `(stage:1 OR stage:2) -is:ex legal:render` | Renderable Stage 1 and Stage 2 Pokémon excluding ex |
+| `category:trainer is:supporter` | Supporter cards |
+| `ref:lunatone` | Printings mentioning Lunatone in effect text |
+| `evolves:eevee` | Printings that evolve directly from Eevee |
+| `text:"draw a card" has:power` | Cards with a Poké-Power and that phrase in their effects |
+
+Other fields include `name`, `set`, `rarity`, `artist`, `weak`, `resist` and `move` (attack or ability name). Use `is:star` for Gold Stars. Numeric comparisons accept `:`, `=`, `<`, `<=`, `>` and `>=`. Use quotes for multiword values.
+
+The static index covers all 1,847 printings. References are inferred from explicit card names in attack, ability and rules text, excluding self-mentions and the ambiguous action “Switch”. Generic descriptions and alternate wording may be missed. Use `text:` for literal phrases.
+
 ### Frame audit
 
 A review of the 1,847 catalogue scans identified 27 Gold Stars with artwork crossing the frame, including Espeon and Umbreon from POP Series 5. Try `pop5-16` and `pop5-17`. The review used contact sheets and closer inspection of candidate edges. It found no clear additional crossings in the Pokémon ex or other Delta Species printings. Small details may be missed at thumbnail scale.
@@ -100,6 +117,7 @@ Regenerate the desktop references with `python3 scripts/proof.py` and `python3 s
 cd web
 node test.mjs
 node search.test.mjs
+node advanced.test.mjs
 node star.test.mjs
 node catalogue.test.mjs --all
 python3 compare.py

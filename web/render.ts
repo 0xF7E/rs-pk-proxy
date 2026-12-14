@@ -1,7 +1,9 @@
 import { cover, illustration, type Crop } from "./scans";
 import { printing } from "./printing";
 import { compose, type Dark } from "./dark";
+import type { Facts } from "./query";
 export type Card = {
+  facts: Facts;
   dark?: Dark;
   plan?: string;
   thumb?: string;

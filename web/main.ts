@@ -240,7 +240,7 @@ deckfile.onchange = async () => {
         "Could not read this file. Paste the list instead.";
   }
 };
-document.querySelector("form")!.onsubmit = (e) => {
+dialog.querySelector("form")!.onsubmit = (e) => {
   e.preventDefault();
   try {
     deck = clearing ? new Map() : parse(input.value, catalog, deck);
@@ -261,7 +261,7 @@ document.addEventListener("keydown", (event) => {
     event.key === "/" &&
     !event.metaKey &&
     !event.ctrlKey &&
-    document.activeElement !== el("search")
+    !document.activeElement?.matches("input, textarea, select")
   ) {
     event.preventDefault();
     el("search").focus();
@@ -322,8 +322,9 @@ button("zip").onclick = async () => {
 async function init() {
   catalog = await (await fetch("library/index.json")).json();
   search(catalog, (c) => {
-    window.scrollTo(0, 0);
     void select(c);
+    if (el("filters").hidden) window.scrollTo(0, 0);
+    else section.scrollIntoView({ block: "nearest" });
   });
   button("edit").disabled = false;
   try {

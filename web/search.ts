@@ -1,3 +1,5 @@
+import { filters } from "./filters";
+import { hasSyntax, query } from "./query";
 import type { Card } from "./render";
 
 const normalize = (value: string) =>
@@ -24,6 +26,7 @@ export function search(cards: Card[], choose: (card: Card) => void) {
       set: normalize(card.set + card.number),
     };
   });
+  const advanced = filters(cards, update, byName);
   let active = -1;
   let matches: Card[] = [];
   function close() {
@@ -34,16 +37,15 @@ export function search(cards: Card[], choose: (card: Card) => void) {
   }
   function pick(card: Card) {
     close();
-    box.value = "";
+    if (!advanced.open() && !hasSyntax(box.value)) box.value = "";
     box.blur();
     choose(card);
   }
-  function update() {
-    close();
+  function byName() {
     const q = normalize(
       box.value.replace(/^\s*\d+x?\s+(?=.+\s+\w+\s+\w+$)/i, ""),
     );
-    if (!q) return;
+    if (!q) return [];
     // Keep the separator in catalogue IDs. ex1-23 and ex12-3 are distinct.
     const raw = box.value.trim().toLowerCase();
     const direct = index.filter((row) => row.card.id.toLowerCase() === raw);
@@ -74,11 +76,42 @@ export function search(cards: Card[], choose: (card: Card) => void) {
                 row.set.includes(q)),
           ),
         ];
-    matches = sorted.slice(0, 60).map((r) => r.card);
+    return sorted.map((r) => r.card);
+  }
+
+  function update() {
+    close();
+    const raw = box.value.trim();
+    const extra = advanced.terms();
+    let message = "No matching printing";
+    try {
+      matches = !raw
+        ? cards
+        : hasSyntax(raw)
+          ? cards.filter(query(raw))
+          : byName();
+      if (extra) matches = matches.filter(query(extra));
+    } catch (error) {
+      matches = [];
+      message = (error as Error).message;
+    }
+    advanced.count(matches.length);
+    if (!raw && !extra && !advanced.open()) return;
     results.replaceChildren();
-    if (!matches.length)
-      results.innerHTML = '<span id="none">No matching printing</span>';
-    matches.forEach((card, i) => {
+    results.scrollTop = 0;
+    if (!matches.length) {
+      const empty = document.createElement("span");
+      empty.id = "none";
+      empty.textContent = message;
+      results.append(empty);
+    } else appendBatch();
+    results.hidden = false;
+    box.setAttribute("aria-expanded", "true");
+  }
+  function appendBatch() {
+    const start = results.childElementCount;
+    for (let i = start; i < Math.min(start + 60, matches.length); i++) {
+      const card = matches[i];
       const row = document.createElement("div");
       row.id = "match-" + i;
       row.setAttribute("role", "option");
@@ -104,10 +137,12 @@ export function search(cards: Card[], choose: (card: Card) => void) {
       row.append(name, code);
       if (!card.unsupported) row.onclick = () => pick(card);
       results.append(row);
-    });
-    results.hidden = false;
-    box.setAttribute("aria-expanded", "true");
+    }
   }
+  results.onscroll = () => {
+    if (results.scrollTop + results.clientHeight >= results.scrollHeight - 150)
+      appendBatch();
+  };
   box.disabled = false;
   box.oninput = update;
   box.onfocus = update;
@@ -133,6 +168,7 @@ export function search(cards: Card[], choose: (card: Card) => void) {
           : active <= 0
             ? matches.length - 1
             : active - 1;
+      while (active >= results.childElementCount) appendBatch();
       const row = results.children[active];
       row.setAttribute("aria-selected", "true");
       box.setAttribute("aria-activedescendant", row.id);
@@ -140,11 +176,16 @@ export function search(cards: Card[], choose: (card: Card) => void) {
     }
   };
   document.addEventListener("pointerdown", (e) => {
-    if (!(e.target as Element).closest(".finder")) close();
+    if (
+      !(e.target as Element).closest(
+        ".finder, #filters, #advanced-results, #advanced",
+      )
+    )
+      close();
   });
   box.onblur = () => {
     window.setTimeout(() => {
-      if (document.activeElement !== box) close();
+      if (!advanced.open() && document.activeElement !== box) close();
     }, 180);
   };
 }
