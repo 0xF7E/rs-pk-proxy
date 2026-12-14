@@ -1,0 +1,244 @@
+{
+  "_about": "Family corrections for the authored Font Guide Type layers. Each profile is applied to the copied native layer: font size x size, horizontal scale x horizontalScale, then a translation of offset template px. The anchor is the layer's authored alignment edge and its baseline (template y). Fitted by least squares from registered scan ink boxes in data/print-measurements.json. Leave-one-out error is the worst edge error when the printing is excluded from the fit. A profile may carry \"sets\": overrides keyed by set ID (for example ex7), merged over the base values. \"wordSpace\" adds that many template px to every space character, as tracking.",
+  "pokemonName": {
+    "guide": "Font Guide.psd",
+    "layer": [
+      "Top Section",
+      "Name"
+    ],
+    "font": [
+      "Gill Sans Condensed",
+      "Bold"
+    ],
+    "anchor": "left",
+    "baseline": 85,
+    "size": 0.9524,
+    "horizontalScale": 0.9847,
+    "offset": [
+      -2.93,
+      -1.71
+    ],
+    "fittedOn": [
+      "ex12-48",
+      "ex12-49",
+      "ex12-52",
+      "ex12-53",
+      "ex12-59",
+      "ex12-65",
+      "ex12-83",
+      "ex8-107"
+    ],
+    "leaveOneOutMaxError": 5.1,
+    "wordSpace": 2.0,
+    "sets": {
+      "ex7": {
+        "size": 0.9666,
+        "horizontalScale": 0.997,
+        "offset": [
+          -0.06,
+          1.72
+        ],
+        "fittedOn": [
+          "ex7-15",
+          "ex7-17",
+          "ex7-51",
+          "ex7-66",
+          "ex7-68"
+        ],
+        "leaveOneOutMaxError": 7.4,
+        "note": "Team Rocket Returns sets names about 1% larger than LM/DX and 2 px lower. Dark and regular TRR Pokémon share this profile. ex7-17, -51, -66 and -68 are scans outside the proof set."
+      }
+    }
+  },
+  "pokemonHP": {
+    "guide": "Font Guide.psd",
+    "layer": [
+      "Top Section",
+      "80 HP"
+    ],
+    "font": [
+      "Futura Hv BT",
+      "Heavy"
+    ],
+    "anchor": "right",
+    "baseline": 82,
+    "size": 1.0874,
+    "horizontalScale": 0.8572,
+    "offset": [
+      0.07,
+      1.64
+    ],
+    "fittedOn": [
+      "ex12-48",
+      "ex12-49",
+      "ex12-52",
+      "ex12-53",
+      "ex12-59",
+      "ex12-65",
+      "ex12-83",
+      "ex8-107"
+    ],
+    "leaveOneOutMaxError": 2.0,
+    "sets": {
+      "ex7": {
+        "size": 1.0804,
+        "horizontalScale": 0.928,
+        "offset": [
+          3.7,
+          4.3
+        ],
+        "fittedOn": [
+          "ex7-15",
+          "ex7-17",
+          "ex7-19",
+          "ex7-31",
+          "ex7-51",
+          "ex7-66",
+          "ex7-68"
+        ],
+        "leaveOneOutMaxError": 2.0,
+        "note": "Team Rocket Returns prints HP at a wider setting than LM/DX (0.93 against 0.86 of the guide's width) and about 3 px lower and 3 px right."
+      }
+    },
+    "note": "Refit on 2026-11-30 against scan boxes measured at half contrast (halfway between the local background and the ink). The earlier boxes counted only the dark core of each letter, so the HP came out about 9% too small on LM/DX and 6% on TRR."
+  },
+  "trainerName": {
+    "guide": "Trainer Font Guide.psd",
+    "layer": [
+      "Top Section",
+      "Name"
+    ],
+    "font": [
+      "Gill Sans Condensed",
+      "Bold"
+    ],
+    "anchor": "right",
+    "baseline": 143,
+    "size": 0.9605,
+    "horizontalScale": 0.9592,
+    "offset": [
+      -1.09,
+      1.81
+    ],
+    "fittedOn": [
+      "ex5-84",
+      "ex7-84",
+      "ex7-87",
+      "ex7-89",
+      "ex8-92",
+      "ex9-84"
+    ],
+    "leaveOneOutMaxError": 20.7,
+    "note": "Width and baseline differ by set. A printing with a measured titleInk fits horizontal scale and baseline to that box; the family values are the fallback.",
+    "wordSpace": 2.0
+  },
+  "fossilHP": {
+    "guide": "Trainer Font Guide.psd",
+    "layer": [
+      "Top Section",
+      "HP 40"
+    ],
+    "font": [
+      "Futura Hv BT",
+      "Heavy"
+    ],
+    "anchor": "right",
+    "baseline": 143.0,
+    "size": 1.0933,
+    "horizontalScale": 0.8596,
+    "edge": 665.9,
+    "offset": [
+      0,
+      0.1
+    ],
+    "gap": 19.2,
+    "fittedOn": [
+      "ex12-79"
+    ],
+    "checkedOn": [
+      "ex12-78",
+      "ex12-80",
+      "ex13-91"
+    ],
+    "note": "Fossil Trainers print 'HP 40' in Futura Heavy after a Gill Sans Condensed Bold name, as the guide's hidden HP 40 layer (FuturaStd-Heavy, 9 pt) shows. Size and width are fitted to the registered ex12-79 scan. On all four Fossil scans the HP's right edge is the Trainer name edge, the baselines match, the HP cap height is 0.91-0.94 of the name's, and the gap from the name to 'HP' is 16 scan px (19.2 template px)."
+  },
+  "trainerSubtype": {
+    "guide": "Trainer Master.psd",
+    "layer": [
+      "Supporter"
+    ],
+    "font": [
+      "Futura Bk BT",
+      "Book Italic"
+    ],
+    "anchor": "right",
+    "baseline": 83.2,
+    "size": 1.101,
+    "horizontalScale": 0.868,
+    "edge": 691,
+    "offset": [
+      0,
+      2.0
+    ],
+    "fittedOn": [
+      "ex7-84",
+      "ex7-87",
+      "ex8-92",
+      "ex9-84"
+    ],
+    "note": "PhotoCraft right-aligns on the width before horizontal scaling, so the authored 106% layer overflows its anchor by a text-dependent amount. The ink edge is therefore an absolute template x (median of registered scans), not an offset from the authored bounds. ex5-84 was excluded: its scan texture hides the cap line."
+  },
+  "ownerPrefix": {
+    "guide": "Font Guide.psd",
+    "layer": [
+      "Top Section",
+      "Trainer’s Name"
+    ],
+    "prefixes": [
+      "Rocket's"
+    ],
+    "caps": "all",
+    "size": 0.451,
+    "space": 0.0,
+    "fittedOn": [
+      "ex7-46",
+      "ex7-98",
+      "ex7-102"
+    ],
+    "note": "Team Rocket Returns prints ROCKET'S in all capitals of the guide's own face (GillSansStd-BoldCondensed) at 0.451 of the name size, on the name's baseline. The guide's hidden 'Trainer’s Name' layer authors a 41/50 pt mixed-case prefix; TRR sets it smaller. The name run then follows the pokemonName profile. 'space' is extra tracking in template px on the space after the prefix. Scans are outside the proof set."
+  },
+  "exMark": {
+    "gap": 11.8,
+    "centerY": 71.2,
+    "size": [
+      45.6,
+      22.3
+    ],
+    "fittedOn": [
+      "ex12-83",
+      "ex7-98",
+      "ex7-102"
+    ],
+    "sets": {
+      "ex12": {
+        "gap": 19.1,
+        "fittedOn": [
+          "ex12-83"
+        ]
+      }
+    },
+    "note": "Placement of the ex mark on a printing without a measured suffixInk. gap is template px from the name's ink right edge to the mark's ink left edge. Center and size agree within 1 px on LM and TRR; the gap does not (TRR 10.8-12.8, LM 19.1), so LM has an override. Other sets use the TRR gap until measured. The former default (center y 68) came from the unregistered resize."
+  },
+  "starMark": {
+    "gap": 21.4,
+    "centerY": 60.3,
+    "size": [
+      52.2,
+      31.7
+    ],
+    "fittedOn": [
+      "ex8-107"
+    ],
+    "note": "Placement of the Pokémon Star mark on a printing without a measured suffixInk. One sample only."
+  }
+}

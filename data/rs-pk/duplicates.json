@@ -1,0 +1,5964 @@
+{
+ "note": "Duplicate = same printed card name on more than one card. Cross-set groups are reprints/variants and matter for the 4-copy deck rule; within-set groups are distinct cards that share a name (e.g. Unown letters, Team Magma/Aqua variants).",
+ "totals": {
+  "uniqueNames": 875,
+  "sharedNameGroups": 420,
+  "cardsInSharedGroups": 1392,
+  "crossSetGroups": 390,
+  "crossSetCards": 1300,
+  "withinSetGroups": 30,
+  "withinSetCards": 92
+ },
+ "crossSet": [
+  {
+   "name": "Absol",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "ex4",
+    "ex12",
+    "ex13"
+   ],
+   "ids": [
+    "ex3-1",
+    "ex4-96",
+    "ex12-15",
+    "ex13-18"
+   ]
+  },
+  {
+   "name": "Aggron",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-1",
+    "ex12-2",
+    "ex16-1"
+   ]
+  },
+  {
+   "name": "Aggron ex",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex14"
+   ],
+   "ids": [
+    "ex2-95",
+    "ex14-89"
+   ]
+  },
+  {
+   "name": "Altaria",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-2",
+    "ex8-1",
+    "ex16-2"
+   ]
+  },
+  {
+   "name": "Anorith",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-27",
+    "ex2-28",
+    "ex12-29",
+    "ex16-26"
+   ]
+  },
+  {
+   "name": "Arcanine",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex6"
+   ],
+   "ids": [
+    "ex2-15",
+    "ex6-18"
+   ]
+  },
+  {
+   "name": "Armaldo",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-1",
+    "ex16-3"
+   ]
+  },
+  {
+   "name": "Armaldo ex",
+   "count": 2,
+   "sets": [
+    "ex12",
+    "pop1"
+   ],
+   "ids": [
+    "ex12-84",
+    "pop1-16"
+   ]
+  },
+  {
+   "name": "Aron",
+   "count": 8,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex12",
+    "ex13",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-25",
+    "ex1-49",
+    "ex1-50",
+    "ex2-56",
+    "ex12-48",
+    "ex13-58",
+    "ex14-44",
+    "ex16-42"
+   ]
+  },
+  {
+   "name": "Articuno ex",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "np"
+   ],
+   "ids": [
+    "ex6-114",
+    "np-32"
+   ]
+  },
+  {
+   "name": "Azumarill",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex7",
+    "ex11"
+   ],
+   "ids": [
+    "ex2-30",
+    "ex7-1",
+    "ex11-114"
+   ]
+  },
+  {
+   "name": "Azurill",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex11"
+   ],
+   "ids": [
+    "ex2-31",
+    "ex11-20"
+   ]
+  },
+  {
+   "name": "Bagon",
+   "count": 5,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-23",
+    "ex3-49",
+    "ex3-50",
+    "ex8-52",
+    "ex16-43"
+   ]
+  },
+  {
+   "name": "Bagon δ",
+   "count": 3,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-57",
+    "ex11-58",
+    "ex15-43"
+   ]
+  },
+  {
+   "name": "Balloon Berry",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex8"
+   ],
+   "ids": [
+    "ex3-82",
+    "ex8-84"
+   ]
+  },
+  {
+   "name": "Baltoy",
+   "count": 7,
+   "sets": [
+    "ex2",
+    "ex5",
+    "ex8",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-32",
+    "ex5-52",
+    "ex5-53",
+    "ex8-53",
+    "ex9-43",
+    "ex13-59",
+    "ex16-44"
+   ]
+  },
+  {
+   "name": "Banette",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-1",
+    "ex14-1",
+    "ex16-4"
+   ]
+  },
+  {
+   "name": "Barboach",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex13"
+   ],
+   "ids": [
+    "ex3-51",
+    "ex8-54",
+    "ex13-60"
+   ]
+  },
+  {
+   "name": "Battle Frontier",
+   "count": 2,
+   "sets": [
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex9-75",
+    "ex16-71"
+   ]
+  },
+  {
+   "name": "Beautifly",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex8",
+    "pop1"
+   ],
+   "ids": [
+    "ex1-2",
+    "ex8-2",
+    "pop1-6"
+   ]
+  },
+  {
+   "name": "Beldum",
+   "count": 6,
+   "sets": [
+    "ex5",
+    "ex8",
+    "ex16",
+    "np"
+   ],
+   "ids": [
+    "ex5-28",
+    "ex5-29",
+    "ex5-54",
+    "ex8-55",
+    "ex16-45",
+    "np-22"
+   ]
+  },
+  {
+   "name": "Bellossom",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex10"
+   ],
+   "ids": [
+    "ex5-16",
+    "ex10-3"
+   ]
+  },
+  {
+   "name": "Bellsprout",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex12"
+   ],
+   "ids": [
+    "ex6-53",
+    "ex12-49"
+   ]
+  },
+  {
+   "name": "Bill's Maintenance",
+   "count": 3,
+   "sets": [
+    "ex6",
+    "ex14",
+    "pop5"
+   ],
+   "ids": [
+    "ex6-87",
+    "ex14-71",
+    "pop5-6"
+   ]
+  },
+  {
+   "name": "Blastoise",
+   "count": 2,
+   "sets": [
+    "ex14",
+    "pop3"
+   ],
+   "ids": [
+    "ex14-14",
+    "pop3-1"
+   ]
+  },
+  {
+   "name": "Blaziken",
+   "count": 6,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex13",
+    "ex16",
+    "pop1"
+   ],
+   "ids": [
+    "ex1-3",
+    "ex1-15",
+    "ex9-1",
+    "ex13-20",
+    "ex16-5",
+    "pop1-1"
+   ]
+  },
+  {
+   "name": "Blaziken ex",
+   "count": 2,
+   "sets": [
+    "ex4",
+    "ex14"
+   ],
+   "ids": [
+    "ex4-89",
+    "ex14-90"
+   ]
+  },
+  {
+   "name": "Boost Energy",
+   "count": 4,
+   "sets": [
+    "ex8",
+    "ex10",
+    "ex15",
+    "pop5"
+   ],
+   "ids": [
+    "ex8-93",
+    "ex10-98",
+    "ex15-87",
+    "pop5-8"
+   ]
+  },
+  {
+   "name": "Breloom",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex8",
+    "ex9"
+   ],
+   "ids": [
+    "ex1-16",
+    "ex2-33",
+    "ex8-3",
+    "ex9-22"
+   ]
+  },
+  {
+   "name": "Buffer Piece",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex15"
+   ],
+   "ids": [
+    "ex3-83",
+    "ex15-72"
+   ]
+  },
+  {
+   "name": "Bulbasaur",
+   "count": 6,
+   "sets": [
+    "ex4",
+    "ex6",
+    "ex14",
+    "pop2"
+   ],
+   "ids": [
+    "ex4-39",
+    "ex6-54",
+    "ex6-55",
+    "ex14-45",
+    "ex14-46",
+    "pop2-12"
+   ]
+  },
+  {
+   "name": "Cacnea",
+   "count": 6,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex14",
+    "ex16",
+    "pop2"
+   ],
+   "ids": [
+    "ex2-57",
+    "ex2-58",
+    "ex9-44",
+    "ex14-47",
+    "ex16-46",
+    "pop2-13"
+   ]
+  },
+  {
+   "name": "Cacturne",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-2",
+    "ex16-27"
+   ]
+  },
+  {
+   "name": "Camerupt",
+   "count": 6,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex8",
+    "ex9",
+    "ex13",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-4",
+    "ex3-24",
+    "ex8-4",
+    "ex9-23",
+    "ex13-36",
+    "ex14-3"
+   ]
+  },
+  {
+   "name": "Carvanha",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-51",
+    "ex8-56",
+    "ex16-47"
+   ]
+  },
+  {
+   "name": "Cascoon",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex12"
+   ],
+   "ids": [
+    "ex1-26",
+    "ex12-30"
+   ]
+  },
+  {
+   "name": "Castform",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex11"
+   ],
+   "ids": [
+    "ex5-30",
+    "ex11-34"
+   ]
+  },
+  {
+   "name": "Celebi ex",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "pop2"
+   ],
+   "ids": [
+    "ex10-117",
+    "pop2-17"
+   ]
+  },
+  {
+   "name": "Celio's Network",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex6-88",
+    "ex14-73"
+   ]
+  },
+  {
+   "name": "Chansey",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex6-19",
+    "ex10-20"
+   ]
+  },
+  {
+   "name": "Charizard",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-100",
+    "ex16-6"
+   ]
+  },
+  {
+   "name": "Charmander",
+   "count": 6,
+   "sets": [
+    "ex3",
+    "ex6",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-98",
+    "ex6-57",
+    "ex6-58",
+    "ex6-113",
+    "ex14-48",
+    "ex16-48"
+   ]
+  },
+  {
+   "name": "Charmander δ",
+   "count": 2,
+   "sets": [
+    "ex14",
+    "pop5"
+   ],
+   "ids": [
+    "ex14-49",
+    "pop5-10"
+   ]
+  },
+  {
+   "name": "Charmeleon",
+   "count": 5,
+   "sets": [
+    "ex3",
+    "ex6",
+    "ex7",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-99",
+    "ex6-31",
+    "ex7-110",
+    "ex14-29",
+    "ex16-28"
+   ]
+  },
+  {
+   "name": "Charmeleon δ",
+   "count": 2,
+   "sets": [
+    "ex14",
+    "pop5"
+   ],
+   "ids": [
+    "ex14-30",
+    "pop5-5"
+   ]
+  },
+  {
+   "name": "Chikorita",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex10"
+   ],
+   "ids": [
+    "ex5-55",
+    "ex10-51"
+   ]
+  },
+  {
+   "name": "Chimecho",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "np"
+   ],
+   "ids": [
+    "ex5-17",
+    "ex9-12",
+    "np-24"
+   ]
+  },
+  {
+   "name": "Chimecho δ",
+   "count": 2,
+   "sets": [
+    "ex13",
+    "pop4"
+   ],
+   "ids": [
+    "ex13-37",
+    "pop4-1"
+   ]
+  },
+  {
+   "name": "Chinchou",
+   "count": 5,
+   "sets": [
+    "ex5",
+    "ex10",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-56",
+    "ex5-57",
+    "ex10-52",
+    "ex12-50",
+    "ex16-49"
+   ]
+  },
+  {
+   "name": "Clamperl",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-58",
+    "ex12-51"
+   ]
+  },
+  {
+   "name": "Claw Fossil",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-90",
+    "ex12-78",
+    "ex13-91",
+    "ex16-84"
+   ]
+  },
+  {
+   "name": "Claydol",
+   "count": 5,
+   "sets": [
+    "ex5",
+    "ex8",
+    "ex9",
+    "ex13"
+   ],
+   "ids": [
+    "ex5-2",
+    "ex5-31",
+    "ex8-5",
+    "ex9-24",
+    "ex13-38"
+   ]
+  },
+  {
+   "name": "Clefairy",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex6-59",
+    "ex10-53"
+   ]
+  },
+  {
+   "name": "Combusken",
+   "count": 11,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex9",
+    "ex13",
+    "ex14",
+    "ex16",
+    "pop3",
+    "pop4",
+    "np"
+   ],
+   "ids": [
+    "ex1-27",
+    "ex1-28",
+    "ex3-25",
+    "ex9-25",
+    "ex13-39",
+    "ex14-16",
+    "ex14-31",
+    "ex16-29",
+    "pop3-7",
+    "pop4-6",
+    "np-9"
+   ]
+  },
+  {
+   "name": "Copycat",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex15"
+   ],
+   "ids": [
+    "ex7-83",
+    "ex15-73"
+   ]
+  },
+  {
+   "name": "Corphish",
+   "count": 6,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex13"
+   ],
+   "ids": [
+    "ex3-52",
+    "ex3-53",
+    "ex3-54",
+    "ex8-57",
+    "ex13-62",
+    "ex13-63"
+   ]
+  },
+  {
+   "name": "Corsola",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex10"
+   ],
+   "ids": [
+    "ex5-32",
+    "ex10-37"
+   ]
+  },
+  {
+   "name": "Cradily",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-3",
+    "ex12-3",
+    "ex16-7"
+   ]
+  },
+  {
+   "name": "Crawdaunt",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex8"
+   ],
+   "ids": [
+    "ex3-3",
+    "ex3-13",
+    "ex8-6"
+   ]
+  },
+  {
+   "name": "Crystal Shard",
+   "count": 2,
+   "sets": [
+    "ex8",
+    "ex14"
+   ],
+   "ids": [
+    "ex8-85",
+    "ex14-76"
+   ]
+  },
+  {
+   "name": "Cubone",
+   "count": 4,
+   "sets": [
+    "ex4",
+    "ex6",
+    "ex7",
+    "ex11"
+   ],
+   "ids": [
+    "ex4-40",
+    "ex6-60",
+    "ex7-51",
+    "ex11-60"
+   ]
+  },
+  {
+   "name": "Cyclone Energy",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "ex16"
+   ],
+   "ids": [
+    "ex10-99",
+    "ex16-90"
+   ]
+  },
+  {
+   "name": "Cyndaquil",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex5",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-59",
+    "ex5-59",
+    "ex10-54"
+   ]
+  },
+  {
+   "name": "Dark Metal Energy",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex13"
+   ],
+   "ids": [
+    "ex7-94",
+    "ex13-97"
+   ]
+  },
+  {
+   "name": "Darkness Energy",
+   "count": 6,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex10",
+    "ex11",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-93",
+    "ex9-86",
+    "ex10-96",
+    "ex11-103",
+    "ex13-94",
+    "ex16-87"
+   ]
+  },
+  {
+   "name": "Delcatty",
+   "count": 5,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-5",
+    "ex1-29",
+    "ex2-34",
+    "ex12-4",
+    "ex16-8"
+   ]
+  },
+  {
+   "name": "Deoxys",
+   "count": 4,
+   "sets": [
+    "ex8",
+    "ex9"
+   ],
+   "ids": [
+    "ex8-16",
+    "ex8-17",
+    "ex8-18",
+    "ex9-2"
+   ]
+  },
+  {
+   "name": "Deoxys ex",
+   "count": 5,
+   "sets": [
+    "ex8",
+    "ex9",
+    "pop4"
+   ],
+   "ids": [
+    "ex8-97",
+    "ex8-98",
+    "ex8-99",
+    "ex9-93",
+    "pop4-17"
+   ]
+  },
+  {
+   "name": "Deoxys δ",
+   "count": 5,
+   "sets": [
+    "ex13",
+    "pop4"
+   ],
+   "ids": [
+    "ex13-3",
+    "ex13-4",
+    "ex13-5",
+    "ex13-6",
+    "pop4-2"
+   ]
+  },
+  {
+   "name": "Diglett",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex6-61",
+    "ex14-50"
+   ]
+  },
+  {
+   "name": "Ditto",
+   "count": 12,
+   "sets": [
+    "ex6",
+    "ex11",
+    "pop3"
+   ],
+   "ids": [
+    "ex6-4",
+    "ex11-35",
+    "ex11-36",
+    "ex11-37",
+    "ex11-38",
+    "ex11-39",
+    "ex11-40",
+    "ex11-61",
+    "ex11-62",
+    "ex11-63",
+    "ex11-64",
+    "pop3-12"
+   ]
+  },
+  {
+   "name": "Dodrio",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex6",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-33",
+    "ex6-21",
+    "ex9-26"
+   ]
+  },
+  {
+   "name": "Doduo",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex6",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-60",
+    "ex6-62",
+    "ex9-45"
+   ]
+  },
+  {
+   "name": "Donphan",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex13",
+    "pop3"
+   ],
+   "ids": [
+    "ex1-17",
+    "ex8-30",
+    "ex13-40",
+    "pop3-8"
+   ]
+  },
+  {
+   "name": "Double Full Heal",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex14"
+   ],
+   "ids": [
+    "ex2-86",
+    "ex9-76",
+    "ex14-77"
+   ]
+  },
+  {
+   "name": "Double Rainbow Energy",
+   "count": 4,
+   "sets": [
+    "ex4",
+    "ex9",
+    "ex14",
+    "pop5"
+   ],
+   "ids": [
+    "ex4-88",
+    "ex9-87",
+    "ex14-88",
+    "pop5-4"
+   ]
+  },
+  {
+   "name": "Dragonair δ",
+   "count": 3,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-41",
+    "ex11-42",
+    "ex15-28"
+   ]
+  },
+  {
+   "name": "Dratini",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex7"
+   ],
+   "ids": [
+    "ex3-26",
+    "ex7-52",
+    "ex7-53"
+   ]
+  },
+  {
+   "name": "Dratini δ",
+   "count": 3,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-65",
+    "ex11-66",
+    "ex15-46"
+   ]
+  },
+  {
+   "name": "Drowzee",
+   "count": 3,
+   "sets": [
+    "ex6",
+    "ex7",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-32",
+    "ex7-54",
+    "ex11-67"
+   ]
+  },
+  {
+   "name": "Dual Ball",
+   "count": 3,
+   "sets": [
+    "ex4",
+    "ex11",
+    "ex14"
+   ],
+   "ids": [
+    "ex4-72",
+    "ex11-89",
+    "ex14-78"
+   ]
+  },
+  {
+   "name": "Dugtrio",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex6-22",
+    "ex14-5"
+   ]
+  },
+  {
+   "name": "Dunsparce",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex12"
+   ],
+   "ids": [
+    "ex2-60",
+    "ex12-31"
+   ]
+  },
+  {
+   "name": "Dusclops",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-4",
+    "ex8-7",
+    "ex14-17",
+    "ex16-14"
+   ]
+  },
+  {
+   "name": "Duskull",
+   "count": 6,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex9",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-61",
+    "ex2-62",
+    "ex8-58",
+    "ex9-46",
+    "ex14-51",
+    "ex16-50"
+   ]
+  },
+  {
+   "name": "Eevee",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex10",
+    "ex11",
+    "pop3"
+   ],
+   "ids": [
+    "ex2-63",
+    "ex10-55",
+    "ex11-69",
+    "pop3-13"
+   ]
+  },
+  {
+   "name": "Ekans",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex7"
+   ],
+   "ids": [
+    "ex2-64",
+    "ex7-55"
+   ]
+  },
+  {
+   "name": "Electabuzz",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-35",
+    "ex10-22"
+   ]
+  },
+  {
+   "name": "Electrike",
+   "count": 9,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex9",
+    "ex13",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-30",
+    "ex1-52",
+    "ex1-53",
+    "ex8-59",
+    "ex8-60",
+    "ex9-47",
+    "ex9-48",
+    "ex13-64",
+    "ex14-52"
+   ]
+  },
+  {
+   "name": "Electrode",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-5",
+    "ex9-27",
+    "ex12-32"
+   ]
+  },
+  {
+   "name": "Elekid",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-36",
+    "ex10-23"
+   ]
+  },
+  {
+   "name": "Energy Recycle System",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex10",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-84",
+    "ex10-81",
+    "ex16-73"
+   ]
+  },
+  {
+   "name": "Energy Removal 2",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex6",
+    "ex10",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-80",
+    "ex6-89",
+    "ex10-82",
+    "ex16-74"
+   ]
+  },
+  {
+   "name": "Energy Search",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex10",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-90",
+    "ex10-94",
+    "ex14-86"
+   ]
+  },
+  {
+   "name": "Energy Switch",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex6",
+    "ex10",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-82",
+    "ex6-90",
+    "ex10-84",
+    "ex16-75"
+   ]
+  },
+  {
+   "name": "Exploud",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-6",
+    "ex9-3"
+   ]
+  },
+  {
+   "name": "Farfetch'd",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex9"
+   ],
+   "ids": [
+    "ex6-23",
+    "ex9-107"
+   ]
+  },
+  {
+   "name": "Fearow",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex6"
+   ],
+   "ids": [
+    "ex2-37",
+    "ex6-24"
+   ]
+  },
+  {
+   "name": "Feebas",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-61",
+    "ex9-49",
+    "ex9-50"
+   ]
+  },
+  {
+   "name": "Fighting Energy",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-105",
+    "ex9-106",
+    "ex13-110",
+    "ex16-108"
+   ]
+  },
+  {
+   "name": "Fire Energy",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-108",
+    "ex9-102",
+    "ex13-106",
+    "ex16-104"
+   ]
+  },
+  {
+   "name": "Flaaffy",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex10"
+   ],
+   "ids": [
+    "ex3-27",
+    "ex10-56"
+   ]
+  },
+  {
+   "name": "Flareon",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex10",
+    "pop3"
+   ],
+   "ids": [
+    "ex2-5",
+    "ex10-5",
+    "pop3-2"
+   ]
+  },
+  {
+   "name": "Flygon",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "pop4",
+    "np"
+   ],
+   "ids": [
+    "ex3-4",
+    "ex3-15",
+    "pop4-3",
+    "np-25"
+   ]
+  },
+  {
+   "name": "Flygon ex",
+   "count": 2,
+   "sets": [
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex12-87",
+    "ex16-94"
+   ]
+  },
+  {
+   "name": "Forretress",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex10",
+    "pop3"
+   ],
+   "ids": [
+    "ex3-28",
+    "ex10-6",
+    "pop3-9"
+   ]
+  },
+  {
+   "name": "Furret",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex12"
+   ],
+   "ids": [
+    "ex7-22",
+    "ex12-33"
+   ]
+  },
+  {
+   "name": "Gardevoir",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-7",
+    "ex9-4",
+    "ex16-9"
+   ]
+  },
+  {
+   "name": "Gastly",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex12"
+   ],
+   "ids": [
+    "ex6-63",
+    "ex12-52"
+   ]
+  },
+  {
+   "name": "Geodude",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex12"
+   ],
+   "ids": [
+    "ex3-55",
+    "ex3-56",
+    "ex12-53"
+   ]
+  },
+  {
+   "name": "Girafarig",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex12"
+   ],
+   "ids": [
+    "ex3-16",
+    "ex12-16"
+   ]
+  },
+  {
+   "name": "Glalie",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-34",
+    "ex9-13",
+    "ex16-30"
+   ]
+  },
+  {
+   "name": "Gloom",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex10"
+   ],
+   "ids": [
+    "ex5-35",
+    "ex10-58"
+   ]
+  },
+  {
+   "name": "Golbat",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex8",
+    "ex11"
+   ],
+   "ids": [
+    "ex5-36",
+    "ex8-31",
+    "ex11-43"
+   ]
+  },
+  {
+   "name": "Goldeen",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex8"
+   ],
+   "ids": [
+    "ex1-55",
+    "ex8-61"
+   ]
+  },
+  {
+   "name": "Golem",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex12"
+   ],
+   "ids": [
+    "ex3-5",
+    "ex12-6"
+   ]
+  },
+  {
+   "name": "Gorebyss",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-18",
+    "ex12-17"
+   ]
+  },
+  {
+   "name": "Grass Energy",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-104",
+    "ex9-101",
+    "ex13-105",
+    "ex16-103"
+   ]
+  },
+  {
+   "name": "Graveler",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex12"
+   ],
+   "ids": [
+    "ex3-29",
+    "ex3-30",
+    "ex12-34"
+   ]
+  },
+  {
+   "name": "Great Ball",
+   "count": 3,
+   "sets": [
+    "ex6",
+    "ex11",
+    "ex16"
+   ],
+   "ids": [
+    "ex6-92",
+    "ex11-90",
+    "ex16-77"
+   ]
+  },
+  {
+   "name": "Grimer",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex7",
+    "ex12"
+   ],
+   "ids": [
+    "ex3-57",
+    "ex7-56",
+    "ex12-54"
+   ]
+  },
+  {
+   "name": "Groudon",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-102",
+    "ex9-5",
+    "ex9-14"
+   ]
+  },
+  {
+   "name": "Groudon ex",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex14",
+    "np"
+   ],
+   "ids": [
+    "ex5-93",
+    "ex14-93",
+    "np-2",
+    "np-38"
+   ]
+  },
+  {
+   "name": "Grovyle",
+   "count": 7,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex9",
+    "ex14",
+    "pop4",
+    "np"
+   ],
+   "ids": [
+    "ex1-31",
+    "ex1-32",
+    "ex3-31",
+    "ex9-28",
+    "ex14-32",
+    "pop4-7",
+    "np-4"
+   ]
+  },
+  {
+   "name": "Growlithe",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex6",
+    "ex12"
+   ],
+   "ids": [
+    "ex2-65",
+    "ex6-64",
+    "ex12-55"
+   ]
+  },
+  {
+   "name": "Grumpig",
+   "count": 5,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex9",
+    "ex14"
+   ],
+   "ids": [
+    "ex3-6",
+    "ex8-32",
+    "ex9-29",
+    "ex9-30",
+    "ex14-20"
+   ]
+  },
+  {
+   "name": "Gulpin",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex14"
+   ],
+   "ids": [
+    "ex5-62",
+    "ex9-51",
+    "ex14-33"
+   ]
+  },
+  {
+   "name": "Gyarados",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex8"
+   ],
+   "ids": [
+    "ex3-32",
+    "ex8-8"
+   ]
+  },
+  {
+   "name": "Hariyama",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex11"
+   ],
+   "ids": [
+    "ex1-8",
+    "ex1-33",
+    "ex9-31",
+    "ex11-44"
+   ]
+  },
+  {
+   "name": "Haunter",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex12"
+   ],
+   "ids": [
+    "ex6-34",
+    "ex12-35"
+   ]
+  },
+  {
+   "name": "Heal Energy",
+   "count": 2,
+   "sets": [
+    "ex8",
+    "pop4"
+   ],
+   "ids": [
+    "ex8-94",
+    "pop4-8"
+   ]
+  },
+  {
+   "name": "Heracross",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex7"
+   ],
+   "ids": [
+    "ex5-7",
+    "ex7-43"
+   ]
+  },
+  {
+   "name": "High Pressure System",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "pop3"
+   ],
+   "ids": [
+    "ex3-85",
+    "pop3-10"
+   ]
+  },
+  {
+   "name": "Ho-Oh",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "pop5"
+   ],
+   "ids": [
+    "ex10-27",
+    "pop5-1"
+   ]
+  },
+  {
+   "name": "Ho-Oh ex",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "pop3"
+   ],
+   "ids": [
+    "ex10-104",
+    "pop3-17"
+   ]
+  },
+  {
+   "name": "Holon Energy FF",
+   "count": 2,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-104",
+    "ex15-84"
+   ]
+  },
+  {
+   "name": "Holon Energy GL",
+   "count": 2,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-105",
+    "ex15-85"
+   ]
+  },
+  {
+   "name": "Holon Energy WP",
+   "count": 2,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-106",
+    "ex15-86"
+   ]
+  },
+  {
+   "name": "Holon Mentor",
+   "count": 2,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-93",
+    "ex15-75"
+   ]
+  },
+  {
+   "name": "Horsea",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex7"
+   ],
+   "ids": [
+    "ex3-33",
+    "ex3-58",
+    "ex7-58"
+   ]
+  },
+  {
+   "name": "Horsea δ",
+   "count": 3,
+   "sets": [
+    "ex13",
+    "ex15"
+   ],
+   "ids": [
+    "ex13-66",
+    "ex15-31",
+    "ex15-50"
+   ]
+  },
+  {
+   "name": "Houndoom",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex10"
+   ],
+   "ids": [
+    "ex3-34",
+    "ex10-7"
+   ]
+  },
+  {
+   "name": "Houndour",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex3-59",
+    "ex7-59",
+    "ex7-60",
+    "ex10-60"
+   ]
+  },
+  {
+   "name": "Huntail",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-19",
+    "ex12-18"
+   ]
+  },
+  {
+   "name": "Hypno",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-25",
+    "ex11-23"
+   ]
+  },
+  {
+   "name": "Igglybuff",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex14"
+   ],
+   "ids": [
+    "ex5-37",
+    "ex14-21"
+   ]
+  },
+  {
+   "name": "Illumise",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex11"
+   ],
+   "ids": [
+    "ex2-38",
+    "ex9-32",
+    "ex11-45"
+   ]
+  },
+  {
+   "name": "Ivysaur",
+   "count": 5,
+   "sets": [
+    "ex6",
+    "ex14",
+    "pop2",
+    "pop3"
+   ],
+   "ids": [
+    "ex6-35",
+    "ex14-34",
+    "ex14-35",
+    "pop2-7",
+    "pop3-14"
+   ]
+  },
+  {
+   "name": "Jigglypuff",
+   "count": 4,
+   "sets": [
+    "ex4",
+    "ex5",
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex4-41",
+    "ex5-63",
+    "ex6-65",
+    "ex14-53"
+   ]
+  },
+  {
+   "name": "Jirachi",
+   "count": 4,
+   "sets": [
+    "ex4",
+    "ex5",
+    "ex8",
+    "np"
+   ],
+   "ids": [
+    "ex4-97",
+    "ex5-8",
+    "ex8-9",
+    "np-21"
+   ]
+  },
+  {
+   "name": "Jolteon",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex10",
+    "pop3"
+   ],
+   "ids": [
+    "ex2-6",
+    "ex10-8",
+    "pop3-3"
+   ]
+  },
+  {
+   "name": "Kabuto",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-39",
+    "ex12-36",
+    "ex16-51"
+   ]
+  },
+  {
+   "name": "Kabutops",
+   "count": 2,
+   "sets": [
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex12-7",
+    "ex16-10"
+   ]
+  },
+  {
+   "name": "Kakuna",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-36",
+    "ex11-46"
+   ]
+  },
+  {
+   "name": "Kecleon",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex12"
+   ],
+   "ids": [
+    "ex2-18",
+    "ex12-37"
+   ]
+  },
+  {
+   "name": "Kirlia",
+   "count": 7,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex9",
+    "ex11",
+    "ex15",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-34",
+    "ex1-35",
+    "ex2-40",
+    "ex9-33",
+    "ex11-47",
+    "ex15-32",
+    "ex16-31"
+   ]
+  },
+  {
+   "name": "Koffing",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex7",
+    "ex8",
+    "ex11"
+   ],
+   "ids": [
+    "ex1-54",
+    "ex7-61",
+    "ex8-62",
+    "ex11-72"
+   ]
+  },
+  {
+   "name": "Krabby",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex6-66",
+    "ex14-54"
+   ]
+  },
+  {
+   "name": "Kyogre ex",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex14",
+    "np"
+   ],
+   "ids": [
+    "ex5-94",
+    "ex14-95",
+    "np-1",
+    "np-37"
+   ]
+  },
+  {
+   "name": "Lady Outing",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex8"
+   ],
+   "ids": [
+    "ex1-83",
+    "ex8-87"
+   ]
+  },
+  {
+   "name": "Lairon",
+   "count": 7,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex12",
+    "ex13",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-36",
+    "ex1-37",
+    "ex2-41",
+    "ex12-38",
+    "ex13-45",
+    "ex14-36",
+    "ex16-32"
+   ]
+  },
+  {
+   "name": "Lanette's Net Search",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex9"
+   ],
+   "ids": [
+    "ex2-87",
+    "ex9-77"
+   ]
+  },
+  {
+   "name": "Lanturn",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex10",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-38",
+    "ex10-40",
+    "ex12-19",
+    "ex16-15"
+   ]
+  },
+  {
+   "name": "Larvitar",
+   "count": 6,
+   "sets": [
+    "ex7",
+    "ex9",
+    "ex10",
+    "ex15",
+    "pop1"
+   ],
+   "ids": [
+    "ex7-62",
+    "ex7-63",
+    "ex9-52",
+    "ex10-61",
+    "ex15-51",
+    "pop1-11"
+   ]
+  },
+  {
+   "name": "Larvitar δ",
+   "count": 2,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-73",
+    "ex15-52"
+   ]
+  },
+  {
+   "name": "Latias δ",
+   "count": 3,
+   "sets": [
+    "ex11",
+    "ex13"
+   ],
+   "ids": [
+    "ex11-8",
+    "ex13-11",
+    "ex13-21"
+   ]
+  },
+  {
+   "name": "Latios δ",
+   "count": 3,
+   "sets": [
+    "ex11",
+    "ex13"
+   ],
+   "ids": [
+    "ex11-9",
+    "ex13-12",
+    "ex13-22"
+   ]
+  },
+  {
+   "name": "Life Herb",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex6"
+   ],
+   "ids": [
+    "ex5-90",
+    "ex6-93"
+   ]
+  },
+  {
+   "name": "Lightning Energy",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-109",
+    "ex9-104",
+    "ex13-108",
+    "ex16-106"
+   ]
+  },
+  {
+   "name": "Lileep",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-42",
+    "ex2-43",
+    "ex12-56",
+    "ex16-52"
+   ]
+  },
+  {
+   "name": "Linoone",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex9"
+   ],
+   "ids": [
+    "ex1-38",
+    "ex2-44",
+    "ex9-34"
+   ]
+  },
+  {
+   "name": "Lombre",
+   "count": 5,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex14"
+   ],
+   "ids": [
+    "ex2-45",
+    "ex2-46",
+    "ex8-33",
+    "ex8-34",
+    "ex14-37"
+   ]
+  },
+  {
+   "name": "Lotad",
+   "count": 5,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex14"
+   ],
+   "ids": [
+    "ex2-66",
+    "ex2-67",
+    "ex8-35",
+    "ex8-63",
+    "ex14-55"
+   ]
+  },
+  {
+   "name": "Loudred",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex14"
+   ],
+   "ids": [
+    "ex5-39",
+    "ex9-35",
+    "ex14-23"
+   ]
+  },
+  {
+   "name": "Low Pressure System",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "pop3"
+   ],
+   "ids": [
+    "ex3-86",
+    "pop3-11"
+   ]
+  },
+  {
+   "name": "Ludicolo",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex8",
+    "np"
+   ],
+   "ids": [
+    "ex2-7",
+    "ex8-10",
+    "ex8-19",
+    "np-20"
+   ]
+  },
+  {
+   "name": "Lugia",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "pop5"
+   ],
+   "ids": [
+    "ex10-29",
+    "pop5-2"
+   ]
+  },
+  {
+   "name": "Lum Berry",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex9"
+   ],
+   "ids": [
+    "ex1-84",
+    "ex9-78"
+   ]
+  },
+  {
+   "name": "Lunatone",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex12"
+   ],
+   "ids": [
+    "ex2-8",
+    "ex8-36",
+    "ex12-20"
+   ]
+  },
+  {
+   "name": "Luvdisc",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex14",
+    "pop2"
+   ],
+   "ids": [
+    "ex5-40",
+    "ex9-53",
+    "ex14-7",
+    "pop2-14"
+   ]
+  },
+  {
+   "name": "Machamp",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-9",
+    "ex12-9",
+    "ex16-11"
+   ]
+  },
+  {
+   "name": "Machoke",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-41",
+    "ex12-39",
+    "ex16-33"
+   ]
+  },
+  {
+   "name": "Machop",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-64",
+    "ex12-57",
+    "ex16-53"
+   ]
+  },
+  {
+   "name": "Magby",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex12"
+   ],
+   "ids": [
+    "ex7-24",
+    "ex12-58"
+   ]
+  },
+  {
+   "name": "Magcargo",
+   "count": 3,
+   "sets": [
+    "ex8",
+    "ex10"
+   ],
+   "ids": [
+    "ex8-20",
+    "ex8-37",
+    "ex10-41"
+   ]
+  },
+  {
+   "name": "Magikarp",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "ex6",
+    "ex7",
+    "ex8"
+   ],
+   "ids": [
+    "ex3-60",
+    "ex6-67",
+    "ex7-65",
+    "ex8-64"
+   ]
+  },
+  {
+   "name": "Magmar",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex12"
+   ],
+   "ids": [
+    "ex7-44",
+    "ex12-21"
+   ]
+  },
+  {
+   "name": "Magnemite",
+   "count": 8,
+   "sets": [
+    "ex3",
+    "ex6",
+    "ex7",
+    "ex11",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-61",
+    "ex3-62",
+    "ex3-63",
+    "ex6-68",
+    "ex7-66",
+    "ex11-74",
+    "ex12-59",
+    "ex16-54"
+   ]
+  },
+  {
+   "name": "Magneton",
+   "count": 6,
+   "sets": [
+    "ex3",
+    "ex6",
+    "ex11",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-17",
+    "ex3-35",
+    "ex6-27",
+    "ex11-48",
+    "ex12-22",
+    "ex16-16"
+   ]
+  },
+  {
+   "name": "Makuhita",
+   "count": 6,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex9",
+    "ex11"
+   ],
+   "ids": [
+    "ex1-56",
+    "ex1-57",
+    "ex1-58",
+    "ex8-65",
+    "ex9-54",
+    "ex11-75"
+   ]
+  },
+  {
+   "name": "Manectric",
+   "count": 7,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex9",
+    "ex13",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-9",
+    "ex1-39",
+    "ex8-38",
+    "ex9-7",
+    "ex9-16",
+    "ex13-46",
+    "ex14-8"
+   ]
+  },
+  {
+   "name": "Mareep",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex3-64",
+    "ex7-67",
+    "ex10-62"
+   ]
+  },
+  {
+   "name": "Marill",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex7",
+    "ex11"
+   ],
+   "ids": [
+    "ex2-68",
+    "ex7-68",
+    "ex11-76"
+   ]
+  },
+  {
+   "name": "Marshtomp",
+   "count": 8,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex9",
+    "ex14",
+    "pop3",
+    "np"
+   ],
+   "ids": [
+    "ex1-40",
+    "ex1-41",
+    "ex3-36",
+    "ex9-36",
+    "ex14-24",
+    "ex14-38",
+    "pop3-15",
+    "np-11"
+   ]
+  },
+  {
+   "name": "Masquerain",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex8",
+    "ex13",
+    "pop1"
+   ],
+   "ids": [
+    "ex5-20",
+    "ex8-39",
+    "ex13-47",
+    "pop1-7"
+   ]
+  },
+  {
+   "name": "Master Ball",
+   "count": 3,
+   "sets": [
+    "ex8",
+    "ex11",
+    "ex16"
+   ],
+   "ids": [
+    "ex8-88",
+    "ex11-99",
+    "ex16-78"
+   ]
+  },
+  {
+   "name": "Mawile",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex13",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-9",
+    "ex13-23",
+    "ex14-9",
+    "ex16-17"
+   ]
+  },
+  {
+   "name": "Medicham",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-10",
+    "ex5-42",
+    "ex14-25",
+    "ex16-34"
+   ]
+  },
+  {
+   "name": "Meditite",
+   "count": 6,
+   "sets": [
+    "ex3",
+    "ex5",
+    "ex9",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-37",
+    "ex5-65",
+    "ex5-66",
+    "ex9-55",
+    "ex14-56",
+    "ex16-55"
+   ]
+  },
+  {
+   "name": "Meowth",
+   "count": 4,
+   "sets": [
+    "ex4",
+    "ex6",
+    "ex11",
+    "np"
+   ],
+   "ids": [
+    "ex4-42",
+    "ex6-69",
+    "ex11-77",
+    "np-13"
+   ]
+  },
+  {
+   "name": "Meowth δ",
+   "count": 2,
+   "sets": [
+    "ex13",
+    "pop5"
+   ],
+   "ids": [
+    "ex13-71",
+    "pop5-11"
+   ]
+  },
+  {
+   "name": "Metagross",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex8",
+    "pop1"
+   ],
+   "ids": [
+    "ex5-11",
+    "ex8-11",
+    "pop1-2"
+   ]
+  },
+  {
+   "name": "Metagross ex",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-95",
+    "ex16-95"
+   ]
+  },
+  {
+   "name": "Metal Energy",
+   "count": 6,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex10",
+    "ex11",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-94",
+    "ex9-88",
+    "ex10-97",
+    "ex11-107",
+    "ex13-95",
+    "ex16-88"
+   ]
+  },
+  {
+   "name": "Metang",
+   "count": 6,
+   "sets": [
+    "ex5",
+    "ex8",
+    "ex16",
+    "np"
+   ],
+   "ids": [
+    "ex5-21",
+    "ex5-43",
+    "ex5-44",
+    "ex8-40",
+    "ex16-35",
+    "np-23"
+   ]
+  },
+  {
+   "name": "Mew",
+   "count": 4,
+   "sets": [
+    "ex12",
+    "ex13",
+    "pop4",
+    "np"
+   ],
+   "ids": [
+    "ex12-10",
+    "ex13-111",
+    "pop4-4",
+    "np-40"
+   ]
+  },
+  {
+   "name": "Mew ex",
+   "count": 2,
+   "sets": [
+    "ex12",
+    "ex13"
+   ],
+   "ids": [
+    "ex12-88",
+    "ex13-100"
+   ]
+  },
+  {
+   "name": "Mewtwo δ",
+   "count": 2,
+   "sets": [
+    "ex11",
+    "ex13"
+   ],
+   "ids": [
+    "ex11-12",
+    "ex13-24"
+   ]
+  },
+  {
+   "name": "Mightyena",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-10",
+    "ex1-42",
+    "ex8-12",
+    "ex16-18"
+   ]
+  },
+  {
+   "name": "Milotic",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-12",
+    "ex9-8"
+   ]
+  },
+  {
+   "name": "Minun",
+   "count": 6,
+   "sets": [
+    "ex3",
+    "ex5",
+    "ex8",
+    "ex9",
+    "pop1",
+    "pop3"
+   ],
+   "ids": [
+    "ex3-7",
+    "ex5-67",
+    "ex8-41",
+    "ex9-37",
+    "pop1-12",
+    "pop3-4"
+   ]
+  },
+  {
+   "name": "Misdreavus",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex12"
+   ],
+   "ids": [
+    "ex7-25",
+    "ex12-40"
+   ]
+  },
+  {
+   "name": "Moltres ex",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "np"
+   ],
+   "ids": [
+    "ex6-115",
+    "np-31"
+   ]
+  },
+  {
+   "name": "Mr. Briney's Compassion",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "pop2"
+   ],
+   "ids": [
+    "ex3-87",
+    "pop2-8"
+   ]
+  },
+  {
+   "name": "Mr. Stone's Project",
+   "count": 3,
+   "sets": [
+    "ex9",
+    "ex13",
+    "ex15"
+   ],
+   "ids": [
+    "ex9-79",
+    "ex13-88",
+    "ex15-77"
+   ]
+  },
+  {
+   "name": "Mudkip",
+   "count": 10,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex9",
+    "ex14",
+    "pop4",
+    "np"
+   ],
+   "ids": [
+    "ex1-59",
+    "ex1-60",
+    "ex3-65",
+    "ex9-56",
+    "ex14-57",
+    "ex14-58",
+    "pop4-11",
+    "np-5",
+    "np-10",
+    "np-18"
+   ]
+  },
+  {
+   "name": "Multi Energy",
+   "count": 5,
+   "sets": [
+    "ex2",
+    "ex6",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-93",
+    "ex6-103",
+    "ex9-89",
+    "ex13-96",
+    "ex16-89"
+   ]
+  },
+  {
+   "name": "Murkrow",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex10",
+    "pop1"
+   ],
+   "ids": [
+    "ex2-47",
+    "ex10-30",
+    "pop1-8"
+   ]
+  },
+  {
+   "name": "Mysterious Fossil",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-91",
+    "ex12-79",
+    "ex13-92",
+    "ex16-85"
+   ]
+  },
+  {
+   "name": "Natu",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-69",
+    "ex8-66",
+    "ex10-63"
+   ]
+  },
+  {
+   "name": "Nincada",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "ex8"
+   ],
+   "ids": [
+    "ex3-66",
+    "ex3-67",
+    "ex3-68",
+    "ex8-67"
+   ]
+  },
+  {
+   "name": "Ninetales",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-22",
+    "ex9-38",
+    "ex16-19"
+   ]
+  },
+  {
+   "name": "Ninjask",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex8"
+   ],
+   "ids": [
+    "ex3-18",
+    "ex3-38",
+    "ex8-13"
+   ]
+  },
+  {
+   "name": "Nosepass",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex9",
+    "ex13"
+   ],
+   "ids": [
+    "ex1-18",
+    "ex8-42",
+    "ex9-17",
+    "ex13-25"
+   ]
+  },
+  {
+   "name": "Numel",
+   "count": 8,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex8",
+    "ex9",
+    "ex13",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-61",
+    "ex3-69",
+    "ex3-70",
+    "ex8-68",
+    "ex9-57",
+    "ex9-58",
+    "ex13-72",
+    "ex14-59"
+   ]
+  },
+  {
+   "name": "Nuzleaf",
+   "count": 7,
+   "sets": [
+    "ex2",
+    "ex5",
+    "ex8",
+    "ex12",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-48",
+    "ex2-49",
+    "ex5-45",
+    "ex8-43",
+    "ex12-41",
+    "ex14-39",
+    "ex16-36"
+   ]
+  },
+  {
+   "name": "Oddish",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex10"
+   ],
+   "ids": [
+    "ex5-68",
+    "ex10-64"
+   ]
+  },
+  {
+   "name": "Omanyte",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-70",
+    "ex12-60",
+    "ex16-56"
+   ]
+  },
+  {
+   "name": "Omastar",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-19",
+    "ex12-23",
+    "ex16-20"
+   ]
+  },
+  {
+   "name": "Onix",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex6",
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-71",
+    "ex6-42",
+    "ex7-69",
+    "ex10-65"
+   ]
+  },
+  {
+   "name": "Oran Berry",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex9"
+   ],
+   "ids": [
+    "ex1-85",
+    "ex9-80"
+   ]
+  },
+  {
+   "name": "Pelipper",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex8"
+   ],
+   "ids": [
+    "ex1-19",
+    "ex2-50",
+    "ex8-21"
+   ]
+  },
+  {
+   "name": "Pelipper δ",
+   "count": 2,
+   "sets": [
+    "ex14",
+    "pop5"
+   ],
+   "ids": [
+    "ex14-26",
+    "pop5-14"
+   ]
+  },
+  {
+   "name": "Persian",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-44",
+    "ex11-50"
+   ]
+  },
+  {
+   "name": "Phanpy",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex13",
+    "pop2"
+   ],
+   "ids": [
+    "ex1-62",
+    "ex8-69",
+    "ex13-75",
+    "pop2-15"
+   ]
+  },
+  {
+   "name": "Pichu",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-20",
+    "ex9-59",
+    "ex16-21"
+   ]
+  },
+  {
+   "name": "Pidgeot",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "pop2"
+   ],
+   "ids": [
+    "ex6-10",
+    "pop2-2"
+   ]
+  },
+  {
+   "name": "Pidgey",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "pop4"
+   ],
+   "ids": [
+    "ex6-73",
+    "pop4-12"
+   ]
+  },
+  {
+   "name": "Pikachu",
+   "count": 10,
+   "sets": [
+    "ex2",
+    "ex4",
+    "ex6",
+    "ex9",
+    "ex13",
+    "ex16",
+    "pop2",
+    "pop4",
+    "pop5",
+    "np"
+   ],
+   "ids": [
+    "ex2-72",
+    "ex4-43",
+    "ex6-74",
+    "ex9-60",
+    "ex13-78",
+    "ex16-57",
+    "pop2-16",
+    "pop4-13",
+    "pop5-12",
+    "np-12"
+   ]
+  },
+  {
+   "name": "Pikachu δ",
+   "count": 4,
+   "sets": [
+    "ex12",
+    "ex13",
+    "pop5",
+    "np"
+   ],
+   "ids": [
+    "ex12-93",
+    "ex13-79",
+    "pop5-13",
+    "np-35"
+   ]
+  },
+  {
+   "name": "Pineco",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex10"
+   ],
+   "ids": [
+    "ex3-71",
+    "ex10-66"
+   ]
+  },
+  {
+   "name": "Pinsir",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-13",
+    "ex12-24"
+   ]
+  },
+  {
+   "name": "Plusle",
+   "count": 6,
+   "sets": [
+    "ex3",
+    "ex5",
+    "ex8",
+    "ex9",
+    "pop1",
+    "pop3"
+   ],
+   "ids": [
+    "ex3-8",
+    "ex5-69",
+    "ex8-44",
+    "ex9-39",
+    "pop1-13",
+    "pop3-5"
+   ]
+  },
+  {
+   "name": "Poké Ball",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex6",
+    "ex10",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-86",
+    "ex6-95",
+    "ex10-87",
+    "ex14-82"
+   ]
+  },
+  {
+   "name": "Pokémon Reversal",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex1-87",
+    "ex6-97",
+    "ex10-88"
+   ]
+  },
+  {
+   "name": "PokéNav",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-88",
+    "ex9-81",
+    "ex14-83"
+   ]
+  },
+  {
+   "name": "Poliwag",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex6-75",
+    "ex10-67"
+   ]
+  },
+  {
+   "name": "Poliwhirl",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex6-46",
+    "ex10-68"
+   ]
+  },
+  {
+   "name": "Poliwrath",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex6-11",
+    "ex10-11"
+   ]
+  },
+  {
+   "name": "Ponyta",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-76",
+    "ex11-78"
+   ]
+  },
+  {
+   "name": "Poochyena",
+   "count": 7,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex11",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-63",
+    "ex1-64",
+    "ex1-65",
+    "ex8-70",
+    "ex11-79",
+    "ex13-80",
+    "ex16-58"
+   ]
+  },
+  {
+   "name": "Porygon",
+   "count": 3,
+   "sets": [
+    "ex6",
+    "ex10",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-47",
+    "ex10-69",
+    "ex11-80"
+   ]
+  },
+  {
+   "name": "Porygon2",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "ex11"
+   ],
+   "ids": [
+    "ex10-12",
+    "ex11-25"
+   ]
+  },
+  {
+   "name": "Potion",
+   "count": 5,
+   "sets": [
+    "ex1",
+    "ex6",
+    "ex10",
+    "ex11",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-91",
+    "ex6-101",
+    "ex10-95",
+    "ex11-101",
+    "ex14-87"
+   ]
+  },
+  {
+   "name": "Professor Birch",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-89",
+    "ex9-82",
+    "ex16-80"
+   ]
+  },
+  {
+   "name": "Professor Cozmo's Discovery",
+   "count": 2,
+   "sets": [
+    "ex8",
+    "ex13"
+   ],
+   "ids": [
+    "ex8-90",
+    "ex13-89"
+   ]
+  },
+  {
+   "name": "Professor Elm's Training Method",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "ex15"
+   ],
+   "ids": [
+    "ex10-89",
+    "ex15-79"
+   ]
+  },
+  {
+   "name": "Psychic Energy",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-107",
+    "ex9-105",
+    "ex13-109",
+    "ex16-107"
+   ]
+  },
+  {
+   "name": "Psyduck",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex4",
+    "ex7"
+   ],
+   "ids": [
+    "ex2-73",
+    "ex4-44",
+    "ex7-70"
+   ]
+  },
+  {
+   "name": "Pupitar",
+   "count": 3,
+   "sets": [
+    "ex10",
+    "ex15",
+    "pop1"
+   ],
+   "ids": [
+    "ex10-70",
+    "ex15-58",
+    "pop1-9"
+   ]
+  },
+  {
+   "name": "Pupitar δ",
+   "count": 2,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-51",
+    "ex15-59"
+   ]
+  },
+  {
+   "name": "Quagsire",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex7-26",
+    "ex10-44"
+   ]
+  },
+  {
+   "name": "Quilava",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-51",
+    "ex10-45"
+   ]
+  },
+  {
+   "name": "Raichu",
+   "count": 4,
+   "sets": [
+    "ex4",
+    "ex6",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex4-13",
+    "ex6-12",
+    "ex13-51",
+    "ex16-12"
+   ]
+  },
+  {
+   "name": "Raichu ex",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex9"
+   ],
+   "ids": [
+    "ex2-98",
+    "ex9-97"
+   ]
+  },
+  {
+   "name": "Rain Castform",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex11"
+   ],
+   "ids": [
+    "ex5-23",
+    "ex11-26"
+   ]
+  },
+  {
+   "name": "Rainbow Energy",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex12"
+   ],
+   "ids": [
+    "ex1-95",
+    "ex12-81"
+   ]
+  },
+  {
+   "name": "Ralts",
+   "count": 8,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex9",
+    "ex11",
+    "ex15",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-66",
+    "ex1-67",
+    "ex1-68",
+    "ex2-74",
+    "ex9-61",
+    "ex11-81",
+    "ex15-60",
+    "ex16-59"
+   ]
+  },
+  {
+   "name": "Rapidash",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-13",
+    "ex11-52"
+   ]
+  },
+  {
+   "name": "Rare Candy",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex13",
+    "pop5"
+   ],
+   "ids": [
+    "ex2-88",
+    "ex9-83",
+    "ex13-90",
+    "pop5-7"
+   ]
+  },
+  {
+   "name": "Rattata",
+   "count": 3,
+   "sets": [
+    "ex6",
+    "ex7"
+   ],
+   "ids": [
+    "ex6-77",
+    "ex7-71",
+    "ex7-72"
+   ]
+  },
+  {
+   "name": "Rayquaza",
+   "count": 3,
+   "sets": [
+    "ex8",
+    "ex9",
+    "pop1"
+   ],
+   "ids": [
+    "ex8-22",
+    "ex9-9",
+    "pop1-3"
+   ]
+  },
+  {
+   "name": "Rayquaza ex",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex8",
+    "np"
+   ],
+   "ids": [
+    "ex3-97",
+    "ex8-102",
+    "np-39"
+   ]
+  },
+  {
+   "name": "Rayquaza δ",
+   "count": 3,
+   "sets": [
+    "ex11",
+    "ex13"
+   ],
+   "ids": [
+    "ex11-13",
+    "ex13-16",
+    "ex13-26"
+   ]
+  },
+  {
+   "name": "Regice ex",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-97",
+    "ex9-98"
+   ]
+  },
+  {
+   "name": "Regirock ex",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-98",
+    "ex9-99"
+   ]
+  },
+  {
+   "name": "Registeel ex",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-99",
+    "ex9-100"
+   ]
+  },
+  {
+   "name": "Relicanth",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex13"
+   ],
+   "ids": [
+    "ex5-24",
+    "ex9-18",
+    "ex13-30"
+   ]
+  },
+  {
+   "name": "Remoraid",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex7-73",
+    "ex10-71"
+   ]
+  },
+  {
+   "name": "Rhydon",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-46",
+    "ex9-19"
+   ]
+  },
+  {
+   "name": "Rhyhorn",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex9"
+   ],
+   "ids": [
+    "ex5-70",
+    "ex9-62"
+   ]
+  },
+  {
+   "name": "Root Fossil",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-92",
+    "ex12-80",
+    "ex13-93",
+    "ex16-86"
+   ]
+  },
+  {
+   "name": "Roselia",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex12"
+   ],
+   "ids": [
+    "ex3-9",
+    "ex12-42"
+   ]
+  },
+  {
+   "name": "Sableye",
+   "count": 5,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex13",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-10",
+    "ex8-23",
+    "ex13-31",
+    "ex14-10",
+    "ex16-22"
+   ]
+  },
+  {
+   "name": "Salamence ex",
+   "count": 2,
+   "sets": [
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex8-103",
+    "ex16-96"
+   ]
+  },
+  {
+   "name": "Sandshrew",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex7",
+    "ex11"
+   ],
+   "ids": [
+    "ex2-75",
+    "ex7-74",
+    "ex11-82"
+   ]
+  },
+  {
+   "name": "Sceptile",
+   "count": 5,
+   "sets": [
+    "ex1",
+    "ex9",
+    "pop1",
+    "pop4"
+   ],
+   "ids": [
+    "ex1-11",
+    "ex1-20",
+    "ex9-10",
+    "pop1-4",
+    "pop4-5"
+   ]
+  },
+  {
+   "name": "Scott",
+   "count": 2,
+   "sets": [
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex9-84",
+    "ex16-81"
+   ]
+  },
+  {
+   "name": "Scramble Energy",
+   "count": 3,
+   "sets": [
+    "ex8",
+    "ex15",
+    "pop4"
+   ],
+   "ids": [
+    "ex8-95",
+    "ex15-89",
+    "pop4-10"
+   ]
+  },
+  {
+   "name": "Scyther",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex6-29",
+    "ex10-46"
+   ]
+  },
+  {
+   "name": "Seadra",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex7"
+   ],
+   "ids": [
+    "ex3-39",
+    "ex3-40",
+    "ex7-48"
+   ]
+  },
+  {
+   "name": "Seadra δ",
+   "count": 3,
+   "sets": [
+    "ex13",
+    "ex15"
+   ],
+   "ids": [
+    "ex13-52",
+    "ex15-22",
+    "ex15-37"
+   ]
+  },
+  {
+   "name": "Seaking",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex8"
+   ],
+   "ids": [
+    "ex1-21",
+    "ex8-24"
+   ]
+  },
+  {
+   "name": "Sealeo",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-47",
+    "ex12-43",
+    "ex16-37"
+   ]
+  },
+  {
+   "name": "Seedot",
+   "count": 7,
+   "sets": [
+    "ex2",
+    "ex5",
+    "ex8",
+    "ex12",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-76",
+    "ex2-77",
+    "ex5-71",
+    "ex8-71",
+    "ex12-61",
+    "ex14-60",
+    "ex16-60"
+   ]
+  },
+  {
+   "name": "Sentret",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex12"
+   ],
+   "ids": [
+    "ex7-75",
+    "ex12-62"
+   ]
+  },
+  {
+   "name": "Seviper",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-11",
+    "ex9-20",
+    "ex13-32",
+    "ex16-23"
+   ]
+  },
+  {
+   "name": "Sharpedo",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-22",
+    "ex16-38"
+   ]
+  },
+  {
+   "name": "Shedinja",
+   "count": 2,
+   "sets": [
+    "ex3",
+    "ex8"
+   ],
+   "ids": [
+    "ex3-11",
+    "ex8-14"
+   ]
+  },
+  {
+   "name": "Shelgon",
+   "count": 5,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-20",
+    "ex3-41",
+    "ex3-42",
+    "ex8-45",
+    "ex16-39"
+   ]
+  },
+  {
+   "name": "Shelgon δ",
+   "count": 3,
+   "sets": [
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex11-53",
+    "ex11-54",
+    "ex15-38"
+   ]
+  },
+  {
+   "name": "Shiftry",
+   "count": 5,
+   "sets": [
+    "ex2",
+    "ex5",
+    "ex8",
+    "ex12"
+   ],
+   "ids": [
+    "ex2-12",
+    "ex2-22",
+    "ex5-14",
+    "ex8-25",
+    "ex12-12"
+   ]
+  },
+  {
+   "name": "Shiftry ex",
+   "count": 2,
+   "sets": [
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex14-97",
+    "ex16-97"
+   ]
+  },
+  {
+   "name": "Shroomish",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex8",
+    "ex9"
+   ],
+   "ids": [
+    "ex1-69",
+    "ex2-78",
+    "ex8-72",
+    "ex9-63"
+   ]
+  },
+  {
+   "name": "Shuppet",
+   "count": 5,
+   "sets": [
+    "ex3",
+    "ex5",
+    "ex12",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-43",
+    "ex5-72",
+    "ex12-63",
+    "ex14-40",
+    "ex16-61"
+   ]
+  },
+  {
+   "name": "Silcoon",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex8"
+   ],
+   "ids": [
+    "ex1-43",
+    "ex8-46"
+   ]
+  },
+  {
+   "name": "Skarmory",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex11"
+   ],
+   "ids": [
+    "ex3-21",
+    "ex8-26",
+    "ex11-55"
+   ]
+  },
+  {
+   "name": "Skitty",
+   "count": 7,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex12",
+    "ex14",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-44",
+    "ex1-70",
+    "ex1-71",
+    "ex2-79",
+    "ex12-64",
+    "ex14-41",
+    "ex16-62"
+   ]
+  },
+  {
+   "name": "Slaking",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-12",
+    "ex8-15",
+    "ex16-13"
+   ]
+  },
+  {
+   "name": "Slakoth",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-45",
+    "ex2-80",
+    "ex8-73",
+    "ex16-63"
+   ]
+  },
+  {
+   "name": "Slowbro",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex10"
+   ],
+   "ids": [
+    "ex6-14",
+    "ex10-13"
+   ]
+  },
+  {
+   "name": "Slowking",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "ex11"
+   ],
+   "ids": [
+    "ex10-14",
+    "ex11-28"
+   ]
+  },
+  {
+   "name": "Slowpoke",
+   "count": 5,
+   "sets": [
+    "ex4",
+    "ex6",
+    "ex7",
+    "ex10",
+    "ex11"
+   ],
+   "ids": [
+    "ex4-45",
+    "ex6-80",
+    "ex7-76",
+    "ex10-72",
+    "ex11-83"
+   ]
+  },
+  {
+   "name": "Slugma",
+   "count": 5,
+   "sets": [
+    "ex3",
+    "ex7",
+    "ex8",
+    "ex10"
+   ],
+   "ids": [
+    "ex3-72",
+    "ex7-77",
+    "ex8-74",
+    "ex8-75",
+    "ex10-73"
+   ]
+  },
+  {
+   "name": "Snorunt",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "ex5",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-44",
+    "ex5-73",
+    "ex9-64",
+    "ex16-64"
+   ]
+  },
+  {
+   "name": "Snow-cloud Castform",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex11"
+   ],
+   "ids": [
+    "ex5-25",
+    "ex11-29"
+   ]
+  },
+  {
+   "name": "Solrock",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex12"
+   ],
+   "ids": [
+    "ex2-13",
+    "ex8-47",
+    "ex12-25"
+   ]
+  },
+  {
+   "name": "Spearow",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex2-81",
+    "ex6-81",
+    "ex14-61"
+   ]
+  },
+  {
+   "name": "Spheal",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-74",
+    "ex12-65",
+    "ex16-65"
+   ]
+  },
+  {
+   "name": "Spinarak",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex7-78",
+    "ex10-75"
+   ]
+  },
+  {
+   "name": "Spinda",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-48",
+    "ex12-26"
+   ]
+  },
+  {
+   "name": "Spoink",
+   "count": 6,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex9",
+    "ex14"
+   ],
+   "ids": [
+    "ex3-73",
+    "ex3-74",
+    "ex8-76",
+    "ex9-65",
+    "ex9-66",
+    "ex14-62"
+   ]
+  },
+  {
+   "name": "Squirtle",
+   "count": 6,
+   "sets": [
+    "ex4",
+    "ex6",
+    "ex14",
+    "pop4"
+   ],
+   "ids": [
+    "ex4-46",
+    "ex6-82",
+    "ex6-83",
+    "ex14-63",
+    "ex14-64",
+    "pop4-14"
+   ]
+  },
+  {
+   "name": "Starmie",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex8"
+   ],
+   "ids": [
+    "ex5-49",
+    "ex8-48"
+   ]
+  },
+  {
+   "name": "Staryu",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex8",
+    "ex11"
+   ],
+   "ids": [
+    "ex5-75",
+    "ex8-77",
+    "ex11-84",
+    "ex11-85"
+   ]
+  },
+  {
+   "name": "Steven's Advice",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-92",
+    "ex16-83"
+   ]
+  },
+  {
+   "name": "Strength Charm",
+   "count": 3,
+   "sets": [
+    "ex4",
+    "ex8",
+    "ex15"
+   ],
+   "ids": [
+    "ex4-74",
+    "ex8-92",
+    "ex15-81"
+   ]
+  },
+  {
+   "name": "Suicune",
+   "count": 2,
+   "sets": [
+    "pop2",
+    "np"
+   ],
+   "ids": [
+    "pop2-4",
+    "np-30"
+   ]
+  },
+  {
+   "name": "Sunny Castform",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex11"
+   ],
+   "ids": [
+    "ex5-26",
+    "ex11-31"
+   ]
+  },
+  {
+   "name": "Super Scoop Up",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-99",
+    "ex11-100"
+   ]
+  },
+  {
+   "name": "Surskit",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex8",
+    "ex13",
+    "pop1"
+   ],
+   "ids": [
+    "ex5-76",
+    "ex8-78",
+    "ex13-82",
+    "pop1-14"
+   ]
+  },
+  {
+   "name": "Swablu",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-75",
+    "ex8-79",
+    "ex9-67",
+    "ex16-66"
+   ]
+  },
+  {
+   "name": "Swalot",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex14"
+   ],
+   "ids": [
+    "ex5-50",
+    "ex9-40",
+    "ex14-11"
+   ]
+  },
+  {
+   "name": "Swampert",
+   "count": 5,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex14",
+    "pop1"
+   ],
+   "ids": [
+    "ex1-13",
+    "ex1-23",
+    "ex9-11",
+    "ex14-27",
+    "pop1-5"
+   ]
+  },
+  {
+   "name": "Swampert ex",
+   "count": 2,
+   "sets": [
+    "ex4",
+    "ex14"
+   ],
+   "ids": [
+    "ex4-95",
+    "ex14-98"
+   ]
+  },
+  {
+   "name": "Swellow",
+   "count": 6,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex8",
+    "ex9",
+    "ex11",
+    "pop1"
+   ],
+   "ids": [
+    "ex1-46",
+    "ex3-45",
+    "ex8-49",
+    "ex9-41",
+    "ex11-32",
+    "pop1-15"
+   ]
+  },
+  {
+   "name": "Switch",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex6",
+    "ex11",
+    "ex15"
+   ],
+   "ids": [
+    "ex1-92",
+    "ex6-102",
+    "ex11-102",
+    "ex15-83"
+   ]
+  },
+  {
+   "name": "Taillow",
+   "count": 5,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex8",
+    "ex9",
+    "ex11"
+   ],
+   "ids": [
+    "ex1-72",
+    "ex3-76",
+    "ex8-80",
+    "ex9-68",
+    "ex11-86"
+   ]
+  },
+  {
+   "name": "Tangela",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex12"
+   ],
+   "ids": [
+    "ex6-30",
+    "ex12-44"
+   ]
+  },
+  {
+   "name": "Tauros",
+   "count": 3,
+   "sets": [
+    "ex6",
+    "ex14",
+    "pop2"
+   ],
+   "ids": [
+    "ex6-16",
+    "ex14-12",
+    "pop2-5"
+   ]
+  },
+  {
+   "name": "Tentacool",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-77",
+    "ex12-66"
+   ]
+  },
+  {
+   "name": "Tentacruel",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-51",
+    "ex12-45"
+   ]
+  },
+  {
+   "name": "Togepi",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex7"
+   ],
+   "ids": [
+    "ex5-78",
+    "ex7-50"
+   ]
+  },
+  {
+   "name": "Torchic",
+   "count": 11,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex9",
+    "ex13",
+    "ex14",
+    "ex16",
+    "np"
+   ],
+   "ids": [
+    "ex1-73",
+    "ex1-74",
+    "ex3-77",
+    "ex9-69",
+    "ex13-83",
+    "ex14-65",
+    "ex14-66",
+    "ex16-67",
+    "np-6",
+    "np-8",
+    "np-17"
+   ]
+  },
+  {
+   "name": "Torkoal",
+   "count": 4,
+   "sets": [
+    "ex3",
+    "ex12",
+    "ex13",
+    "pop1"
+   ],
+   "ids": [
+    "ex3-12",
+    "ex12-27",
+    "ex13-33",
+    "pop1-10"
+   ]
+  },
+  {
+   "name": "Totodile",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex10"
+   ],
+   "ids": [
+    "ex5-79",
+    "ex10-78"
+   ]
+  },
+  {
+   "name": "Trapinch",
+   "count": 5,
+   "sets": [
+    "ex2",
+    "ex3",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-82",
+    "ex3-78",
+    "ex3-79",
+    "ex12-67",
+    "ex16-68"
+   ]
+  },
+  {
+   "name": "Trapinch δ",
+   "count": 3,
+   "sets": [
+    "ex13",
+    "ex15"
+   ],
+   "ids": [
+    "ex13-84",
+    "ex15-68",
+    "ex15-69"
+   ]
+  },
+  {
+   "name": "Treecko",
+   "count": 8,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex9",
+    "ex14",
+    "np"
+   ],
+   "ids": [
+    "ex1-75",
+    "ex1-76",
+    "ex3-80",
+    "ex9-70",
+    "ex14-67",
+    "np-3",
+    "np-7",
+    "np-16"
+   ]
+  },
+  {
+   "name": "Treecko δ",
+   "count": 2,
+   "sets": [
+    "ex14",
+    "pop4"
+   ],
+   "ids": [
+    "ex14-68",
+    "pop4-15"
+   ]
+  },
+  {
+   "name": "Tropius",
+   "count": 2,
+   "sets": [
+    "ex5",
+    "ex8"
+   ],
+   "ids": [
+    "ex5-27",
+    "ex8-27"
+   ]
+  },
+  {
+   "name": "TV Reporter",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex15",
+    "pop2"
+   ],
+   "ids": [
+    "ex3-88",
+    "ex15-82",
+    "pop2-11"
+   ]
+  },
+  {
+   "name": "Typhlosion",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "np"
+   ],
+   "ids": [
+    "ex10-17",
+    "np-34"
+   ]
+  },
+  {
+   "name": "Typhlosion ex",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-99",
+    "ex10-110"
+   ]
+  },
+  {
+   "name": "Tyranitar ex",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "pop1"
+   ],
+   "ids": [
+    "ex10-111",
+    "pop1-17"
+   ]
+  },
+  {
+   "name": "Vaporeon",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex10",
+    "pop3"
+   ],
+   "ids": [
+    "ex2-25",
+    "ex10-19",
+    "pop3-6"
+   ]
+  },
+  {
+   "name": "Venusaur",
+   "count": 2,
+   "sets": [
+    "ex14",
+    "pop2"
+   ],
+   "ids": [
+    "ex14-28",
+    "pop2-6"
+   ]
+  },
+  {
+   "name": "Vibrava",
+   "count": 5,
+   "sets": [
+    "ex3",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex3-22",
+    "ex3-46",
+    "ex3-47",
+    "ex12-46",
+    "ex16-40"
+   ]
+  },
+  {
+   "name": "Vibrava δ",
+   "count": 3,
+   "sets": [
+    "ex13",
+    "ex15"
+   ],
+   "ids": [
+    "ex13-54",
+    "ex15-24",
+    "ex15-42"
+   ]
+  },
+  {
+   "name": "Victreebel",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex12"
+   ],
+   "ids": [
+    "ex6-17",
+    "ex12-13"
+   ]
+  },
+  {
+   "name": "Vigoroth",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex8",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-47",
+    "ex2-52",
+    "ex8-50",
+    "ex16-41"
+   ]
+  },
+  {
+   "name": "Volbeat",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex11"
+   ],
+   "ids": [
+    "ex2-53",
+    "ex9-42",
+    "ex11-56"
+   ]
+  },
+  {
+   "name": "Voltorb",
+   "count": 5,
+   "sets": [
+    "ex5",
+    "ex6",
+    "ex7",
+    "ex9",
+    "ex12"
+   ],
+   "ids": [
+    "ex5-80",
+    "ex6-85",
+    "ex7-80",
+    "ex9-71",
+    "ex12-68"
+   ]
+  },
+  {
+   "name": "Vulpix",
+   "count": 3,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex16"
+   ],
+   "ids": [
+    "ex5-81",
+    "ex9-72",
+    "ex16-69"
+   ]
+  },
+  {
+   "name": "Wailmer",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex12"
+   ],
+   "ids": [
+    "ex1-48",
+    "ex2-83",
+    "ex12-69"
+   ]
+  },
+  {
+   "name": "Wailord",
+   "count": 2,
+   "sets": [
+    "ex1",
+    "ex12"
+   ],
+   "ids": [
+    "ex1-14",
+    "ex12-14"
+   ]
+  },
+  {
+   "name": "Wally's Training",
+   "count": 2,
+   "sets": [
+    "ex2",
+    "ex9"
+   ],
+   "ids": [
+    "ex2-89",
+    "ex9-85"
+   ]
+  },
+  {
+   "name": "Walrein ex",
+   "count": 2,
+   "sets": [
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex12-89",
+    "ex16-99"
+   ]
+  },
+  {
+   "name": "Warp Energy",
+   "count": 2,
+   "sets": [
+    "ex10",
+    "ex16"
+   ],
+   "ids": [
+    "ex10-100",
+    "ex16-91"
+   ]
+  },
+  {
+   "name": "Warp Point",
+   "count": 3,
+   "sets": [
+    "ex4",
+    "ex10",
+    "ex14"
+   ],
+   "ids": [
+    "ex4-85",
+    "ex10-93",
+    "ex14-84"
+   ]
+  },
+  {
+   "name": "Wartortle",
+   "count": 3,
+   "sets": [
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex6-50",
+    "ex14-42",
+    "ex14-43"
+   ]
+  },
+  {
+   "name": "Water Energy",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex1-106",
+    "ex9-103",
+    "ex13-107",
+    "ex16-105"
+   ]
+  },
+  {
+   "name": "Weedle",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex11"
+   ],
+   "ids": [
+    "ex6-86",
+    "ex11-87"
+   ]
+  },
+  {
+   "name": "Weepinbell",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex12"
+   ],
+   "ids": [
+    "ex6-51",
+    "ex12-47"
+   ]
+  },
+  {
+   "name": "Weezing",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex8",
+    "ex11"
+   ],
+   "ids": [
+    "ex1-24",
+    "ex8-51",
+    "ex11-33"
+   ]
+  },
+  {
+   "name": "Whiscash",
+   "count": 3,
+   "sets": [
+    "ex3",
+    "ex8",
+    "ex13"
+   ],
+   "ids": [
+    "ex3-48",
+    "ex8-28",
+    "ex13-55"
+   ]
+  },
+  {
+   "name": "Whismur",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex9",
+    "ex14",
+    "np"
+   ],
+   "ids": [
+    "ex5-82",
+    "ex9-73",
+    "ex14-69",
+    "np-19"
+   ]
+  },
+  {
+   "name": "Wigglytuff",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "ex14"
+   ],
+   "ids": [
+    "ex6-52",
+    "ex14-13"
+   ]
+  },
+  {
+   "name": "Wingull",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex8",
+    "ex14"
+   ],
+   "ids": [
+    "ex1-77",
+    "ex2-84",
+    "ex8-81",
+    "ex14-70"
+   ]
+  },
+  {
+   "name": "Wobbuffet",
+   "count": 5,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex13",
+    "ex16",
+    "pop4"
+   ],
+   "ids": [
+    "ex2-26",
+    "ex12-28",
+    "ex13-56",
+    "ex16-24",
+    "pop4-16"
+   ]
+  },
+  {
+   "name": "Wooper",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex7-81",
+    "ex10-79"
+   ]
+  },
+  {
+   "name": "Wurmple",
+   "count": 4,
+   "sets": [
+    "ex1",
+    "ex3",
+    "ex8",
+    "ex12"
+   ],
+   "ids": [
+    "ex1-78",
+    "ex3-81",
+    "ex8-82",
+    "ex12-70"
+   ]
+  },
+  {
+   "name": "Wynaut",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex12",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-54",
+    "ex12-71",
+    "ex16-70"
+   ]
+  },
+  {
+   "name": "Xatu",
+   "count": 3,
+   "sets": [
+    "ex2",
+    "ex8",
+    "ex10"
+   ],
+   "ids": [
+    "ex2-55",
+    "ex8-29",
+    "ex10-49"
+   ]
+  },
+  {
+   "name": "Yanma",
+   "count": 2,
+   "sets": [
+    "ex7",
+    "ex10"
+   ],
+   "ids": [
+    "ex7-28",
+    "ex10-50"
+   ]
+  },
+  {
+   "name": "Zangoose",
+   "count": 4,
+   "sets": [
+    "ex2",
+    "ex9",
+    "ex13",
+    "ex16"
+   ],
+   "ids": [
+    "ex2-14",
+    "ex9-21",
+    "ex13-34",
+    "ex16-25"
+   ]
+  },
+  {
+   "name": "Zapdos ex",
+   "count": 2,
+   "sets": [
+    "ex6",
+    "np"
+   ],
+   "ids": [
+    "ex6-116",
+    "np-33"
+   ]
+  },
+  {
+   "name": "Zigzagoon",
+   "count": 3,
+   "sets": [
+    "ex1",
+    "ex2",
+    "ex9"
+   ],
+   "ids": [
+    "ex1-79",
+    "ex2-85",
+    "ex9-74"
+   ]
+  },
+  {
+   "name": "Zubat",
+   "count": 4,
+   "sets": [
+    "ex5",
+    "ex7",
+    "ex8",
+    "ex11"
+   ],
+   "ids": [
+    "ex5-83",
+    "ex7-82",
+    "ex8-83",
+    "ex11-88"
+   ]
+  },
+  {
+   "name": "δ Rainbow Energy",
+   "count": 3,
+   "sets": [
+    "ex13",
+    "ex15",
+    "pop5"
+   ],
+   "ids": [
+    "ex13-98",
+    "ex15-88",
+    "pop5-9"
+   ]
+  }
+ ],
+ "withinSet": [
+  {
+   "name": "Dark Dragonair",
+   "count": 2,
+   "sets": [
+    "ex7"
+   ],
+   "ids": [
+    "ex7-31",
+    "ex7-32"
+   ]
+  },
+  {
+   "name": "Dark Houndoom",
+   "count": 2,
+   "sets": [
+    "ex7"
+   ],
+   "ids": [
+    "ex7-5",
+    "ex7-37"
+   ]
+  },
+  {
+   "name": "Dark Pupitar",
+   "count": 2,
+   "sets": [
+    "ex7"
+   ],
+   "ids": [
+    "ex7-40",
+    "ex7-41"
+   ]
+  },
+  {
+   "name": "Dark Tyranitar",
+   "count": 2,
+   "sets": [
+    "ex7"
+   ],
+   "ids": [
+    "ex7-19",
+    "ex7-20"
+   ]
+  },
+  {
+   "name": "Kyogre",
+   "count": 2,
+   "sets": [
+    "ex9"
+   ],
+   "ids": [
+    "ex9-6",
+    "ex9-15"
+   ]
+  },
+  {
+   "name": "Mr. Mime ex",
+   "count": 2,
+   "sets": [
+    "ex6"
+   ],
+   "ids": [
+    "ex6-110",
+    "ex6-111"
+   ]
+  },
+  {
+   "name": "Salamence",
+   "count": 2,
+   "sets": [
+    "ex3"
+   ],
+   "ids": [
+    "ex3-10",
+    "ex3-19"
+   ]
+  },
+  {
+   "name": "Starmie δ",
+   "count": 2,
+   "sets": [
+    "ex11"
+   ],
+   "ids": [
+    "ex11-15",
+    "ex11-30"
+   ]
+  },
+  {
+   "name": "Team Aqua's Carvanha",
+   "count": 3,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-25",
+    "ex4-47",
+    "ex4-48"
+   ]
+  },
+  {
+   "name": "Team Aqua's Corphish",
+   "count": 3,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-26",
+    "ex4-50",
+    "ex4-51"
+   ]
+  },
+  {
+   "name": "Team Aqua's Crawdaunt",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-2",
+    "ex4-14"
+   ]
+  },
+  {
+   "name": "Team Aqua's Electrike",
+   "count": 3,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-27",
+    "ex4-52",
+    "ex4-53"
+   ]
+  },
+  {
+   "name": "Team Aqua's Manectric",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-4",
+    "ex4-29"
+   ]
+  },
+  {
+   "name": "Team Aqua's Mightyena",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-15",
+    "ex4-30"
+   ]
+  },
+  {
+   "name": "Team Aqua's Poochyena",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-54",
+    "ex4-55"
+   ]
+  },
+  {
+   "name": "Team Aqua's Sealeo",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-16",
+    "ex4-31"
+   ]
+  },
+  {
+   "name": "Team Aqua's Sharpedo",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-5",
+    "ex4-18"
+   ]
+  },
+  {
+   "name": "Team Aqua's Spheal",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-56",
+    "ex4-57"
+   ]
+  },
+  {
+   "name": "Team Magma's Aron",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-58",
+    "ex4-59"
+   ]
+  },
+  {
+   "name": "Team Magma's Baltoy",
+   "count": 3,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-32",
+    "ex4-60",
+    "ex4-61"
+   ]
+  },
+  {
+   "name": "Team Magma's Claydol",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-8",
+    "ex4-33"
+   ]
+  },
+  {
+   "name": "Team Magma's Houndoom",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-10",
+    "ex4-34"
+   ]
+  },
+  {
+   "name": "Team Magma's Houndour",
+   "count": 3,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-35",
+    "ex4-62",
+    "ex4-63"
+   ]
+  },
+  {
+   "name": "Team Magma's Lairon",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-20",
+    "ex4-36"
+   ]
+  },
+  {
+   "name": "Team Magma's Mightyena",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-21",
+    "ex4-37"
+   ]
+  },
+  {
+   "name": "Team Magma's Poochyena",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-65",
+    "ex4-66"
+   ]
+  },
+  {
+   "name": "Team Magma's Rhydon",
+   "count": 2,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-11",
+    "ex4-22"
+   ]
+  },
+  {
+   "name": "Team Magma's Rhyhorn",
+   "count": 3,
+   "sets": [
+    "ex4"
+   ],
+   "ids": [
+    "ex4-38",
+    "ex4-67",
+    "ex4-68"
+   ]
+  },
+  {
+   "name": "Tropical Tidal Wave",
+   "count": 2,
+   "sets": [
+    "np"
+   ],
+   "ids": [
+    "np-27",
+    "np-36"
+   ]
+  },
+  {
+   "name": "Unown",
+   "count": 28,
+   "sets": [
+    "ex10"
+   ],
+   "ids": [
+    "ex10-A",
+    "ex10-B",
+    "ex10-C",
+    "ex10-D",
+    "ex10-E",
+    "ex10-F",
+    "ex10-G",
+    "ex10-H",
+    "ex10-I",
+    "ex10-J",
+    "ex10-K",
+    "ex10-L",
+    "ex10-M",
+    "ex10-N",
+    "ex10-O",
+    "ex10-P",
+    "ex10-Q",
+    "ex10-R",
+    "ex10-S",
+    "ex10-T",
+    "ex10-U",
+    "ex10-V",
+    "ex10-W",
+    "ex10-X",
+    "ex10-Y",
+    "ex10-Z",
+    "ex10-!",
+    "ex10-?"
+   ]
+  }
+ ]
+}

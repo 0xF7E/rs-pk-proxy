@@ -1,0 +1,4319 @@
+{
+ "set": {
+  "id": "ex2",
+  "code": "SS",
+  "name": "Sandstorm",
+  "series": "EX",
+  "category": "main",
+  "printedTotal": 100,
+  "total": 100,
+  "releaseDate": "2003-09-18"
+ },
+ "source": {
+  "repository": "PokemonTCG/pokemon-tcg-data",
+  "ref": "90f27d0e14cefe48ccb2b8922a7a356b2fcf0072",
+  "path": "cards/en/ex2.json"
+ },
+ "counts": {
+  "all": 100,
+  "Pokemon": 92,
+  "Trainer": 7,
+  "Energy": 1
+ },
+ "cards": [
+  {
+   "id": "ex2-1",
+   "number": "1",
+   "name": "Armaldo",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 120,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Anorith",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Primal Veil",
+     "text": "As long as Armaldo is your Active Pokémon, each player can't play any Supporter Cards."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Blade Arms",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "60"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rarity": "Rare Holo",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    348
+   ]
+  },
+  {
+   "id": "ex2-2",
+   "number": "2",
+   "name": "Cacturne",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Cacnea",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Poison Payback",
+     "text": "If Cacturne is your Active Pokémon and is damaged by an opponent's attack (even if Cacturne is Knocked Out), the Attacking Pokémon is now Poisoned."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Feint Attack",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies or any other effects on that Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    332
+   ]
+  },
+  {
+   "id": "ex2-3",
+   "number": "3",
+   "name": "Cradily",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 100,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Lileep",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Super Suction Cups",
+     "text": "As long as Cradily is your Active Pokémon, your opponent's Pokémon can't retreat."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Lure Poison",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Before using this effect, you may switch the Defending Pokémon with 1 of your opponent's Benched Pokémon, if any. The Defending Pokémon is now Poisoned."
+    },
+    {
+     "name": "Spiral Drain",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Remove 2 damage counters from Cradily (remove 1 if there is only 1)."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare Holo",
+   "artist": "Midori Harada",
+   "dex": [
+    346
+   ]
+  },
+  {
+   "id": "ex2-4",
+   "number": "4",
+   "name": "Dusclops",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Psychic"
+   ],
+   "evolvesFrom": "Duskull",
+   "attacks": [
+    {
+     "name": "Judgement",
+     "cost": [
+      "Psychic",
+      "Colorless"
+     ],
+     "text": "Flip 2 coins. If both of them are heads, the Defending Pokémon is Knocked Out."
+    },
+    {
+     "name": "Random Curse",
+     "cost": [
+      "Psychic",
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Put a total of 5 damage counters on all Defending Pokémon in any way you like."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Darkness",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Midori Harada",
+   "dex": [
+    356
+   ]
+  },
+  {
+   "id": "ex2-5",
+   "number": "5",
+   "name": "Flareon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Eevee",
+   "attacks": [
+    {
+     "name": "Super Singe",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+    },
+    {
+     "name": "Flamethrower",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "70",
+     "text": "Discard a Fire Energy card attached to Flareon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare Holo",
+   "artist": "Midori Harada",
+   "dex": [
+    136
+   ]
+  },
+  {
+   "id": "ex2-6",
+   "number": "6",
+   "name": "Jolteon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Lightning"
+   ],
+   "evolvesFrom": "Eevee",
+   "attacks": [
+    {
+     "name": "Double Kick",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20×",
+     "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+    },
+    {
+     "name": "Lightning Strike",
+     "cost": [
+      "Lightning",
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "You may discard all Lightning Energy cards attached to Jolteon. If you do, this attack's base damage is 70 instead of 40."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    135
+   ]
+  },
+  {
+   "id": "ex2-7",
+   "number": "7",
+   "name": "Ludicolo",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 90,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Lombre",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Rain Dish",
+     "text": "At any time between turns, remove 1 damage counter from Ludicolo."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Hydro Punch",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "Does 50 damage plus 10 more damage for each Water Energy attached to Ludicolo but not used to pay for this attack's Energy cost. You can't add more than 20 damage in this way."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare Holo",
+   "artist": "Tomokazu Komiya",
+   "dex": [
+    272
+   ]
+  },
+  {
+   "id": "ex2-8",
+   "number": "8",
+   "name": "Lunatone",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Psychic"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Lunar Eclipse",
+     "text": "Once during your turn (before your attack), if Solrock is in play, you may use this power. Until the end of your turn, Lunatone's type is Darkness. This power can't be used if Lunatone is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Cosmic Draw",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "If your opponent has any Evolved Pokémon in play, draw 3 cards."
+    },
+    {
+     "name": "Lunar Blast",
+     "cost": [
+      "Psychic",
+      "Colorless"
+     ],
+     "damage": "30"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    337
+   ]
+  },
+  {
+   "id": "ex2-9",
+   "number": "9",
+   "name": "Mawile",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Metal"
+   ],
+   "attacks": [
+    {
+     "name": "Scam",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Look at your opponent's hand. You may have your opponent shuffle a Supporter card you find there into his or her deck. If you do, your opponent draws a card."
+    },
+    {
+     "name": "Metal Hook",
+     "cost": [
+      "Metal",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Before doing damage, you may switch 1 of your opponent's Benched Pokémon with 1 of the Defending Pokémon. If you do, this attack does 20 damage to the new Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    303
+   ]
+  },
+  {
+   "id": "ex2-10",
+   "number": "10",
+   "name": "Sableye",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Supernatural",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Look at your opponent's hand. You may use the effect of a Supporter card you find there as the effect of this attack. (The Supporter card remains in your opponent's hand.)"
+    },
+    {
+     "name": "Dark Bind",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "You may discard a Darkness Energy card attached to Sableye. If you do, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    302
+   ]
+  },
+  {
+   "id": "ex2-11",
+   "number": "11",
+   "name": "Seviper",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Deadly Poison",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "You may discard a Grass Energy card attached to Seviper. If you do, the Defending Pokémon is now Poisoned."
+    },
+    {
+     "name": "Extra Poison",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "If the Defending Pokémon is Pokémon-ex, the Defending Pokémon is now Asleep and Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare Holo",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    336
+   ]
+  },
+  {
+   "id": "ex2-12",
+   "number": "12",
+   "name": "Shiftry",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 120,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Nuzleaf",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Fan Away",
+     "text": "Once during your turn (before your attack), you may flip a coin. If heads, return 1 Energy card attached to the Defending Pokémon to your opponent's hand. This power can't be used if Shiftry is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Light Touch Throw",
+     "cost": [
+      "Grass",
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "80-",
+     "text": "Does 80 damage minus 10 damage for each Energy attached to the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare Holo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    275
+   ]
+  },
+  {
+   "id": "ex2-13",
+   "number": "13",
+   "name": "Solrock",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 70,
+   "types": [
+    "Fighting"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Solar Eclipse",
+     "text": "Once during your turn (before your attack), if Lunatone is in play, you may use this power. Until the end of your turn, Solrock's type is Fire. This power can't be used if Solrock is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Cosmic Draw",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "If your opponent has any Evolved Pokémon in play, draw 3 cards."
+    },
+    {
+     "name": "Solar Blast",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    338
+   ]
+  },
+  {
+   "id": "ex2-14",
+   "number": "14",
+   "name": "Zangoose",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 70,
+   "types": [
+    "Colorless"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Poison Resistance",
+     "text": "Zangoose can't be Poisoned."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Target Slash",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "If the Defending Pokémon is Seviper, this attack does 10 damage plus 30 more damage."
+    },
+    {
+     "name": "Super Slash",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "If the Defending Pokémon is an Evolved Pokémon, this attack does 30 damage plus 30 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Holo",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    335
+   ]
+  },
+  {
+   "id": "ex2-15",
+   "number": "15",
+   "name": "Arcanine",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Growlithe",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Fire Veil",
+     "text": "If Arcanine is your Active Pokémon and is damaged by an opponent's attack (even if Arcanine is Knocked Out), the Attacking Pokémon is now Burned."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Burn Up",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Flip a coin. If tails, discard all Fire Energy cards attached to Arcanine."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    59
+   ]
+  },
+  {
+   "id": "ex2-16",
+   "number": "16",
+   "name": "Espeon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Psychic"
+   ],
+   "evolvesFrom": "Eevee",
+   "attacks": [
+    {
+     "name": "Confuse Ray",
+     "cost": [
+      "Psychic"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Energy Crush",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "Does 20 more damage plus 10 more damage for each Energy attached to all of your opponent's Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    196
+   ]
+  },
+  {
+   "id": "ex2-17",
+   "number": "17",
+   "name": "Golduck",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Psyduck",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Chaos Flash",
+     "text": "Once during your turn (before your attack), if Golduck is your Active Pokémon, you may flip a coin. If heads, the Defending Pokémon (choose 1 if there are 2) is now Confused. This power can't be used if Golduck is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Special Blow",
+     "cost": [
+      "Water",
+      "Psychic"
+     ],
+     "damage": "30+",
+     "text": "If the Defending Pokémon has any Special Energy cards attached to it, this attack does 30 damage plus 40 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    55
+   ]
+  },
+  {
+   "id": "ex2-18",
+   "number": "18",
+   "name": "Kecleon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Colorless"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Energy Variation",
+     "text": "Kecleon's type is the same as every type of basic Energy card attached to Kecleon."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Double Scratch",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20×",
+     "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    352
+   ]
+  },
+  {
+   "id": "ex2-19",
+   "number": "19",
+   "name": "Omastar",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 110,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Omanyte",
+   "attacks": [
+    {
+     "name": "Pull Down",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "If your opponent has any Evolved Pokémon in play, remove the highest Stage Evolution card from each of them and put those cards back into his or her hand."
+    },
+    {
+     "name": "Hydrocannon",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "Does 30 damage plus 20 more damage for each Water Energy attached to Omastar but not used to pay for this attack's Energy cost. You can't add more than 40 damage in this way."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare",
+   "artist": "Kouki Saitou",
+   "dex": [
+    139
+   ]
+  },
+  {
+   "id": "ex2-20",
+   "number": "20",
+   "name": "Pichu",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Lightning"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Baby Evolution",
+     "text": "Once during your turn (before your attack), you may put Pikachu from your hand onto Pichu (this counts as evolving Pichu) and remove all damage counters from Pichu."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Energy Retrieval",
+     "cost": [
+      "Lightning"
+     ],
+     "text": "Search your discard pile for up to 2 basic Energy cards and attach them to 1 of your Pokémon. Put 1 damage counter on that Pokémon for each Energy card attached in this way."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Naoyo Kimura",
+   "dex": [
+    172
+   ]
+  },
+  {
+   "id": "ex2-21",
+   "number": "21",
+   "name": "Sandslash",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Sandshrew",
+   "attacks": [
+    {
+     "name": "Sand Swirl",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "text": "Does 20 damage to each Defending Pokémon. The Defending Pokémon can't retreat until the end of your opponent's next turn."
+    },
+    {
+     "name": "Earthquake",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 0,
+   "rarity": "Rare",
+   "artist": "Kouki Saitou",
+   "dex": [
+    28
+   ]
+  },
+  {
+   "id": "ex2-22",
+   "number": "22",
+   "name": "Shiftry",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 120,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Nuzleaf",
+   "attacks": [
+    {
+     "name": "Feint Attack",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on that Pokémon."
+    },
+    {
+     "name": "Slash",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare",
+   "artist": "Ken Sugimori",
+   "dex": [
+    275
+   ]
+  },
+  {
+   "id": "ex2-23",
+   "number": "23",
+   "name": "Steelix",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 100,
+   "types": [
+    "Metal"
+   ],
+   "evolvesFrom": "Onix",
+   "attacks": [
+    {
+     "name": "Rage",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "Does 10 damage plus 10 more damage for each damage counter on Steelix."
+    },
+    {
+     "name": "Spinning Tail",
+     "cost": [
+      "Metal",
+      "Metal",
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Does 20 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Grass",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 4,
+   "rarity": "Rare",
+   "artist": "Midori Harada",
+   "dex": [
+    208
+   ]
+  },
+  {
+   "id": "ex2-24",
+   "number": "24",
+   "name": "Umbreon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Darkness"
+   ],
+   "evolvesFrom": "Eevee",
+   "attacks": [
+    {
+     "name": "Confuse Ray",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Moon Impact",
+     "cost": [
+      "Darkness",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    197
+   ]
+  },
+  {
+   "id": "ex2-25",
+   "number": "25",
+   "name": "Vaporeon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Eevee",
+   "attacks": [
+    {
+     "name": "Aurora Beam",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "30"
+    },
+    {
+     "name": "Aqua Sonic",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "This attack's damage is not affected by Resistance."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    134
+   ]
+  },
+  {
+   "id": "ex2-26",
+   "number": "26",
+   "name": "Wobbuffet",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 80,
+   "types": [
+    "Psychic"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Safeguard",
+     "text": "Prevent all effects of attacks, including damage, done to Wobbuffet by your opponent's Pokémon-ex."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Flip Over",
+     "cost": [
+      "Psychic",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Wobbuffet does 10 damage to itself, and don't apply Weakness and Resistance to this damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    202
+   ]
+  },
+  {
+   "id": "ex2-27",
+   "number": "27",
+   "name": "Anorith",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Claw Fossil",
+   "attacks": [
+    {
+     "name": "Fast Evolution",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for an Evolution card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+    },
+    {
+     "name": "Pierce",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "30"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    347
+   ]
+  },
+  {
+   "id": "ex2-28",
+   "number": "28",
+   "name": "Anorith",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Claw Fossil",
+   "attacks": [
+    {
+     "name": "Slash",
+     "cost": [
+      "Fighting"
+     ],
+     "damage": "20"
+    },
+    {
+     "name": "Double Scratch",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40×",
+     "text": "Flip 2 coins. This attack does 40 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori",
+   "dex": [
+    347
+   ]
+  },
+  {
+   "id": "ex2-29",
+   "number": "29",
+   "name": "Arbok",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Ekans",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Intimidating Fang",
+     "text": "As long as Arbok is your Active Pokémon, any damage done to your Pokémon by an opponent's attack is reduced by 10 (before applying Weakness and Resistance)."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Toxic",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Midori Harada",
+   "dex": [
+    24
+   ]
+  },
+  {
+   "id": "ex2-30",
+   "number": "30",
+   "name": "Azumarill",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Marill",
+   "attacks": [
+    {
+     "name": "Drizzle",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "If you have Water Energy cards in your hand, attach as many Water Energy cards as you like to any of your Active Pokémon."
+    },
+    {
+     "name": "Max Bubbles",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "30×",
+     "text": "Flip a coin for each Energy attached to all of your Active Pokémon. This attack does 30 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    184
+   ]
+  },
+  {
+   "id": "ex2-31",
+   "number": "31",
+   "name": "Azurill",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Colorless"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Baby Evolution",
+     "text": "Once during your turn (before your attack), you may put Marill from your hand onto Azurill (this counts as evolving Azurill), and remove all damage counters from Azurill."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Jump Catch",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for a Trainer card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    298
+   ]
+  },
+  {
+   "id": "ex2-32",
+   "number": "32",
+   "name": "Baltoy",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Rapid Spin",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any. You switch Baltoy with 1 of your Benched Pokémon, if any."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Midori Harada",
+   "dex": [
+    343
+   ]
+  },
+  {
+   "id": "ex2-33",
+   "number": "33",
+   "name": "Breloom",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Shroomish",
+   "attacks": [
+    {
+     "name": "Super Poison Breath",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Each Defending Pokémon is now Poisoned."
+    },
+    {
+     "name": "Sky Uppercut",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "This attack's damage is not affected by Resistance."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    286
+   ]
+  },
+  {
+   "id": "ex2-34",
+   "number": "34",
+   "name": "Delcatty",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Colorless"
+   ],
+   "evolvesFrom": "Skitty",
+   "attacks": [
+    {
+     "name": "Scratch",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30"
+    },
+    {
+     "name": "Ultra Energy Source",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Does 10 damage times the number of basic Energy cards attached to all of the Active Pokémon (both yours and your opponent's)."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Midori Harada",
+   "dex": [
+    301
+   ]
+  },
+  {
+   "id": "ex2-35",
+   "number": "35",
+   "name": "Electabuzz",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Plasma",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, search your discard pile for a Lightning Energy card and attach it to Electabuzz."
+    },
+    {
+     "name": "Thunder Spear",
+     "cost": [
+      "Lightning",
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Kouki Saitou",
+   "dex": [
+    125
+   ]
+  },
+  {
+   "id": "ex2-36",
+   "number": "36",
+   "name": "Elekid",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Lightning"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Baby Evolution",
+     "text": "Once during your turn (before your attack), you may put Electabuzz from your hand onto Elekid (this counts as evolving Elekid) and remove all damage counters from Elekid."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Gather Energy",
+     "cost": [
+      "Lightning"
+     ],
+     "text": "Search your deck for a basic Energy card and attach it to 1 of your Pokémon. Shuffle your deck afterward."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Kouki Saitou",
+   "dex": [
+    239
+   ]
+  },
+  {
+   "id": "ex2-37",
+   "number": "37",
+   "name": "Fearow",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Colorless"
+   ],
+   "evolvesFrom": "Spearow",
+   "attacks": [
+    {
+     "name": "Double Wing Attack",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Does 20 damage to each Defending Pokémon."
+    },
+    {
+     "name": "Rend",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "If the Defending Pokémon has any damage counters on it, this attack does 30 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 0,
+   "rarity": "Uncommon",
+   "artist": "Aya Kusube",
+   "dex": [
+    22
+   ]
+  },
+  {
+   "id": "ex2-38",
+   "number": "38",
+   "name": "Illumise",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Grass"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Glowing Screen",
+     "text": "As long as Volbeat is in play, any damage done to Illumise by attacks from Fighting Pokémon and Darkness Pokémon is reduced by 30. You can't reduce more than 30 damage even if there is more than 1 Volbeat in play."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Chaotic Noise",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused. If tails, the Defending Pokémon is now Asleep."
+    },
+    {
+     "name": "Pester",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "If the Defending Pokémon is affected by a Special Condition, this attack does 20 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Kyoko Umemoto",
+   "dex": [
+    314
+   ]
+  },
+  {
+   "id": "ex2-39",
+   "number": "39",
+   "name": "Kabuto",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 60,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Mysterious Fossil",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Exoskeleton",
+     "text": "Any damage done to Kabuto by attacks is reduced by 20 (after applying Weakness and Resistance)."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Team Assembly",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for Omanyte, Kabuto, or any Basic Pokémon and put as many of them as you like onto your Bench. Shuffle your deck afterward. Treat the new Benched Pokémon as Basic Pokémon."
+    },
+    {
+     "name": "Pierce",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Uncommon",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    140
+   ]
+  },
+  {
+   "id": "ex2-40",
+   "number": "40",
+   "name": "Kirlia",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Psychic"
+   ],
+   "evolvesFrom": "Ralts",
+   "attacks": [
+    {
+     "name": "Psyshock",
+     "cost": [
+      "Psychic",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Link Blast",
+     "cost": [
+      "Psychic",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "If Kirlia and the Defending Pokémon have a different amount of Energy attached to them, this attack's base damage is 30 instead of 60."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    281
+   ]
+  },
+  {
+   "id": "ex2-41",
+   "number": "41",
+   "name": "Lairon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Metal"
+   ],
+   "evolvesFrom": "Aron",
+   "attacks": [
+    {
+     "name": "Iron Defense",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Lairon during your opponent's next turn."
+    },
+    {
+     "name": "Headbutt",
+     "cost": [
+      "Metal",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Grass",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Uncommon",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    305
+   ]
+  },
+  {
+   "id": "ex2-42",
+   "number": "42",
+   "name": "Lileep",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Root Fossil",
+   "attacks": [
+    {
+     "name": "Influence",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for Omanyte, Kabuto, Aerodactyl, Lileep, or Anorith and put up to 2 of them onto your Bench. Shuffle your deck afterward. Treat the new Benched Pokémon as Basic Pokémon."
+    },
+    {
+     "name": "Time Spiral",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "If your opponent has any Evolved Pokémon in play, choose 1 of them and flip a coin. If heads, remove the highest Stage Evolution card on that Pokémon and have your opponent shuffle it into his or her deck."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Uncommon",
+   "artist": "Midori Harada",
+   "dex": [
+    345
+   ]
+  },
+  {
+   "id": "ex2-43",
+   "number": "43",
+   "name": "Lileep",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Root Fossil",
+   "attacks": [
+    {
+     "name": "Amnesia",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+    },
+    {
+     "name": "Headbutt",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "30"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori",
+   "dex": [
+    345
+   ]
+  },
+  {
+   "id": "ex2-44",
+   "number": "44",
+   "name": "Linoone",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Colorless"
+   ],
+   "evolvesFrom": "Zigzagoon",
+   "attacks": [
+    {
+     "name": "Sniff Out",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Put any 1 card from your discard pile into your hand."
+    },
+    {
+     "name": "Fury Swipes",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20×",
+     "text": "Flip 3 coins. This attack does 20 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 0,
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    264
+   ]
+  },
+  {
+   "id": "ex2-45",
+   "number": "45",
+   "name": "Lombre",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 60,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Lotad",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Rain Dish",
+     "text": "At any time between turns, remove 1 damage counter from Lombre."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Double Scratch",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "30×",
+     "text": "Flip 2 coins. This attack does 30 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Tomokazu Komiya",
+   "dex": [
+    271
+   ]
+  },
+  {
+   "id": "ex2-46",
+   "number": "46",
+   "name": "Lombre",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Lotad",
+   "attacks": [
+    {
+     "name": "Surprise",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Choose 1 card from your opponent's hand without looking. Look at the card you chose, then have your opponent shuffle that card into his or her deck."
+    },
+    {
+     "name": "Fury Swipes",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20×",
+     "text": "Flip 3 coins. This attack does 20 damages times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    271
+   ]
+  },
+  {
+   "id": "ex2-47",
+   "number": "47",
+   "name": "Murkrow",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Surprise",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Choose 1 card from your opponent's hand without looking. Look at the card you chose, then have your opponent shuffle that card into his or her deck."
+    },
+    {
+     "name": "Dark Mind",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    198
+   ]
+  },
+  {
+   "id": "ex2-48",
+   "number": "48",
+   "name": "Nuzleaf",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Seedot",
+   "attacks": [
+    {
+     "name": "Steady Punch",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+    },
+    {
+     "name": "Razor Leaf",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    274
+   ]
+  },
+  {
+   "id": "ex2-49",
+   "number": "49",
+   "name": "Nuzleaf",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Seedot",
+   "attacks": [
+    {
+     "name": "Stun Spore",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Razor Wind",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Flip a coin. If tails, this attack does nothing."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori",
+   "dex": [
+    274
+   ]
+  },
+  {
+   "id": "ex2-50",
+   "number": "50",
+   "name": "Pelipper",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Wingull",
+   "attacks": [
+    {
+     "name": "Water Gun",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "This attack does 30 damage plus 10 more damage for each Water Energy attached to Pelipper but not used to pay for this attack's Energy cost. You can't add more than 20 damage in this way."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 0,
+   "rarity": "Uncommon",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    279
+   ]
+  },
+  {
+   "id": "ex2-51",
+   "number": "51",
+   "name": "Quilava",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Cyndaquil",
+   "attacks": [
+    {
+     "name": "Slash",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    },
+    {
+     "name": "Burning Claw",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "You may discard a Fire Energy card attached to Quilava. If you do, the Defending Pokémon is now Burned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Uncommon",
+   "artist": "Naoyo Kimura",
+   "dex": [
+    156
+   ]
+  },
+  {
+   "id": "ex2-52",
+   "number": "52",
+   "name": "Vigoroth",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Colorless"
+   ],
+   "evolvesFrom": "Slakoth",
+   "attacks": [
+    {
+     "name": "Focus Energy",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "During your next turn, base damage of Vigoroth's Slash is attack is 90 instead of 40."
+    },
+    {
+     "name": "Slash",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori",
+   "dex": [
+    288
+   ]
+  },
+  {
+   "id": "ex2-53",
+   "number": "53",
+   "name": "Volbeat",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Grass"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Uplifting Glow",
+     "text": "As long as Illumise is in play, Volbeat's Retreat Cost is 0."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Toxic Vibration",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned. If tails, the Defending Pokémon is now Asleep."
+    },
+    {
+     "name": "Pester",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "If the Defending Pokémon is affected by a Special Condition, this attack does 20 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Kyoko Umemoto",
+   "dex": [
+    313
+   ]
+  },
+  {
+   "id": "ex2-54",
+   "number": "54",
+   "name": "Wynaut",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Baby Evolution",
+     "text": "Once during your turn (before your attack), you may put Wobbuffet from your hand onto Wynaut (this counts as evolving Wynaut), and remove all damage counters from Wynaut."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Alluring Smile",
+     "cost": [
+      "Psychic"
+     ],
+     "text": "Search your deck for a Basic Pokémon card or Evolution card for each Energy attached to Wynaut, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    360
+   ]
+  },
+  {
+   "id": "ex2-55",
+   "number": "55",
+   "name": "Xatu",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Psychic"
+   ],
+   "evolvesFrom": "Natu",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Healing Wind",
+     "text": "Once during your turn (before your attack), you may remove 1 damage counter from each of your Active Pokémon. This power can't be used if Xatu is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Psyimpact",
+     "cost": [
+      "Psychic",
+      "Colorless"
+     ],
+     "text": "Put 1 damage counter on each of your opponent's Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 0,
+   "rarity": "Uncommon",
+   "artist": "Midori Harada",
+   "dex": [
+    178
+   ]
+  },
+  {
+   "id": "ex2-56",
+   "number": "56",
+   "name": "Aron",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Metal"
+   ],
+   "attacks": [
+    {
+     "name": "Steel Headbutt",
+     "cost": [
+      "Metal",
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Grass",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    304
+   ]
+  },
+  {
+   "id": "ex2-57",
+   "number": "57",
+   "name": "Cacnea",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Grass"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Poison Payback",
+     "text": "If Cacnea is your Active Pokémon and is damaged by an opponent's attack (even if Cacnea is Knocked Out), the Attacking Pokémon is now Poisoned."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Light Punch",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    331
+   ]
+  },
+  {
+   "id": "ex2-58",
+   "number": "58",
+   "name": "Cacnea",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Poison Sting",
+     "cost": [
+      "Grass"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Midori Harada",
+   "dex": [
+    331
+   ]
+  },
+  {
+   "id": "ex2-59",
+   "number": "59",
+   "name": "Cyndaquil",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Tackle",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Singe",
+     "cost": [
+      "Fire"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Naoyo Kimura",
+   "dex": [
+    155
+   ]
+  },
+  {
+   "id": "ex2-60",
+   "number": "60",
+   "name": "Dunsparce",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Strike and Run",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for up to 3 Basic Pokémon and put them onto your Bench. Shuffle your deck afterward. You may switch Dunsparce with 1 of your Benched Pokémon."
+    },
+    {
+     "name": "Sudden Flash",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, each Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    206
+   ]
+  },
+  {
+   "id": "ex2-61",
+   "number": "61",
+   "name": "Duskull",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Surprise",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Choose 1 card from your opponent's hand without looking. Look at the card you chose, then have your opponent shuffle that card into his or her deck."
+    },
+    {
+     "name": "Confuse Ray",
+     "cost": [
+      "Psychic"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Darkness",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Midori Harada",
+   "dex": [
+    355
+   ]
+  },
+  {
+   "id": "ex2-62",
+   "number": "62",
+   "name": "Duskull",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Haunt",
+     "cost": [
+      "Psychic"
+     ],
+     "text": "Put 1 damage counter on the Defending Pokémon."
+    },
+    {
+     "name": "Dark Mind",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Darkness",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Aya Kusube",
+   "dex": [
+    355
+   ]
+  },
+  {
+   "id": "ex2-63",
+   "number": "63",
+   "name": "Eevee",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Signs of Evolution",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for up to 3 cards that evolve from Eevee, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+    },
+    {
+     "name": "Quick Attack",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kouki Saitou",
+   "dex": [
+    133
+   ]
+  },
+  {
+   "id": "ex2-64",
+   "number": "64",
+   "name": "Ekans",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Bind",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Midori Harada",
+   "dex": [
+    23
+   ]
+  },
+  {
+   "id": "ex2-65",
+   "number": "65",
+   "name": "Growlithe",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fire"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Fire Veil",
+     "text": "If Growlithe is your Active Pokémon and is damaged by an opponent's attack (even if Growlithe is Knocked Out), the Attacking Pokémon is now Burned."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Flare",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    58
+   ]
+  },
+  {
+   "id": "ex2-66",
+   "number": "66",
+   "name": "Lotad",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Water"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Rain Dish",
+     "text": "At any time between turns, remove 1 damage counter from Lotad."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Ram",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Tomokazu Komiya",
+   "dex": [
+    270
+   ]
+  },
+  {
+   "id": "ex2-67",
+   "number": "67",
+   "name": "Lotad",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Tackle",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Blot",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Remove 1 damage counter from Lotad."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    270
+   ]
+  },
+  {
+   "id": "ex2-68",
+   "number": "68",
+   "name": "Marill",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Double Bubble",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Flip 2 coins. This attack does 10 damage times the number of heads. If either of the coins is heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    183
+   ]
+  },
+  {
+   "id": "ex2-69",
+   "number": "69",
+   "name": "Natu",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Peck",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Soothing Wave",
+     "cost": [
+      "Psychic"
+     ],
+     "text": "Each Defending Pokémon is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kouki Saitou",
+   "dex": [
+    177
+   ]
+  },
+  {
+   "id": "ex2-70",
+   "number": "70",
+   "name": "Omanyte",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Mysterious Fossil",
+   "attacks": [
+    {
+     "name": "Team Assembly",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for Omanyte, Kabuto, or any Basic Pokémon and put as many of them as you like onto your Bench. Shuffle your deck afterward. Treat the new Benched Pokémon as Basic Pokémon."
+    },
+    {
+     "name": "Bind",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kouki Saitou",
+   "dex": [
+    138
+   ]
+  },
+  {
+   "id": "ex2-71",
+   "number": "71",
+   "name": "Onix",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 80,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Bind",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Rage",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "Does 10 damage plus 10 more damage for each damage counter on Onix."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rarity": "Common",
+   "artist": "Midori Harada",
+   "dex": [
+    95
+   ]
+  },
+  {
+   "id": "ex2-72",
+   "number": "72",
+   "name": "Pikachu",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Scratch",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Pika Bolt",
+     "cost": [
+      "Lightning",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    25
+   ]
+  },
+  {
+   "id": "ex2-73",
+   "number": "73",
+   "name": "Psyduck",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Confusion Wave",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Both Psyduck and the Defending Pokémon are now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kouki Saitou",
+   "dex": [
+    54
+   ]
+  },
+  {
+   "id": "ex2-74",
+   "number": "74",
+   "name": "Ralts",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Hypnosis",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "The Defending Pokémon is now Asleep."
+    },
+    {
+     "name": "Psychic Boom",
+     "cost": [
+      "Psychic"
+     ],
+     "damage": "10×",
+     "text": "Does 10 damage times the amount of Energy attached to the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    280
+   ]
+  },
+  {
+   "id": "ex2-75",
+   "number": "75",
+   "name": "Sandshrew",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Poison Needle",
+     "cost": [
+      "Fighting"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kouki Saitou",
+   "dex": [
+    27
+   ]
+  },
+  {
+   "id": "ex2-76",
+   "number": "76",
+   "name": "Seedot",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Surprise Attack",
+     "cost": [
+      "Grass"
+     ],
+     "damage": "30",
+     "text": "Flip a coin. If tails, this attack does nothing."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    273
+   ]
+  },
+  {
+   "id": "ex2-77",
+   "number": "77",
+   "name": "Seedot",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Tackle",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    273
+   ]
+  },
+  {
+   "id": "ex2-78",
+   "number": "78",
+   "name": "Shroomish",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Growth Spurt",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Attach a Grass Energy card from your hand to Shroomish."
+    },
+    {
+     "name": "Poisonpowder",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "The Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Water",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    285
+   ]
+  },
+  {
+   "id": "ex2-79",
+   "number": "79",
+   "name": "Skitty",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Energy Catch",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your discard pile for a basic Energy card, show it to your opponent, and put it into your hand."
+    },
+    {
+     "name": "Double-edge",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "Skitty does 10 damage to itself."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    300
+   ]
+  },
+  {
+   "id": "ex2-80",
+   "number": "80",
+   "name": "Slakoth",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Lazy Punch",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Slakoth can't attack during your next turn."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    287
+   ]
+  },
+  {
+   "id": "ex2-81",
+   "number": "81",
+   "name": "Spearow",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Super Speed",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Spearow during your opponent's next turn."
+    },
+    {
+     "name": "Peck",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Aya Kusube",
+   "dex": [
+    21
+   ]
+  },
+  {
+   "id": "ex2-82",
+   "number": "82",
+   "name": "Trapinch",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Sand Pit",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "The Defending Pokémon can't retreat until the end of your opponent's next turn."
+    },
+    {
+     "name": "Irongrip",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    328
+   ]
+  },
+  {
+   "id": "ex2-83",
+   "number": "83",
+   "name": "Wailmer",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 80,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Rollout",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    },
+    {
+     "name": "Super Hypno Wave",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "The Defending Pokémon is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    320
+   ]
+  },
+  {
+   "id": "ex2-84",
+   "number": "84",
+   "name": "Wingull",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Supersonic",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    278
+   ]
+  },
+  {
+   "id": "ex2-85",
+   "number": "85",
+   "name": "Zigzagoon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Collect",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Draw a card."
+    },
+    {
+     "name": "Headbutt",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    263
+   ]
+  },
+  {
+   "id": "ex2-86",
+   "number": "86",
+   "name": "Double Full Heal",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Remove all Special Conditions from each of your Active Pokémon."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ryo Ueda"
+  },
+  {
+   "id": "ex2-87",
+   "number": "87",
+   "name": "Lanette's Net Search",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Search your deck for up to 3 different types of Basic Pokémon cards (excluding Baby Pokémon), show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex2-88",
+   "number": "88",
+   "name": "Rare Candy",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Choose 1 of your Basic Pokémon in play. If you have a Stage 1 or Stage 2 card that evolves from that Pokémon in your hand, put that card on the Basic Pokémon. (This counts as evolving that Pokémon.)"
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ryo Ueda"
+  },
+  {
+   "id": "ex2-89",
+   "number": "89",
+   "name": "Wally's Training",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Search your deck for a card that evolves from your Active Pokémon (choose 1 if there are 2) and put it on your Active Pokémon. (This counts as evolving that Pokémon.) Shuffle your deck afterward."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex2-90",
+   "number": "90",
+   "name": "Claw Fossil",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Jagged Stone",
+     "text": "If Claw Fossil is your Active Pokémon and is damaged by an opponent's attack (even if Claw Fossil is Knocked Out), put 1 damage counter on the Attacking Pokémon."
+    }
+   ],
+   "rules": [
+    "Play Claw Fossil as if it were a Basic Pokémon. While in play, Claw Fossil counts as a Colorless Pokémon (instead of a Trainer card). Claw Fossil has no attacks of its own, can't retreat, and can't be affected by any Special Conditions. If Claw Fossil is Knocked Out, it doesn't count as a Knocked Out Pokémon. (Discard it anyway.) At any time during your turn before your attack, you may discard Claw Fossil from play."
+   ],
+   "rarity": "Common",
+   "artist": "Ryo Ueda"
+  },
+  {
+   "id": "ex2-91",
+   "number": "91",
+   "name": "Mysterious Fossil",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Play Mysterious Fossil as if it were a Basic Pokémon. While in play, Mysterious Fossil counts as a Colorless Pokémon (instead of a Trainer card). Mysterious Fossil has no attacks of its own, can't retreat, and can't be affected by any Special Conditions. If Mysterious is Knocked Out, it doesn't count as a Knocked Out Pokémon. (Discard it anyway.) At any time during your turn before your attack, you may discard Mysterious Fossil from play."
+   ],
+   "rarity": "Common",
+   "artist": "Keiji Kinebuchi"
+  },
+  {
+   "id": "ex2-92",
+   "number": "92",
+   "name": "Root Fossil",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Spongy Stone",
+     "text": "At any time between turns, remove 1 damage counter from Root Fossil."
+    }
+   ],
+   "rules": [
+    "Play Root Fossil as if it were a Basic Pokémon. While in play, Root Fossil counts as a Colorless Pokémon (instead of a Trainer card). Root Fossil has no attacks of its own, can't retreat, and can't be affected by any Special Conditions. If Root Fossil is Knocked Out, it doesn't count as a Knocked Out Pokémon. (Discard it anyway.) At any time during your turn before your attack, you may discard Root Fossil from play."
+   ],
+   "rarity": "Common",
+   "artist": "Ryo Ueda"
+  },
+  {
+   "id": "ex2-93",
+   "number": "93",
+   "name": "Multi Energy",
+   "category": "Energy",
+   "subtypes": [
+    "Special"
+   ],
+   "rules": [
+    "Attach Multi Energy to 1 of your Pokémon. While in play, Multi Energy provides every type of Energy but provides only 1 Energy at a time. (Doesn't count as a basic Energy card when not in play.) Multi energy provides Colorless Energy when attached to a Pokémon that already has Special Energy cards attached to it."
+   ],
+   "rarity": "Rare",
+   "artist": "Takumi Akabane"
+  },
+  {
+   "id": "ex2-94",
+   "number": "94",
+   "name": "Aerodactyl ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Colorless"
+   ],
+   "evolvesFrom": "Mysterious Fossil",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Primal Lock",
+     "text": "As long as Aerodactyl ex is in play, your opponent can't play Pokémon Tool cards. Remove any Pokémon Tool cards attached to your opponent's Pokémon and put them into his or her discard pile."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Supersonic",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "The Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Wing Attack",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Hikaru Koike",
+   "dex": [
+    142
+   ]
+  },
+  {
+   "id": "ex2-95",
+   "number": "95",
+   "name": "Aggron ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 150,
+   "types": [
+    "Metal"
+   ],
+   "evolvesFrom": "Lairon",
+   "attacks": [
+    {
+     "name": "Rend",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "If the Defending Pokémon has any damage counters on it, this attack does 30 damage plus 30 more damage."
+    },
+    {
+     "name": "Metal Surge",
+     "cost": [
+      "Metal",
+      "Metal",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Does 20 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    },
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Grass",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 4,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Hikaru Koike",
+   "dex": [
+    306
+   ]
+  },
+  {
+   "id": "ex2-96",
+   "number": "96",
+   "name": "Gardevoir ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 150,
+   "types": [
+    "Psychic"
+   ],
+   "evolvesFrom": "Kirlia",
+   "attacks": [
+    {
+     "name": "Feedback",
+     "cost": [
+      "Psychic",
+      "Colorless"
+     ],
+     "text": "Count the number of cards in your opponent's hand. Put that many damage counters on the Defending Pokémon."
+    },
+    {
+     "name": "Psystorm",
+     "cost": [
+      "Psychic",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Does 10 damage times the total amount of Energy attached to all Pokémon in play."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    },
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Hikaru Koike",
+   "dex": [
+    282
+   ]
+  },
+  {
+   "id": "ex2-97",
+   "number": "97",
+   "name": "Kabutops ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 150,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Kabuto",
+   "attacks": [
+    {
+     "name": "Hydrocutter",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "40×",
+     "text": "Flip a number of coins equal to the amount of Energy attached to Kabutops ex. This attack does 40 damage times the number of heads. You can't flip more than 3 coins in this way."
+    },
+    {
+     "name": "Spiral Drain",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "70",
+     "text": "Remove 2 damage counters from Kabutops ex (remove 1 if there is only 1)."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    },
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Ryo Ueda",
+   "dex": [
+    141
+   ]
+  },
+  {
+   "id": "ex2-98",
+   "number": "98",
+   "name": "Raichu ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Lightning"
+   ],
+   "evolvesFrom": "Pikachu",
+   "attacks": [
+    {
+     "name": "Dazzle Blast",
+     "cost": [
+      "Lightning"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Mega Thunderbolt",
+     "cost": [
+      "Lightning",
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "120",
+     "text": "Discard all Energy cards attached to Raichu ex."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Ryo Ueda",
+   "dex": [
+    26
+   ]
+  },
+  {
+   "id": "ex2-99",
+   "number": "99",
+   "name": "Typhlosion ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 160,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Quilava",
+   "attacks": [
+    {
+     "name": "Ring of Fire",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "The Defending Pokémon is now Burned, and can't retreat until the end of your opponent's next turn."
+    },
+    {
+     "name": "Split Blast",
+     "cost": [
+      "Fire",
+      "Fire",
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "100",
+     "text": "Discard 1 Energy card attached to Typhlosion ex. If your opponent has more than 1 Defending Pokémon, you may do 50 damage to each of them instead."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    },
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Hikaru Koike",
+   "dex": [
+    157
+   ]
+  },
+  {
+   "id": "ex2-100",
+   "number": "100",
+   "name": "Wailord ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1",
+    "ex"
+   ],
+   "hp": 200,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Wailmer",
+   "attacks": [
+    {
+     "name": "Super Deep Dive",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "If you don't have any Benched Pokémon, this attack does nothing. Remove 3 damage counters from Wailord ex. Switch Wailord ex with 1 of your Benched Pokémon."
+    },
+    {
+     "name": "Dwindling Wave",
+     "cost": [
+      "Water",
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "100-",
+     "text": "Does 100 damage minus 10 damage for each damage counter on Wailord ex."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    },
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 5,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Ryo Ueda",
+   "dex": [
+    321
+   ]
+  }
+ ]
+}

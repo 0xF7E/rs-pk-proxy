@@ -1,0 +1,20 @@
+Welcome to some tips and tricks when using these blanks!
+
+– Holosheet
+
+Using the holosheet isn’t an exact science, but with a bit of creativity, it can become your best friend!. I commonly use Color Burn, Multiply, and Color Dodge layers. The opacity varies depending on the background of your image.
+
+– Reverse Holosheet
+
+Using the Reverse Holosheet, as said before, doesn’t have exact settings either. I commonly use a Linear Burn then a Color Dodge layer, but you whatever you feel fit. If you fond a setup that you really like, let me know!
+
+Included in the Psd Font Guide is two layers (one for basic, one for stage 1 / 2) including the reverse holosheet and a Clipping Mask to use for Delta Species ex cards. Delta Species ex cards use the Reverse Holofoil on the border and on the illustration of the Pokémon itself, not the background as opposed to the Cosmos Holofoil.
+
+For Delta Species Holo Rares, apply the holofoil to the Pokémon and the yellow border. For Reverse Holo cards, put the set logo in the bottom right corner of the illustration box, and put the holofoil on the illustration background. For Reverse Holo Rares, put the set logo in the bottom right corner of the illustration box, color the Name and HP the same gold as the Shining symbol, and place the holofoil on the Name, HP, and the background.
+
+– Font Guide
+
+Yes, at the time, I am only providing a Photoshop Font Guide. Many fakers, including myself, use scans of cards to reference font sizes and colors. If you don’t have any of the fonts used in this guide, download the font packet provided in the Pokébeach “Faking Resources and Help - Fake Cards” thread. There are fonts in there that may not be the exact font, but very, very similar that you can replace the font I use with.
+
+
+If you have any more questions, message me on my deviantART (metagross101) or my Pokébeach account (AwesomeEevee).

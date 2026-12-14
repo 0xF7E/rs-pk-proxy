@@ -1,0 +1,1801 @@
+{
+ "set": {
+  "id": "np",
+  "code": "PR-NP",
+  "name": "Nintendo Black Star Promos",
+  "series": "NP",
+  "category": "promo",
+  "printedTotal": 40,
+  "total": 40,
+  "releaseDate": "2003-10-01"
+ },
+ "source": {
+  "repository": "PokemonTCG/pokemon-tcg-data",
+  "ref": "90f27d0e14cefe48ccb2b8922a7a356b2fcf0072",
+  "path": "cards/en/np.json"
+ },
+ "counts": {
+  "all": 40,
+  "Pokemon": 36,
+  "Trainer": 4,
+  "Energy": 0
+ },
+ "cards": [
+  {
+   "id": "np-1",
+   "number": "1",
+   "name": "Kyogre ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 120,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Major Flood",
+     "cost": [
+      "Water",
+      "Water",
+      "Water",
+      "Water"
+     ],
+     "damage": "60",
+     "text": "Discard a Water Energy card attached to Kyogre ex. Does 10 damage to each Benched Pokémon (both yours and your opponent's). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "Hiromichi Sugiyama",
+   "dex": [
+    382
+   ],
+   "availability": "Pokémon Ruby & Sapphire Challenge (Aug 2003); Nintendo Power (Oct 2003); K-Zone AU (Oct 2003)"
+  },
+  {
+   "id": "np-2",
+   "number": "2",
+   "name": "Groudon ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 120,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Major Earthquake",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Fighting",
+      "Fighting"
+     ],
+     "damage": "80",
+     "text": "Discard a Fighting Energy card attached to Groudon ex. Does 10 damage to your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "Kazuo Yazawa",
+   "dex": [
+    383
+   ],
+   "availability": "Pokémon Ruby & Sapphire Challenge (Aug 2003); Nintendo Power (Oct 2003); K-Zone AU (Oct 2003)"
+  },
+  {
+   "id": "np-3",
+   "number": "3",
+   "name": "Treecko",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Tail Slap",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Razor Leaf",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Water",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    252
+   ],
+   "availability": "e-League (Oct 2003)"
+  },
+  {
+   "id": "np-4",
+   "number": "4",
+   "name": "Grovyle",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Treecko",
+   "attacks": [
+    {
+     "name": "Poison Breath",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "The Defending Pokémon is now Poisoned."
+    },
+    {
+     "name": "Swift",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Water",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Midori Harada",
+   "dex": [
+    253
+   ],
+   "availability": "e-League (Oct 2003); Winner and Winner Jumbo variants"
+  },
+  {
+   "id": "np-5",
+   "number": "5",
+   "name": "Mudkip",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Pound",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Fury Swipes",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Ken Sugimori",
+   "dex": [
+    258
+   ],
+   "availability": "European & US POP tournaments (Feb–Jul 2004)"
+  },
+  {
+   "id": "np-6",
+   "number": "6",
+   "name": "Torchic",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Peck",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Fireworks",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "Flip a coin. If tails, discard a Fire Energy card attached to Torchic."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Ken Sugimori",
+   "dex": [
+    255
+   ],
+   "availability": "European & US POP tournaments (Feb–Jul 2004)"
+  },
+  {
+   "id": "np-7",
+   "number": "7",
+   "name": "Treecko",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Tail Slap",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Razor Leaf",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Water",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Ken Sugimori",
+   "dex": [
+    252
+   ],
+   "availability": "European & US POP tournaments (Feb–Jul 2004)"
+  },
+  {
+   "id": "np-8",
+   "number": "8",
+   "name": "Torchic",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Peck",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Fireworks",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "Flip a coin. If tails, discard a Fire Energy card attached to Torchic."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    255
+   ],
+   "availability": "e-League (Sep 2003)"
+  },
+  {
+   "id": "np-9",
+   "number": "9",
+   "name": "Combusken",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Torchic",
+   "attacks": [
+    {
+     "name": "Flare",
+     "cost": [
+      "Fire"
+     ],
+     "damage": "20"
+    },
+    {
+     "name": "Double Kick",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40×",
+     "text": "Flip 2 coins. This attack does 40 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Kouki Saitou",
+   "dex": [
+    256
+   ],
+   "availability": "e-League (Sep 2003); Winner and Winner Jumbo variants"
+  },
+  {
+   "id": "np-10",
+   "number": "10",
+   "name": "Mudkip",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Pound",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Fury Swipes",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    258
+   ],
+   "availability": "e-League (Nov 2003)"
+  },
+  {
+   "id": "np-11",
+   "number": "11",
+   "name": "Marshtomp",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Mudkip",
+   "attacks": [
+    {
+     "name": "Bubble",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Slash",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    259
+   ],
+   "availability": "e-League (Nov 2003); Winner and Winner Jumbo variants"
+  },
+  {
+   "id": "np-12",
+   "number": "12",
+   "name": "Pikachu",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Agility",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Pikachu during your opponent's next turn."
+    },
+    {
+     "name": "Thundershock",
+     "cost": [
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Kouki Saitou",
+   "dex": [
+    25
+   ],
+   "availability": "EX Series Collector's Tin (Nov 2003); Journey Across America 10th Anniversary"
+  },
+  {
+   "id": "np-13",
+   "number": "13",
+   "name": "Meowth",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Plunder",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Before doing damage, discard all Trainer cards attached to the Defending Pokémon (before they affect the damage.)."
+    },
+    {
+     "name": "Scratch",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Kouki Saitou",
+   "dex": [
+    52
+   ],
+   "availability": "EX Series Collector's Tin (Nov 2003)"
+  },
+  {
+   "id": "np-14",
+   "number": "14",
+   "name": "Latias",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 70,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Super Psy",
+     "cost": [
+      "Psychic"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Searing Flame",
+     "cost": [
+      "Fire",
+      "Water"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Promo",
+   "artist": "Ken Sugimori",
+   "dex": [
+    380
+   ],
+   "availability": "Pokémon Heroes: Latios & Latias DVD release (20 Jan 2004)"
+  },
+  {
+   "id": "np-15",
+   "number": "15",
+   "name": "Latios",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 80,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Super Psy",
+     "cost": [
+      "Psychic"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Freeze Dry",
+     "cost": [
+      "Water",
+      "Psychic",
+      "Lightning"
+     ],
+     "damage": "30",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rarity": "Promo",
+   "artist": "Ken Sugimori",
+   "dex": [
+    381
+   ],
+   "availability": "Pokémon Heroes: Latios & Latias DVD release (20 Jan 2004)"
+  },
+  {
+   "id": "np-16",
+   "number": "16",
+   "name": "Treecko",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Pound",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Sporadic Sponging",
+     "cost": [
+      "Grass"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, remove 1 damage counter from Treecko."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Water",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    252
+   ],
+   "availability": "Target snack-bar promotion (Feb 2004); EX Deck Tins"
+  },
+  {
+   "id": "np-17",
+   "number": "17",
+   "name": "Torchic",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Ember",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "Discard a Fire Energy card attached to Torchic."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    255
+   ],
+   "availability": "Target snack-bar promotion (Feb 2004); EX Deck Tins"
+  },
+  {
+   "id": "np-18",
+   "number": "18",
+   "name": "Mudkip",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Surf",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Whirlpool",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    258
+   ],
+   "availability": "Target snack-bar promotion (Feb 2004); EX Deck Tins"
+  },
+  {
+   "id": "np-19",
+   "number": "19",
+   "name": "Whismur",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Supersonic",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Pound",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Kagemaru Himeno",
+   "dex": [
+    293
+   ],
+   "availability": "Target snack-bar promotion (Feb 2004); EX Deck Tins"
+  },
+  {
+   "id": "np-20",
+   "number": "20",
+   "name": "Ludicolo",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 90,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Lombre",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Rain Dish",
+     "text": "At any time between turns, remove 1 damage counter from Ludicolo."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Fury Swipes",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30×",
+     "text": "Flip 3 coins. This attack does 30 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Promo",
+   "artist": "Kouki Saitou",
+   "dex": [
+    272
+   ],
+   "availability": "EX Series Value Pack"
+  },
+  {
+   "id": "np-21",
+   "number": "21",
+   "name": "Jirachi",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "The Third Eye",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Discard an Energy card attached to Jirachi and draw 3 cards."
+    },
+    {
+     "name": "Psywave",
+     "cost": [
+      "Psychic"
+     ],
+     "damage": "10×",
+     "text": "Does 10 damage times the amount of Energy attached to the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    385
+   ],
+   "availability": "Jirachi: Wish Maker DVD release (1 Jun 2004)"
+  },
+  {
+   "id": "np-22",
+   "number": "22",
+   "name": "Beldum",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Metal"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Magnetic Call",
+     "text": "Once during your turn (before your attack), you may flip a coin. If heads, search your deck for a Metal Basic Pokémon and put it onto your Bench. Shuffle your deck afterward. This power can't be used if Beldum is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Metal Charge",
+     "cost": [
+      "Metal",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "Put 1 damage counter on Beldum."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Grass",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Promo",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    374
+   ],
+   "availability": "e-League (Jun 2004)"
+  },
+  {
+   "id": "np-23",
+   "number": "23",
+   "name": "Metang",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Metal"
+   ],
+   "evolvesFrom": "Beldum",
+   "attacks": [
+    {
+     "name": "Metal Load",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your discard pile for a Metal Energy card and attach it to Metang."
+    },
+    {
+     "name": "Metal Claw",
+     "cost": [
+      "Metal",
+      "Colorless"
+     ],
+     "damage": "30"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Grass",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Promo",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    375
+   ],
+   "availability": "Stadium Challenge 2004"
+  },
+  {
+   "id": "np-24",
+   "number": "24",
+   "name": "Chimecho",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 70,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Resonate",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Your opponent switches each Defending Pokémon with his or her Benched Pokémon. If your opponent has only 1 Benched Pokémon, you choose the Defending Pokémon to switch."
+    },
+    {
+     "name": "Healing Sound",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Remove 3 damage counters from each of your Active Pokémon. Each Defending Pokémon is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    358
+   ],
+   "availability": "e-League (Jul 2004)"
+  },
+  {
+   "id": "np-25",
+   "number": "25",
+   "name": "Flygon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 120,
+   "types": [
+    "Colorless"
+   ],
+   "evolvesFrom": "Vibrava",
+   "attacks": [
+    {
+     "name": "Sand Pit",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "The Defending Pokémon can't retreat until the end of your opponent's next turn."
+    },
+    {
+     "name": "Dragonbreath",
+     "cost": [
+      "Grass",
+      "Lightning",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "80",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed. If tails, this attack does nothing."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Colorless",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Lightning",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Promo",
+   "artist": "Kouki Saitou",
+   "dex": [
+    330
+   ],
+   "availability": "e-League (Aug 2004)"
+  },
+  {
+   "id": "np-26",
+   "number": "26",
+   "name": "Tropical Wind",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Flip a coin. If heads, remove 2 damage counters from each Active Pokémon (remove 1 damage counter if a Pokémon has only 1). If tails, each Active Pokémon is now Asleep."
+   ],
+   "rarity": "Promo",
+   "artist": "Sumiyoshi Kizuki",
+   "availability": "2004 World Championships"
+  },
+  {
+   "id": "np-27",
+   "number": "27",
+   "name": "Tropical Tidal Wave",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Flip a coin. If heads, discard all Trainer cards your opponent has in play. If tails, discard all Trainer (excluding Supporter cards) you have in play."
+   ],
+   "rarity": "Promo",
+   "artist": "Sumiyoshi Kizuki",
+   "availability": "2005 World Championships"
+  },
+  {
+   "id": "np-28",
+   "number": "28",
+   "name": "Championship Arena",
+   "category": "Trainer",
+   "subtypes": [
+    "Stadium"
+   ],
+   "rules": [
+    "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card.",
+    "At the end of each player's turn, if that player has 8 or more cards in his or her hand, that player discards a number of cards until that player has 7 cards left in his or her hand."
+   ],
+   "rarity": "Promo",
+   "artist": "Ryo Ueda",
+   "availability": "2005 World Championships"
+  },
+  {
+   "id": "np-29",
+   "number": "29",
+   "name": "Celebi",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Leaf Slice",
+     "cost": [
+      "Grass",
+      "Colorless"
+     ],
+     "damage": "20×",
+     "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    251
+   ],
+   "availability": "EX Collector's Carry Tin; EX Value Pack; Celebi: The Voice of the Forest Brazilian theatrical release"
+  },
+  {
+   "id": "np-30",
+   "number": "30",
+   "name": "Suicune",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Pure Body",
+     "text": "Whenever you attach a Water Energy card from your hand to Suicune, discard an Energy card attached to Suicune. (You can't attach a Water Energy card from your hand if Suicune has no Energy cards attached.)"
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Hypno Wave",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "Flip a coin. If heads, this attack does 30 damage plus 20 more damage. If tails, this attack does 30 damage and the Defending Pokémon is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Atsuko Nishida",
+   "dex": [
+    245
+   ],
+   "availability": "EX Collector's Carry Tin; EX Value Pack; Deluxe Gift Set; Celebi: The Voice of the Forest Brazilian theatrical release"
+  },
+  {
+   "id": "np-31",
+   "number": "31",
+   "name": "Moltres ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Fire"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Synchronized Lift",
+     "text": "As long as you have Articuno ex and Zapdos ex in play, the Retreat Cost for Moltres ex is 0."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Flame Gift",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "You may move a Fire Energy card attached to Moltres ex to 1 of your Pokémon."
+    },
+    {
+     "name": "Scorching Wing",
+     "cost": [
+      "Fire",
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "90",
+     "text": "Discard all Fire Energy attached to Moltres ex."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "Ken Ikuji",
+   "dex": [
+    146
+   ],
+   "availability": "EX Collector's Window Tins"
+  },
+  {
+   "id": "np-32",
+   "number": "32",
+   "name": "Articuno ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Water"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Synchronized Lift",
+     "text": "As long as you have Zapdos ex and Moltres ex in play, the Retreat Cost for Articuno ex is 0."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Ice Gift",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "You may move a Water Energy attached to Articuno ex to 1 of your Pokémon."
+    },
+    {
+     "name": "Freezing Wing",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Metal",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "Nakaoka",
+   "dex": [
+    144
+   ],
+   "availability": "EX Collector's Window Tins"
+  },
+  {
+   "id": "np-33",
+   "number": "33",
+   "name": "Zapdos ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Lightning"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Synchronized Lift",
+     "text": "As long as you have Articuno ex and Moltres ex in play, the Retreat Cost for Zapdos ex is 0."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Thunder Gift",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "You may move a Lightning Energy card attached to Zapdos ex to 1 of your Pokémon."
+    },
+    {
+     "name": "Lightning Wing",
+     "cost": [
+      "Lightning",
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Does 10 damage to 1 of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "K. Hoshiba",
+   "dex": [
+    145
+   ],
+   "availability": "EX Collector's Window Tins"
+  },
+  {
+   "id": "np-34",
+   "number": "34",
+   "name": "Typhlosion",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 110,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Quilava",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Burning Aura",
+     "text": "As long as Typhlosion is your Active Pokémon, put 1 damage counter on each Active Pokémon (both yours and your opponent's) between turns."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Flickering Flames",
+     "cost": [
+      "Fire"
+     ],
+     "damage": "20",
+     "text": "The Defending Pokémon is now Asleep."
+    },
+    {
+     "name": "Rage",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "Does 50 damage plus 10 more damage for each damage counter on Typhlosion."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Hajime Kusajima",
+   "dex": [
+    157
+   ],
+   "availability": "Value Pack II; Epic Collection Value Boxes"
+  },
+  {
+   "id": "np-35",
+   "number": "35",
+   "name": "Pikachu δ",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Metal"
+   ],
+   "attacks": [
+    {
+     "name": "Thunder Wave",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Iron Tail",
+     "cost": [
+      "Metal",
+      "Colorless"
+     ],
+     "damage": "20×",
+     "text": "Flip a coin until you get tails. This attack does 20 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Ryo Ueda",
+   "dex": [
+    25
+   ],
+   "availability": "Value Pack; Pokémon Official Magazine Summer Special (Scandinavia)"
+  },
+  {
+   "id": "np-36",
+   "number": "36",
+   "name": "Tropical Tidal Wave",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Flip a coin. If heads, discard all Trainer cards your opponent has in play. If tails, discard all Trainer cards (excluding Supporter cards) you have in play."
+   ],
+   "rarity": "Promo",
+   "artist": "Sumiyoshi Kizuki",
+   "availability": "2006 World Championships"
+  },
+  {
+   "id": "np-37",
+   "number": "37",
+   "name": "Kyogre ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Water"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Frenzy",
+     "text": "As long as your opponent has Groudon, Groudon ex, Rayquaza, or Rayquaza ex in play. Kyogre ex's attacks do 40 more damage to the Defending Pokémon (before applying Weakness and Resistance)."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Aqua Supply",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "You may attach a basic Energy card from your hand to 1 of your Pokémon."
+    },
+    {
+     "name": "Tsunami",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "Does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "Ryo Ueda",
+   "dex": [
+    382
+   ],
+   "availability": "EX Collector's Tins"
+  },
+  {
+   "id": "np-38",
+   "number": "38",
+   "name": "Groudon ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Fighting"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Frenzy",
+     "text": "As long as your opponent has Kyogre, Kyogre ex, Rayquaza, or Rayquaza ex in play, Groudon ex's attacks do 40 more damage to the Defending Pokémon (before applying Weakness and Resistance)."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Mix-Up",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "Flip a coin. If heads, your opponent discards the top card from his or her deck."
+    },
+    {
+     "name": "Earthquake",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "Ryo Ueda",
+   "dex": [
+    383
+   ],
+   "availability": "EX Collector's Tins"
+  },
+  {
+   "id": "np-39",
+   "number": "39",
+   "name": "Rayquaza ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Colorless"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Frenzy",
+     "text": "As long as your opponent has Kyogre, Kyogre ex, Groudon, or Groudon ex in play, Rayquaza ex's attacks do 40 damage to the Defending Pokémon (before applying Weakness and Resistance)."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Dragon Bind",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Twister",
+     "cost": [
+      "Fire",
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Flip 2 coins. If both are tails, this attack does nothing. For each heads, discard an Energy attached to the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Colorless",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Water",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Promo",
+   "artist": "Ryo Ueda",
+   "dex": [
+    384
+   ],
+   "availability": "EX Collector's Tins"
+  },
+  {
+   "id": "np-40",
+   "number": "40",
+   "name": "Mew",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Psywave",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Does 10 damage times the amount of Energy attached to the Defending Pokémon."
+    },
+    {
+     "name": "Devolution Beam",
+     "cost": [
+      "Psychic"
+     ],
+     "text": "Flip a coin. If heads, choose 1 of either player's Evolved Pokémon, remove the highest stage Evolution card from that Pokémon, and put it into that player's hand."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Promo",
+   "artist": "Masakazu Fukuda",
+   "dex": [
+    151
+   ],
+   "availability": "Value Box; Trainer's Challenge Set"
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "note": "Printings in one group share one drawing, checked against scans on 2026-12-01; see research/reprint-art.md. The first ID in a group names the image files in images/.",
+ "groups": [
+  {
+   "name": "Energy Removal 2",
+   "ids": [
+    "ex1-80",
+    "ex6-89",
+    "ex10-82",
+    "ex16-74"
+   ]
+  },
+  {
+   "name": "Energy Switch",
+   "ids": [
+    "ex1-82",
+    "ex6-90",
+    "ex10-84",
+    "ex16-75"
+   ]
+  },
+  {
+   "name": "Lady Outing",
+   "ids": [
+    "ex1-83",
+    "ex8-87"
+   ]
+  },
+  {
+   "name": "Poké Ball",
+   "ids": [
+    "ex1-86",
+    "ex6-95"
+   ]
+  },
+  {
+   "name": "PokéNav",
+   "ids": [
+    "ex1-88",
+    "ex9-81",
+    "ex14-83"
+   ]
+  },
+  {
+   "name": "Professor Birch",
+   "ids": [
+    "ex1-89",
+    "ex9-82",
+    "ex16-80"
+   ]
+  },
+  {
+   "name": "Energy Search",
+   "ids": [
+    "ex1-90",
+    "ex10-94",
+    "ex14-86"
+   ]
+  },
+  {
+   "name": "Potion",
+   "ids": [
+    "ex1-91",
+    "ex6-101"
+   ]
+  },
+  {
+   "name": "Switch",
+   "ids": [
+    "ex1-92",
+    "ex6-102",
+    "ex11-102",
+    "ex15-83"
+   ]
+  },
+  {
+   "name": "Darkness Energy",
+   "ids": [
+    "ex1-93",
+    "ex11-103",
+    "ex13-94",
+    "ex16-87"
+   ]
+  },
+  {
+   "name": "Metal Energy",
+   "ids": [
+    "ex1-94",
+    "ex10-97",
+    "ex11-107",
+    "ex13-95",
+    "ex16-88"
+   ]
+  },
+  {
+   "name": "Kirlia",
+   "ids": [
+    "ex2-40",
+    "ex15-32"
+   ]
+  },
+  {
+   "name": "Ralts",
+   "ids": [
+    "ex2-74",
+    "ex15-60"
+   ]
+  },
+  {
+   "name": "Double Full Heal",
+   "ids": [
+    "ex2-86",
+    "ex9-76",
+    "ex14-77"
+   ]
+  },
+  {
+   "name": "Lanette's Net Search",
+   "ids": [
+    "ex2-87",
+    "ex9-77"
+   ]
+  },
+  {
+   "name": "Rare Candy",
+   "ids": [
+    "ex2-88",
+    "ex9-83"
+   ]
+  },
+  {
+   "name": "Wally's Training",
+   "ids": [
+    "ex2-89",
+    "ex9-85"
+   ]
+  },
+  {
+   "name": "Buffer Piece",
+   "ids": [
+    "ex3-83",
+    "ex15-72"
+   ]
+  },
+  {
+   "name": "Energy Recycle System",
+   "ids": [
+    "ex3-84",
+    "ex10-81",
+    "ex16-73"
+   ]
+  },
+  {
+   "name": "Mr. Briney's Compassion",
+   "ids": [
+    "ex3-87",
+    "pop2-8"
+   ]
+  },
+  {
+   "name": "TV Reporter",
+   "ids": [
+    "ex3-88",
+    "pop2-11",
+    "ex15-82"
+   ]
+  },
+  {
+   "name": "Dual Ball",
+   "ids": [
+    "ex4-72",
+    "ex11-89",
+    "ex14-78"
+   ]
+  },
+  {
+   "name": "Warp Point",
+   "ids": [
+    "ex4-85",
+    "ex10-93",
+    "ex14-84"
+   ]
+  },
+  {
+   "name": "Bill's Maintenance",
+   "ids": [
+    "ex6-87",
+    "ex14-71",
+    "pop5-6"
+   ]
+  },
+  {
+   "name": "Celio's Network",
+   "ids": [
+    "ex6-88",
+    "ex14-73"
+   ]
+  },
+  {
+   "name": "Great Ball",
+   "ids": [
+    "ex6-92",
+    "ex11-90",
+    "ex16-77"
+   ]
+  },
+  {
+   "name": "Pokémon Reversal",
+   "ids": [
+    "ex6-97",
+    "ex10-88"
+   ]
+  },
+  {
+   "name": "Super Scoop Up",
+   "ids": [
+    "ex6-99",
+    "ex11-100"
+   ]
+  },
+  {
+   "name": "Copycat",
+   "ids": [
+    "ex7-83",
+    "ex15-73"
+   ]
+  },
+  {
+   "name": "Master Ball",
+   "ids": [
+    "ex8-88",
+    "ex11-99",
+    "ex16-78"
+   ]
+  },
+  {
+   "name": "Professor Cozmo's Discovery",
+   "ids": [
+    "ex8-90",
+    "ex13-89"
+   ]
+  },
+  {
+   "name": "Boost Energy",
+   "ids": [
+    "ex8-93",
+    "ex10-98",
+    "ex15-87",
+    "pop5-8"
+   ]
+  },
+  {
+   "name": "Heal Energy",
+   "ids": [
+    "ex8-94",
+    "pop4-8"
+   ]
+  },
+  {
+   "name": "Scramble Energy",
+   "ids": [
+    "ex8-95",
+    "pop4-10",
+    "ex15-89"
+   ]
+  },
+  {
+   "name": "Scott",
+   "ids": [
+    "ex9-84",
+    "ex16-81"
+   ]
+  },
+  {
+   "name": "Multi Energy",
+   "ids": [
+    "ex9-89",
+    "ex13-96",
+    "ex16-89"
+   ]
+  },
+  {
+   "name": "Poké Ball",
+   "ids": [
+    "ex10-87",
+    "ex14-82"
+   ]
+  },
+  {
+   "name": "Professor Elm's Training Method",
+   "ids": [
+    "ex10-89",
+    "ex15-79"
+   ]
+  },
+  {
+   "name": "Potion",
+   "ids": [
+    "ex10-95",
+    "ex11-101",
+    "ex14-87"
+   ]
+  },
+  {
+   "name": "Cyclone Energy",
+   "ids": [
+    "ex10-99",
+    "ex16-90"
+   ]
+  },
+  {
+   "name": "Warp Energy",
+   "ids": [
+    "ex10-100",
+    "ex16-91"
+   ]
+  },
+  {
+   "name": "Holon Mentor",
+   "ids": [
+    "ex11-93",
+    "ex15-75"
+   ]
+  },
+  {
+   "name": "Holon Energy FF",
+   "ids": [
+    "ex11-104",
+    "ex15-84"
+   ]
+  },
+  {
+   "name": "Claw Fossil",
+   "ids": [
+    "ex12-78",
+    "ex13-91"
+   ]
+  },
+  {
+   "name": "Mysterious Fossil",
+   "ids": [
+    "ex12-79",
+    "ex13-92",
+    "ex16-85"
+   ]
+  },
+  {
+   "name": "Root Fossil",
+   "ids": [
+    "ex12-80",
+    "ex16-86"
+   ]
+  },
+  {
+   "name": "Mr. Stone's Project",
+   "ids": [
+    "ex13-88",
+    "ex15-77"
+   ]
+  },
+  {
+   "name": "Rare Candy",
+   "ids": [
+    "ex13-90",
+    "pop5-7"
+   ]
+  },
+  {
+   "name": "δ Rainbow Energy",
+   "ids": [
+    "ex13-98",
+    "ex15-88",
+    "pop5-9"
+   ]
+  },
+  {
+   "name": "Double Rainbow Energy",
+   "ids": [
+    "ex14-88",
+    "pop5-4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "format": "RS–PK",
+ "formatAliases": [
+  "RS-PK",
+  "EX format",
+  "Ruby & Sapphire – Power Keepers"
+ ],
+ "snapshot": {
+  "repository": "PokemonTCG/pokemon-tcg-data",
+  "ref": "90f27d0e14cefe48ccb2b8922a7a356b2fcf0072",
+  "retrievedAt": "2026-11-30",
+  "scopeNote": "Offline card-data cache only. It does not encode rendered support, layout, or asset availability."
+ },
+ "scope": {
+  "main": [
+   "ex1",
+   "ex2",
+   "ex3",
+   "ex4",
+   "ex5",
+   "ex6",
+   "ex7",
+   "ex8",
+   "ex9",
+   "ex10",
+   "ex11",
+   "ex12",
+   "ex13",
+   "ex14",
+   "ex15",
+   "ex16"
+  ],
+  "pop": [
+   "pop1",
+   "pop2",
+   "pop3",
+   "pop4",
+   "pop5"
+  ],
+  "promo": [
+   "np"
+  ],
+  "categories": {
+   "main": {
+    "label": "Main expansion",
+    "definition": "The 16 EX Series main expansions, ex1 Ruby & Sapphire (2003-07) through ex16 Power Keepers (2007-02). Legal in RS–PK by definition."
+   },
+   "pop": {
+    "label": "POP Series promo set",
+    "definition": "Pokémon Organized Play promo sets released during the RS–PK window. POP Series 1–5 are the ones included by RS–PK references; POP Series 6–9 are DP-era and excluded."
+   },
+   "promo": {
+    "label": "Nintendo Black Star Promo",
+    "definition": "Nintendo Black Star Promos 001–040, the complete English NP run (October 2003 – September 2006). Individual cards were distributed through leagues, tins, Value Packs, magazines, and championships."
+   }
+  }
+ },
+ "totals": {
+  "sets": 22,
+  "cards": 1847,
+  "Pokemon": 1565,
+  "Trainer": 207,
+  "Energy": 75
+ },
+ "byCategory": {
+  "main": {
+   "sets": 16,
+   "cards": 1722,
+   "Pokemon": 1458,
+   "Trainer": 194,
+   "Energy": 70
+  },
+  "pop": {
+   "sets": 5,
+   "cards": 85,
+   "Pokemon": 71,
+   "Trainer": 9,
+   "Energy": 5
+  },
+  "promo": {
+   "sets": 1,
+   "cards": 40,
+   "Pokemon": 36,
+   "Trainer": 4,
+   "Energy": 0
+  }
+ },
+ "bySubtype": {
+  "Basic": 907,
+  "ex": 152,
+  "Item": 82,
+  "Pokémon Tool": 25,
+  "Rocket's Secret Machine": 5,
+  "Special": 51,
+  "Stadium": 34,
+  "Stage 1": 509,
+  "Stage 2": 173,
+  "Star": 27,
+  "Supporter": 55,
+  "Technical Machine": 6
+ },
+ "missing": [],
+ "duplicates": {
+  "uniqueNames": 875,
+  "sharedNameGroups": 420,
+  "cardsInSharedGroups": 1392,
+  "crossSetGroups": 390,
+  "crossSetCards": 1300,
+  "withinSetGroups": 30,
+  "withinSetCards": 92
+ },
+ "sets": [
+  {
+   "id": "ex1",
+   "code": "RS",
+   "name": "Ruby & Sapphire",
+   "category": "main",
+   "releaseDate": "2003-07-01",
+   "printedTotal": 109,
+   "total": 109,
+   "cardCount": 109,
+   "counts": {
+    "all": 109,
+    "Pokemon": 87,
+    "Trainer": 13,
+    "Energy": 9
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex1.json"
+  },
+  {
+   "id": "ex2",
+   "code": "SS",
+   "name": "Sandstorm",
+   "category": "main",
+   "releaseDate": "2003-09-18",
+   "printedTotal": 100,
+   "total": 100,
+   "cardCount": 100,
+   "counts": {
+    "all": 100,
+    "Pokemon": 92,
+    "Trainer": 7,
+    "Energy": 1
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex2.json"
+  },
+  {
+   "id": "ex3",
+   "code": "DR",
+   "name": "Dragon",
+   "category": "main",
+   "releaseDate": "2003-11-24",
+   "printedTotal": 97,
+   "total": 100,
+   "cardCount": 100,
+   "counts": {
+    "all": 100,
+    "Pokemon": 93,
+    "Trainer": 7,
+    "Energy": 0
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex3.json"
+  },
+  {
+   "id": "ex4",
+   "code": "MA",
+   "name": "Team Magma vs Team Aqua",
+   "category": "main",
+   "releaseDate": "2004-03-01",
+   "printedTotal": 95,
+   "total": 97,
+   "cardCount": 97,
+   "counts": {
+    "all": 97,
+    "Pokemon": 77,
+    "Trainer": 17,
+    "Energy": 3
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex4.json"
+  },
+  {
+   "id": "ex5",
+   "code": "HL",
+   "name": "Hidden Legends",
+   "category": "main",
+   "releaseDate": "2004-06-01",
+   "printedTotal": 101,
+   "total": 102,
+   "cardCount": 102,
+   "counts": {
+    "all": 102,
+    "Pokemon": 93,
+    "Trainer": 9,
+    "Energy": 0
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex5.json"
+  },
+  {
+   "id": "ex6",
+   "code": "RG",
+   "name": "FireRed & LeafGreen",
+   "category": "main",
+   "releaseDate": "2004-09-01",
+   "printedTotal": 112,
+   "total": 116,
+   "cardCount": 116,
+   "counts": {
+    "all": 116,
+    "Pokemon": 99,
+    "Trainer": 16,
+    "Energy": 1
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex6.json"
+  },
+  {
+   "id": "ex7",
+   "code": "TRR",
+   "name": "Team Rocket Returns",
+   "category": "main",
+   "releaseDate": "2004-11-01",
+   "printedTotal": 109,
+   "total": 111,
+   "cardCount": 111,
+   "counts": {
+    "all": 111,
+    "Pokemon": 97,
+    "Trainer": 12,
+    "Energy": 2
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex7.json"
+  },
+  {
+   "id": "ex8",
+   "code": "DX",
+   "name": "Deoxys",
+   "category": "main",
+   "releaseDate": "2005-02-01",
+   "printedTotal": 107,
+   "total": 108,
+   "cardCount": 108,
+   "counts": {
+    "all": 108,
+    "Pokemon": 96,
+    "Trainer": 9,
+    "Energy": 3
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex8.json"
+  },
+  {
+   "id": "ex9",
+   "code": "EM",
+   "name": "Emerald",
+   "category": "main",
+   "releaseDate": "2005-05-01",
+   "printedTotal": 106,
+   "total": 107,
+   "cardCount": 107,
+   "counts": {
+    "all": 107,
+    "Pokemon": 86,
+    "Trainer": 11,
+    "Energy": 10
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex9.json"
+  },
+  {
+   "id": "ex10",
+   "code": "UF",
+   "name": "Unseen Forces",
+   "category": "main",
+   "releaseDate": "2005-08-01",
+   "printedTotal": 115,
+   "total": 145,
+   "cardCount": 145,
+   "counts": {
+    "all": 145,
+    "Pokemon": 124,
+    "Trainer": 16,
+    "Energy": 5
+   },
+   "numbering": "numeric+letters",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex10.json"
+  },
+  {
+   "id": "ex11",
+   "code": "DS",
+   "name": "Delta Species",
+   "category": "main",
+   "releaseDate": "2005-10-31",
+   "printedTotal": 113,
+   "total": 114,
+   "cardCount": 114,
+   "counts": {
+    "all": 114,
+    "Pokemon": 95,
+    "Trainer": 14,
+    "Energy": 5
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex11.json"
+  },
+  {
+   "id": "ex12",
+   "code": "LM",
+   "name": "Legend Maker",
+   "category": "main",
+   "releaseDate": "2006-02-01",
+   "printedTotal": 92,
+   "total": 93,
+   "cardCount": 93,
+   "counts": {
+    "all": 93,
+    "Pokemon": 82,
+    "Trainer": 9,
+    "Energy": 2
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex12.json"
+  },
+  {
+   "id": "ex13",
+   "code": "HP",
+   "name": "Holon Phantoms",
+   "category": "main",
+   "releaseDate": "2006-05-01",
+   "printedTotal": 110,
+   "total": 111,
+   "cardCount": 111,
+   "counts": {
+    "all": 111,
+    "Pokemon": 91,
+    "Trainer": 9,
+    "Energy": 11
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex13.json"
+  },
+  {
+   "id": "ex14",
+   "code": "CG",
+   "name": "Crystal Guardians",
+   "category": "main",
+   "releaseDate": "2006-08-01",
+   "printedTotal": 100,
+   "total": 100,
+   "cardCount": 100,
+   "counts": {
+    "all": 100,
+    "Pokemon": 82,
+    "Trainer": 17,
+    "Energy": 1
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex14.json"
+  },
+  {
+   "id": "ex15",
+   "code": "DF",
+   "name": "Dragon Frontiers",
+   "category": "main",
+   "releaseDate": "2006-11-01",
+   "printedTotal": 101,
+   "total": 101,
+   "cardCount": 101,
+   "counts": {
+    "all": 101,
+    "Pokemon": 83,
+    "Trainer": 12,
+    "Energy": 6
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex15.json"
+  },
+  {
+   "id": "ex16",
+   "code": "PK",
+   "name": "Power Keepers",
+   "category": "main",
+   "releaseDate": "2007-02-02",
+   "printedTotal": 108,
+   "total": 108,
+   "cardCount": 108,
+   "counts": {
+    "all": 108,
+    "Pokemon": 81,
+    "Trainer": 16,
+    "Energy": 11
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/ex16.json"
+  },
+  {
+   "id": "pop1",
+   "name": "POP Series 1",
+   "category": "pop",
+   "releaseDate": "2004-09-01",
+   "printedTotal": 17,
+   "total": 17,
+   "cardCount": 17,
+   "counts": {
+    "all": 17,
+    "Pokemon": 17,
+    "Trainer": 0,
+    "Energy": 0
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/pop1.json"
+  },
+  {
+   "id": "pop2",
+   "name": "POP Series 2",
+   "category": "pop",
+   "releaseDate": "2005-08-01",
+   "printedTotal": 17,
+   "total": 17,
+   "cardCount": 17,
+   "counts": {
+    "all": 17,
+    "Pokemon": 13,
+    "Trainer": 4,
+    "Energy": 0
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/pop2.json"
+  },
+  {
+   "id": "pop3",
+   "name": "POP Series 3",
+   "category": "pop",
+   "releaseDate": "2006-04-01",
+   "printedTotal": 17,
+   "total": 17,
+   "cardCount": 17,
+   "counts": {
+    "all": 17,
+    "Pokemon": 15,
+    "Trainer": 2,
+    "Energy": 0
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/pop3.json"
+  },
+  {
+   "id": "pop4",
+   "name": "POP Series 4",
+   "category": "pop",
+   "releaseDate": "2006-08-01",
+   "printedTotal": 17,
+   "total": 17,
+   "cardCount": 17,
+   "counts": {
+    "all": 17,
+    "Pokemon": 14,
+    "Trainer": 1,
+    "Energy": 2
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/pop4.json"
+  },
+  {
+   "id": "pop5",
+   "name": "POP Series 5",
+   "category": "pop",
+   "releaseDate": "2007-03-01",
+   "printedTotal": 17,
+   "total": 17,
+   "cardCount": 17,
+   "counts": {
+    "all": 17,
+    "Pokemon": 12,
+    "Trainer": 2,
+    "Energy": 3
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/pop5.json"
+  },
+  {
+   "id": "np",
+   "code": "PR-NP",
+   "name": "Nintendo Black Star Promos",
+   "category": "promo",
+   "releaseDate": "2003-10-01",
+   "printedTotal": 40,
+   "total": 40,
+   "cardCount": 40,
+   "counts": {
+    "all": 40,
+    "Pokemon": 36,
+    "Trainer": 4,
+    "Energy": 0
+   },
+   "numbering": "numeric",
+   "missingNumbers": [],
+   "duplicateNumbers": [],
+   "shortfall": 0,
+   "file": "sets/np.json"
+  }
+ ]
+}

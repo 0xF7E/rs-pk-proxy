@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+/dist/
+
+# Downloads, local overrides and rendered cards
+/images/
+/proxies/
+/examples/photocraft/
+/decklists/
+/personal/
+/archive/
+/research/*/
+proxxied*.pdf
+card_images_*/
+
+# Machine-specific configuration and optional macOS launcher
+/.pokemonproxy.json
+/Make Proxies.app/
+/fonts/*
+!/fonts/README.md

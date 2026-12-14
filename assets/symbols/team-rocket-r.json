@@ -1,0 +1,74 @@
+{
+ "file": "team-rocket-r.png",
+ "size": [
+  530,
+  616
+ ],
+ "px_per_template_px": 8,
+ "body_box_px": [
+  58,
+  58,
+  472,
+  558
+ ],
+ "body_size_px": [
+  414,
+  500
+ ],
+ "body_size_template_px": [
+  51.75,
+  62.5
+ ],
+ "pokemon_measured_body_box_template_px": [
+  623.1,
+  866.6,
+  674.9,
+  929.1
+ ],
+ "fill_gradient": {
+  "direction_tx_ty": [
+   0.633,
+   0.774
+  ],
+  "note": "s=(dx*tx+dy*ty) rescaled 0..1 over the silhouette; tx,ty = position 0..1 in the body box; stops measured on the Trainer average (brightest 60% of core fill pixels near each end)",
+  "stop_0_rgb": [
+   209,
+   109,
+   63
+  ],
+  "stop_1_rgb": [
+   187,
+   87,
+   55
+  ]
+ },
+ "lighting": {
+  "height_map": "gaussian blur of silhouette, sigma 2.00 template px",
+  "normal_z_scale": 2.5,
+  "light_dir_xyz": [
+   -0.551,
+   -0.652,
+   0.521
+  ],
+  "ambient": 0.5,
+  "k": 1.0,
+  "note": "brightness = base * (ambient + k*max(0,n.l)) / median over the core, times 0.9; light from the top left"
+ },
+ "dark_edge": {
+  "width_template_px": 1.1,
+  "max_darkening": 0.85,
+  "min_darkening": 0.1,
+  "note": "fill*(1-strength*falloff), strength by facing (bottom-right strong)"
+ },
+ "halo_rgb": [
+  214,
+  204,
+  197
+ ],
+ "halo_width_template_px": 3.5,
+ "halo_feather_sigma_template_px": 1.4,
+ "silhouette_path_px": [
+  "M 144 58 L 282 85 C 401 108 472 169 472 241 C 472 305 431 344 373 366 Q 364 369 368 379 L 442 553 Q 445 559 438 558 L 344 546 Q 340 545 338 542 L 259 411 C 244 386 230 379 203 374 Q 174 369 168 398 L 144 517 Q 143 523 137 522 L 62 512 Q 57 511 58 506 L 138 62 Q 139 57 144 58 Z",
+  "M 251 133 C 323 135 368 179 368 244 C 368 301 341 323 291 321 L 220 310 Q 196 306 200 285 L 224 151 Q 228 130 251 133 Z"
+ ]
+}

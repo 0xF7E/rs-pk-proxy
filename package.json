@@ -1,0 +1,9 @@
+{
+  "name": "pokemon-proxy-cli",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "proxy": "python3 scripts/proxy.py",
+    "proof": "python3 scripts/proof.py"
+  }
+}

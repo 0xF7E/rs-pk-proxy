@@ -1,0 +1,927 @@
+{
+  "italic": [
+    {
+      "text": "(before your attack)",
+      "evidence": [
+        "ex7-15",
+        "ex7-31",
+        "ex7-4",
+        "ex10-1",
+        "ex10-48",
+        "ex11-35",
+        "ex13-3",
+        "ex13-76",
+        "ex16-21",
+        "ex6-4"
+      ]
+    },
+    {
+      "text": "(Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "evidence": [
+        "ex12-83",
+        "ex8-107",
+        "ex12-53",
+        "ex10-103",
+        "ex11-2",
+        "ex12-34",
+        "ex3-100",
+        "ex3-16"
+      ]
+    },
+    {
+      "text": "(after applying Weakness and Resistance)",
+      "evidence": [
+        "ex10-108",
+        "ex11-107",
+        "ex12-34"
+      ]
+    },
+    {
+      "text": "(before applying Weakness and Resistance)",
+      "evidence": [
+        "ex10-96",
+        "ex7-95",
+        "ex8-92",
+        "ex10-108"
+      ]
+    },
+    {
+      "text": "(both yours and your opponent's)",
+      "evidence": [
+        "ex7-87",
+        "ex14-85",
+        "ex12-53"
+      ]
+    },
+    {
+      "text": "(Has no effect other than providing Energy.)",
+      "evidence": [
+        "ex12-81",
+        "ex11-21"
+      ]
+    },
+    {
+      "text": "(Doesn't count as a basic Energy card.)",
+      "evidence": [
+        "ex10-96",
+        "ex7-95",
+        "ex11-107"
+      ]
+    },
+    {
+      "text": "(Doesn't count as a basic Energy card when not in play and has no effect other than providing Energy.)",
+      "evidence": [
+        "ex7-94"
+      ]
+    },
+    {
+      "text": "(even if Claw Fossil is Knocked Out)",
+      "evidence": [
+        "ex12-78",
+        "ex13-91",
+        "ex16-84"
+      ]
+    }
+  ],
+  "upright": [
+    {
+      "text": "(excluding Pokémon-ex)",
+      "evidence": [
+        "ex3-87",
+        "ex10-103",
+        "ex10-48",
+        "ex16-21"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Unown, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "evidence": [
+        "ex10-A",
+        "ex10-Q"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Ditto, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "evidence": [
+        "ex11-35",
+        "ex11-38",
+        "ex6-4"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Deoxys, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "evidence": [
+        "ex13-3",
+        "ex8-16"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Deoxys ex, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "evidence": [
+        "ex8-97",
+        "ex9-93"
+      ]
+    },
+    {
+      "text": "(You must still do anything else required for that attack.)",
+      "evidence": [
+        "ex10-15",
+        "ex11-38"
+      ]
+    },
+    {
+      "text": "(as well as a Trainer card)",
+      "evidence": [
+        "ex12-79",
+        "ex12-78",
+        "ex13-91",
+        "ex16-84"
+      ]
+    },
+    {
+      "text": "(Discard it anyway.)",
+      "evidence": [
+        "ex12-79",
+        "ex12-78",
+        "ex13-91",
+        "ex16-84"
+      ]
+    },
+    {
+      "text": "(1 if there is only 1)",
+      "evidence": [
+        "ex12-34",
+        "ex3-100"
+      ]
+    },
+    {
+      "text": "(excluding Pokémon-ex and Pokémon that has an owner in its name)",
+      "evidence": [
+        "ex5-84",
+        "ex6-91"
+      ]
+    },
+    {
+      "text": "(This counts as evolving that Pokémon.)",
+      "evidence": [
+        "ex13-90",
+        "ex5-8"
+      ]
+    },
+    {
+      "text": "(except for Supporter cards)",
+      "evidence": [
+        "ex10-7",
+        "ex11-2"
+      ]
+    },
+    {
+      "text": "(after applying effects to the Retreat Cost)",
+      "evidence": [
+        "ex3-16",
+        "ex7-16"
+      ]
+    },
+    {
+      "text": "(remove 1 if there is only 1)",
+      "evidence": [
+        "ex3-26",
+        "ex5-65"
+      ]
+    },
+    {
+      "text": "(remove 1 damage counter if that Pokémon has only 1)",
+      "evidence": [
+        "ex10-95",
+        "ex11-101"
+      ]
+    },
+    {
+      "text": "(excluding the one you discarded)",
+      "evidence": [
+        "ex10-48",
+        "ex13-14"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Pichu)",
+      "evidence": [
+        "ex13-76",
+        "ex16-21"
+      ]
+    },
+    {
+      "text": "(excluding Pokémon-ex and Pokémon that has Dark or an owner in its name)",
+      "evidence": [
+        "ex10-83",
+        "ex10-85"
+      ]
+    },
+    {
+      "text": "(You draw your cards first.)",
+      "evidence": [
+        "ex7-86"
+      ]
+    },
+    {
+      "text": "(including this one)",
+      "evidence": [
+        "ex5-92",
+        "ex16-83"
+      ]
+    },
+    {
+      "text": "(excluding Pokémon-ex and Ditto)",
+      "evidence": [
+        "ex6-4"
+      ]
+    },
+    {
+      "text": "(excluding Pokémon that has δ on its card)",
+      "evidence": [
+        "ex13-14"
+      ]
+    }
+  ],
+  "unchecked": [
+    {
+      "text": "(you still need the necessary Energy to use Cheer On)",
+      "count": 2,
+      "cards": [
+        "ex3-7",
+        "ex3-8"
+      ]
+    },
+    {
+      "text": "(including Magneton)",
+      "count": 2,
+      "cards": [
+        "ex16-16",
+        "ex3-17"
+      ]
+    },
+    {
+      "text": "(all if there are less than 3)",
+      "count": 2,
+      "cards": [
+        "ex11-64",
+        "ex5-12"
+      ]
+    },
+    {
+      "text": "(The Supporter card remains in your opponent's discard pile.)",
+      "count": 2,
+      "cards": [
+        "ex10-C",
+        "ex5-17"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Rain Castform, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "count": 2,
+      "cards": [
+        "ex11-26",
+        "ex5-23"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Snow-cloud Castform, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "count": 2,
+      "cards": [
+        "ex11-29",
+        "ex5-25"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Sunny Castform, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "count": 2,
+      "cards": [
+        "ex11-31",
+        "ex5-26"
+      ]
+    },
+    {
+      "text": "(all if there are less than 4)",
+      "count": 2,
+      "cards": [
+        "ex11-85",
+        "ex5-27"
+      ]
+    },
+    {
+      "text": "(Any cards attached to Castform, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "count": 2,
+      "cards": [
+        "ex11-34",
+        "ex5-30"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Igglybuff)",
+      "count": 2,
+      "cards": [
+        "ex14-21",
+        "ex5-37"
+      ]
+    },
+    {
+      "text": "(all if there are less than 6)",
+      "count": 2,
+      "cards": [
+        "ex5-90",
+        "ex6-93"
+      ]
+    },
+    {
+      "text": "(excluding this one)",
+      "count": 2,
+      "cards": [
+        "ex6-1",
+        "ex7-6"
+      ]
+    },
+    {
+      "text": "(All if there are less than 5.)",
+      "count": 2,
+      "cards": [
+        "ex10-N",
+        "ex6-19"
+      ]
+    },
+    {
+      "text": "(excluding Pokémon that already have a Pokémon Tool attached to them)",
+      "count": 2,
+      "cards": [
+        "ex10-H",
+        "ex6-23"
+      ]
+    },
+    {
+      "text": "(or Evolution card)",
+      "count": 2,
+      "cards": [
+        "ex11-95",
+        "ex6-48"
+      ]
+    },
+    {
+      "text": "(If you don't reveal a Basic Pokémon, shuffle all the revealed cards back into your deck.)",
+      "count": 2,
+      "cards": [
+        "ex6-70",
+        "ex7-51"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Magby)",
+      "count": 2,
+      "cards": [
+        "ex12-58",
+        "ex7-24"
+      ]
+    },
+    {
+      "text": "(choose 1 if there are 2)",
+      "count": 2,
+      "cards": [
+        "ex7-37",
+        "ex9-85"
+      ]
+    },
+    {
+      "text": "(If an effect of this attack is prevented, this attack does nothing.)",
+      "count": 2,
+      "cards": [
+        "ex10-J",
+        "ex7-99"
+      ]
+    },
+    {
+      "text": "(You still have to pay for that attack's Energy cost.)",
+      "count": 2,
+      "cards": [
+        "ex14-80",
+        "ex8-89"
+      ]
+    },
+    {
+      "text": "(or evolves into Pokémon-ex)",
+      "count": 2,
+      "cards": [
+        "ex15-89",
+        "ex8-95"
+      ]
+    },
+    {
+      "text": "(Doesn't count as a Basic card.)",
+      "count": 2,
+      "cards": [
+        "ex9-86",
+        "ex9-88"
+      ]
+    },
+    {
+      "text": "(except for Darkness and Metal Energy cards)",
+      "count": 2,
+      "cards": [
+        "ex14-17",
+        "ex9-91"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Elekid)",
+      "count": 2,
+      "cards": [
+        "ex10-23",
+        "ex15-48"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Smoochum)",
+      "count": 2,
+      "cards": [
+        "ex10-31",
+        "ex15-64"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Wynaut)",
+      "count": 2,
+      "cards": [
+        "ex12-71",
+        "ex16-70"
+      ]
+    },
+    {
+      "text": "(yours or your opponent's)",
+      "count": 2,
+      "cards": [
+        "ex12-85",
+        "ex15-12"
+      ]
+    },
+    {
+      "text": "(You still need the necessary Energy to use each attack.)",
+      "count": 2,
+      "cards": [
+        "ex12-88",
+        "ex13-19"
+      ]
+    },
+    {
+      "text": "(including Minun)",
+      "count": 1,
+      "cards": [
+        "ex3-7"
+      ]
+    },
+    {
+      "text": "(including Plusle)",
+      "count": 1,
+      "cards": [
+        "ex3-8"
+      ]
+    },
+    {
+      "text": "(Any other effects of attacks still happen.)",
+      "count": 1,
+      "cards": [
+        "ex3-20"
+      ]
+    },
+    {
+      "text": "(Kingdra ex doesn't have to pay for that attack's Energy cost.)",
+      "count": 1,
+      "cards": [
+        "ex3-92"
+      ]
+    },
+    {
+      "text": "(You can't have more than 10 cards in your hand in this way.)",
+      "count": 1,
+      "cards": [
+        "ex5-32"
+      ]
+    },
+    {
+      "text": "(even if Machoke is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex5-41"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Feebas.)",
+      "count": 1,
+      "cards": [
+        "ex5-61"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Vulpix.)",
+      "count": 1,
+      "cards": [
+        "ex5-81"
+      ]
+    },
+    {
+      "text": "(This attack can be used even if Snorlax is Asleep.)",
+      "count": 1,
+      "cards": [
+        "ex6-15"
+      ]
+    },
+    {
+      "text": "(excluding Pokémon-ex and Baby Pokémon.)",
+      "count": 1,
+      "cards": [
+        "ex6-21"
+      ]
+    },
+    {
+      "text": "(even if Kakuna is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex6-36"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Magikarp.)",
+      "count": 1,
+      "cards": [
+        "ex6-67"
+      ]
+    },
+    {
+      "text": "(Doesn't count as a basic Energy card when not in play.)",
+      "count": 1,
+      "cards": [
+        "ex6-103"
+      ]
+    },
+    {
+      "text": "(You must still do anything else in order to use that attack.)",
+      "count": 1,
+      "cards": [
+        "ex6-106"
+      ]
+    },
+    {
+      "text": "(No matter what type that Pokémon is, Clefable ex's type is still Colorless.)",
+      "count": 1,
+      "cards": [
+        "ex6-106"
+      ]
+    },
+    {
+      "text": "(this counts as Knocking Out Electrode ex)",
+      "count": 1,
+      "cards": [
+        "ex6-107"
+      ]
+    },
+    {
+      "text": "(No matter what type that Pokémon is, Dark Hypno's type is still Psychic Darkness.)",
+      "count": 1,
+      "cards": [
+        "ex7-6"
+      ]
+    },
+    {
+      "text": "(No matter what type that Pokémon is, Togetic's type is still Colorless.)",
+      "count": 1,
+      "cards": [
+        "ex7-14"
+      ]
+    },
+    {
+      "text": "(even if Dark Sandslash is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex7-18"
+      ]
+    },
+    {
+      "text": "(even if Qwilfish is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex7-27"
+      ]
+    },
+    {
+      "text": "(Don't apply Weakness and Resistance.)",
+      "count": 1,
+      "cards": [
+        "ex7-40"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Dark Pupitar.)",
+      "count": 1,
+      "cards": [
+        "ex7-40"
+      ]
+    },
+    {
+      "text": "(excluding Mantine)",
+      "count": 1,
+      "cards": [
+        "ex7-45"
+      ]
+    },
+    {
+      "text": "(No matter what type that Pokémon is, Togepi's type is still Colorless.)",
+      "count": 1,
+      "cards": [
+        "ex7-50"
+      ]
+    },
+    {
+      "text": "(this counts as devolving that Pokémon)",
+      "count": 1,
+      "cards": [
+        "ex7-91"
+      ]
+    },
+    {
+      "text": "(this counts as evolving that Pokémon)",
+      "count": 1,
+      "cards": [
+        "ex7-91"
+      ]
+    },
+    {
+      "text": "(Any cards attached to that Pokémon, damage counters, Special Conditions, and effects on it are now on the new Pokémon.)",
+      "count": 1,
+      "cards": [
+        "ex7-92"
+      ]
+    },
+    {
+      "text": "(even if Rocket's Hitmonchan ex is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex7-98"
+      ]
+    },
+    {
+      "text": "(even if Xatu is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex8-29"
+      ]
+    },
+    {
+      "text": "(both if there are 2)",
+      "count": 1,
+      "cards": [
+        "ex8-50"
+      ]
+    },
+    {
+      "text": "(even if Natu is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex8-66"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Wurmple.)",
+      "count": 1,
+      "cards": [
+        "ex8-82"
+      ]
+    },
+    {
+      "text": "(excluding Pokémon-ex and Baby Pokémon)",
+      "count": 1,
+      "cards": [
+        "ex8-103"
+      ]
+    },
+    {
+      "text": "(including Latias Star)",
+      "count": 1,
+      "cards": [
+        "ex8-105"
+      ]
+    },
+    {
+      "text": "(excluding Baby Pokémon)",
+      "count": 1,
+      "cards": [
+        "ex9-77"
+      ]
+    },
+    {
+      "text": "(Ignore this effect if you don't have any Benched Pokémon.)",
+      "count": 1,
+      "cards": [
+        "ex10-6"
+      ]
+    },
+    {
+      "text": "(including Slowbro)",
+      "count": 1,
+      "cards": [
+        "ex10-13"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Cleffa)",
+      "count": 1,
+      "cards": [
+        "ex10-21"
+      ]
+    },
+    {
+      "text": "(even if Hitmontop is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex10-26"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Tyrogue)",
+      "count": 1,
+      "cards": [
+        "ex10-33"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Eevee.)",
+      "count": 1,
+      "cards": [
+        "ex10-55"
+      ]
+    },
+    {
+      "text": "(even if Lugia ex is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex10-105"
+      ]
+    },
+    {
+      "text": "(If your opponent doesn't have any Benched Pokémon or other Active Pokémon, this attack does nothing.)",
+      "count": 1,
+      "cards": [
+        "ex10-R"
+      ]
+    },
+    {
+      "text": "(excluding Mewtwo)",
+      "count": 1,
+      "cards": [
+        "ex11-12"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Azurill)",
+      "count": 1,
+      "cards": [
+        "ex11-20"
+      ]
+    },
+    {
+      "text": "(all if that Pokémon is more than 1 type)",
+      "count": 1,
+      "cards": [
+        "ex12-10"
+      ]
+    },
+    {
+      "text": "(excluding any Shiftry)",
+      "count": 1,
+      "cards": [
+        "ex12-12"
+      ]
+    },
+    {
+      "text": "(excluding Supporter cards)",
+      "count": 1,
+      "cards": [
+        "ex12-20"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Cascoon.)",
+      "count": 1,
+      "cards": [
+        "ex12-30"
+      ]
+    },
+    {
+      "text": "(all if there are less than 5)",
+      "count": 1,
+      "cards": [
+        "ex12-38"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Grimer.)",
+      "count": 1,
+      "cards": [
+        "ex12-54"
+      ]
+    },
+    {
+      "text": "(even if Wurmple is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex12-70"
+      ]
+    },
+    {
+      "text": "(You discard your Pokémon first.)",
+      "count": 1,
+      "cards": [
+        "ex12-75"
+      ]
+    },
+    {
+      "text": "(all if there are less than 7)",
+      "count": 1,
+      "cards": [
+        "ex13-9"
+      ]
+    },
+    {
+      "text": "(even if Wigglytuff is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex14-13"
+      ]
+    },
+    {
+      "text": "(This counts as evolving Shuppet.)",
+      "count": 1,
+      "cards": [
+        "ex14-40"
+      ]
+    },
+    {
+      "text": "(You discard first.)",
+      "count": 1,
+      "cards": [
+        "ex14-91"
+      ]
+    },
+    {
+      "text": "(The Supporter card remains in your opponent's hand.)",
+      "count": 1,
+      "cards": [
+        "ex15-5"
+      ]
+    },
+    {
+      "text": "(this counts as evolving Vulpix)",
+      "count": 1,
+      "cards": [
+        "ex15-8"
+      ]
+    },
+    {
+      "text": "(These cards remain face up for the rest of the game.)",
+      "count": 1,
+      "cards": [
+        "ex15-76"
+      ]
+    },
+    {
+      "text": "(You may choose the same Pokémon more than once.)",
+      "count": 1,
+      "cards": [
+        "ex16-3"
+      ]
+    },
+    {
+      "text": "(even if Vigoroth is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex16-41"
+      ]
+    },
+    {
+      "text": "(Ignore this effect if your opponent has only 1 Pokémon.)",
+      "count": 1,
+      "cards": [
+        "ex16-45"
+      ]
+    },
+    {
+      "text": "(even if Carvanha is Knocked Out)",
+      "count": 1,
+      "cards": [
+        "ex16-47"
+      ]
+    },
+    {
+      "text": "(No matter what type that Pokémon is, Shiftry ex's type is still Darkness.)",
+      "count": 1,
+      "cards": [
+        "ex16-97"
+      ]
+    }
+  ]
+}

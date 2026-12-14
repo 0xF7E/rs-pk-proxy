@@ -1,0 +1,3931 @@
+{
+ "set": {
+  "id": "ex4",
+  "code": "MA",
+  "name": "Team Magma vs Team Aqua",
+  "series": "EX",
+  "category": "main",
+  "printedTotal": 95,
+  "total": 97,
+  "releaseDate": "2004-03-01"
+ },
+ "source": {
+  "repository": "PokemonTCG/pokemon-tcg-data",
+  "ref": "90f27d0e14cefe48ccb2b8922a7a356b2fcf0072",
+  "path": "cards/en/ex4.json"
+ },
+ "counts": {
+  "all": 97,
+  "Pokemon": 77,
+  "Trainer": 17,
+  "Energy": 3
+ },
+ "cards": [
+  {
+   "id": "ex4-1",
+   "number": "1",
+   "name": "Team Aqua's Cacturne",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Aqua's Cacnea",
+   "attacks": [
+    {
+     "name": "Dark Bind",
+     "cost": [
+      "Darkness"
+     ],
+     "damage": "10",
+     "text": "You may discard a Darkness Energy card attached to Team Aqua's Cacturne. If you do, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Poison Barb",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "The Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "This Pokémon is both Grass Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "K. Utsunomiya",
+   "dex": [
+    332
+   ]
+  },
+  {
+   "id": "ex4-2",
+   "number": "2",
+   "name": "Team Aqua's Crawdaunt",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Water",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Aqua's Corphish",
+   "attacks": [
+    {
+     "name": "Aqua Reverse",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Before doing damage, you may choose 1 of your opponent's Benched Pokémon that has Team Magma in its name and switch it with 1 of the Defending Pokémon. Your opponent chooses the Defending Pokémon to switch."
+    },
+    {
+     "name": "Deep Impact",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "If the Defending Pokémon already has any damage counters on it, the Defending Pokémon is now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rules": [
+    "This Pokémon is both Water Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "Nakaoka",
+   "dex": [
+    342
+   ]
+  },
+  {
+   "id": "ex4-3",
+   "number": "3",
+   "name": "Team Aqua's Kyogre",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 100,
+   "types": [
+    "Water",
+    "Darkness"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Power Saver",
+     "text": "As long as the number of Pokémon in play (both yours and your opponent's) that has Team Aqua in its name is 3 or less, Team Aqua's Kyogre can't attack."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Aqua Trip",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused. If tails, the Defending Pokémon is now Asleep."
+    },
+    {
+     "name": "Aqua Smash",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "If the Defending Pokémon is affected by a Special Condition, this attack does 50 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rules": [
+    "This Pokémon is both Water Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "K. Hoshiba",
+   "dex": [
+    382
+   ]
+  },
+  {
+   "id": "ex4-4",
+   "number": "4",
+   "name": "Team Aqua's Manectric",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Lightning",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Aqua's Electrike",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Power Shift",
+     "text": "Once during your turn (before your attack), you may move any number of basic Energy cards attached to 1 of your Pokémon with Team Aqua in its name to another of your Pokémon. This power can't be used if Team Aqua's Manectric is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Thunderspark",
+     "cost": [
+      "Lightning",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Does 10 damage to each Benched Pokémon (both yours and your opponent's) that has Energy cards attached to it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rules": [
+    "This Pokémon is both Lightning Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "K. Utsunomiya",
+   "dex": [
+    310
+   ]
+  },
+  {
+   "id": "ex4-5",
+   "number": "5",
+   "name": "Team Aqua's Sharpedo",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Aqua's Carvanha",
+   "attacks": [
+    {
+     "name": "Rage",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "Does 10 damage plus 10 more damage for each damage counter on Team Aqua's Sharpedo."
+    },
+    {
+     "name": "Aqua Slash",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Team Aqua's Sharpedo can't attack during your next turn."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 0,
+   "rules": [
+    "This Pokémon is both Water Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "Katsura Tabata",
+   "dex": [
+    319
+   ]
+  },
+  {
+   "id": "ex4-6",
+   "number": "6",
+   "name": "Team Aqua's Walrein",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 120,
+   "types": [
+    "Water",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Aqua's Sealeo",
+   "attacks": [
+    {
+     "name": "Power Blow",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10+",
+     "text": "Does 10 damage plus 10 more damage for each Energy attached to Team Aqua's Walrein."
+    },
+    {
+     "name": "Hydro Reverse",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "You may return any number of basic Water Energy cards attached to all of your Pokémon to your hand. If you do, this attack does 50 damage plus 10 more damage for each Energy you returned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    },
+    {
+     "type": "Metal",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "This Pokémon is both Water Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "Ken Ikuji",
+   "dex": [
+    365
+   ]
+  },
+  {
+   "id": "ex4-7",
+   "number": "7",
+   "name": "Team Magma's Aggron",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2"
+   ],
+   "hp": 120,
+   "types": [
+    "Fighting",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Magma's Lairon",
+   "attacks": [
+    {
+     "name": "Crush",
+     "cost": [
+      "Fighting"
+     ],
+     "damage": "30×",
+     "text": "Flip a coin for each Energy attached to Team Magma's Aggron. This attack does 30 damage times the number of heads."
+    },
+    {
+     "name": "Land Stream",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "You may discard any number of basic Energy cards attached to Team Magma's Aggron. If you do, this attack does 50 damage plus 20 more damage for each basic Energy card you discarded."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    },
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "This Pokémon is both Fighting Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "Hiromichi Sugiyama",
+   "dex": [
+    306
+   ]
+  },
+  {
+   "id": "ex4-8",
+   "number": "8",
+   "name": "Team Magma's Claydol",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Psychic",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Magma's Baltoy",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Magma Switch",
+     "text": "Once during your turn (before your attack), you may move an Energy card attached to your Pokémon with Team Magma in its name to another of your Pokémon. This power can't be used if Team Magma's Claydol is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Dark Hand",
+     "cost": [
+      "Psychic",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40+",
+     "text": "If you have more cards in your hand than your opponent, this attack does 40 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "This Pokémon is both Psychic Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "Zu-Ka",
+   "dex": [
+    344
+   ]
+  },
+  {
+   "id": "ex4-9",
+   "number": "9",
+   "name": "Team Magma's Groudon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 100,
+   "types": [
+    "Fighting",
+    "Darkness"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Power Saver",
+     "text": "As long as the number of Pokémon in play (both yours and your opponent's) that has Team Magma in its name is 3 or less, Team Magma's Groudon can't attack."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Linear Attack",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    },
+    {
+     "name": "Pulverize",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "If the Defending Pokémon already has at least 2 damage counters on it, this attack does 50 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rules": [
+    "This Pokémon is both Fighting Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "Kazuo Yazawa",
+   "dex": [
+    383
+   ]
+  },
+  {
+   "id": "ex4-10",
+   "number": "10",
+   "name": "Team Magma's Houndoom",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Fire",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Magma's Houndour",
+   "attacks": [
+    {
+     "name": "Roasting Heat",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "If the Defending Pokémon is Burned, this attack does 30 damage plus 20 more damage."
+    },
+    {
+     "name": "Magma Spurt",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30×",
+     "text": "Discard the top 5 cards from your deck. This attack does 30 damage times the number of Fire and Fighting basic Energy cards discarded in this way."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rules": [
+    "This Pokémon is both Fire Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "Ken Ikuji",
+   "dex": [
+    229
+   ]
+  },
+  {
+   "id": "ex4-11",
+   "number": "11",
+   "name": "Team Magma's Rhydon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 90,
+   "types": [
+    "Fighting",
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Magma's Rhyhorn",
+   "attacks": [
+    {
+     "name": "Magma Jab",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "This attack's damage is not affected by Resistance."
+    },
+    {
+     "name": "Shoot Down",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "If the Defending Pokémon has Team Aqua in its name, the Defending Pokémon is now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "This Pokémon is both Fighting Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "T. Honda",
+   "dex": [
+    112
+   ]
+  },
+  {
+   "id": "ex4-12",
+   "number": "12",
+   "name": "Team Magma's Torkoal",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 80,
+   "types": [
+    "Fire",
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Magma Burn",
+     "cost": [
+      "Fire"
+     ],
+     "damage": "10",
+     "text": "Discard the top card from your opponent's deck, and flip a coin. If tails, discard a Fire Energy attached to Team Magma's Torkoal."
+    },
+    {
+     "name": "Hot Air",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "Discard a Fire Energy attached to Team Magma's Torkoal and your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "This Pokémon is both Fire Darkness type."
+   ],
+   "rarity": "Rare Holo",
+   "artist": "K. Hoshiba",
+   "dex": [
+    324
+   ]
+  },
+  {
+   "id": "ex4-13",
+   "number": "13",
+   "name": "Raichu",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Lightning"
+   ],
+   "evolvesFrom": "Pikachu",
+   "attacks": [
+    {
+     "name": "Spark",
+     "cost": [
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Does 10 damage to 2 of your opponent's Benched Pokémon (1 if there is only 1). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    },
+    {
+     "name": "Kerzap",
+     "cost": [
+      "Lightning",
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "40+",
+     "text": "Flip a coin. If heads, this attack does 40 damage plus 40 more damage to the Defending Pokémon and discard all Lightning Energy cards attached to Raichu."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Ken Sugimori",
+   "dex": [
+    26
+   ]
+  },
+  {
+   "id": "ex4-14",
+   "number": "14",
+   "name": "Team Aqua's Crawdaunt",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Team Aqua's Corphish",
+   "attacks": [
+    {
+     "name": "Poison Reaction",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "If the Defending Pokémon is Poisoned, this attack does 20 damage plus 20 more damage."
+    },
+    {
+     "name": "Double Claw",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "Flip 2 coins. This attack does 30 damage plus 20 more damage for each heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Nakaoka",
+   "dex": [
+    342
+   ]
+  },
+  {
+   "id": "ex4-15",
+   "number": "15",
+   "name": "Team Aqua's Mightyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Aqua's Poochyena",
+   "attacks": [
+    {
+     "name": "Bite",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "damage": "20"
+    },
+    {
+     "name": "Mystic Fang",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "If the Defending Pokémon is Pokémon-ex, the Defending Pokémon is now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    262
+   ]
+  },
+  {
+   "id": "ex4-16",
+   "number": "16",
+   "name": "Team Aqua's Sealeo",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Team Aqua's Spheal",
+   "attacks": [
+    {
+     "name": "Aqua Trance",
+     "cost": [
+      "Water"
+     ],
+     "damage": "20",
+     "text": "At the end of your opponent's next turn, the Defending Pokémon is now Asleep."
+    },
+    {
+     "name": "Super Hypnoblast",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "If the Defending Pokémon is Asleep, this attack does 30 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Metal",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "T. Honda",
+   "dex": [
+    364
+   ]
+  },
+  {
+   "id": "ex4-17",
+   "number": "17",
+   "name": "Team Aqua's Seviper",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 80,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Call for Family",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for a Grass Basic Pokémon or Basic Pokémon with Team Aqua in its name and put it onto your Bench. Shuffle your deck afterward."
+    },
+    {
+     "name": "Thick Poison",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused and Poisoned. If tails, the Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare",
+   "artist": "Jungo Suzuki",
+   "dex": [
+    336
+   ]
+  },
+  {
+   "id": "ex4-18",
+   "number": "18",
+   "name": "Team Aqua's Sharpedo",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Team Aqua's Carvanha",
+   "attacks": [
+    {
+     "name": "Slow-Acting Poison",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "At the end of your opponent's next turn, the Defending Pokémon is now Poisoned."
+    },
+    {
+     "name": "Aqua Smash",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "If the Defending Pokémon is affected by a Special Condition, this attack does 50 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 0,
+   "rarity": "Rare",
+   "artist": "Katsura Tabata",
+   "dex": [
+    319
+   ]
+  },
+  {
+   "id": "ex4-19",
+   "number": "19",
+   "name": "Team Magma's Camerupt",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Team Magma's Numel",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Overheat",
+     "text": "Once during your turn (before your attack), you may search your discard pile for a basic Energy card and attach it to Team Magma's Camerupt. Put 2 damage counters on Team Mamga's Camerupt. This power can't be used if Team Magma's Camerupt is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Flame Ball",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "You may move a Fire Energy card attached to Team Magma's Camerupt to 1 of your Benched Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare",
+   "artist": "Katsura Tabata",
+   "dex": [
+    323
+   ]
+  },
+  {
+   "id": "ex4-20",
+   "number": "20",
+   "name": "Team Magma's Lairon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Team Magma's Aron",
+   "attacks": [
+    {
+     "name": "Body Slam",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Tackle",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "50"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare",
+   "artist": "Hiromichi Sugiyama",
+   "dex": [
+    305
+   ]
+  },
+  {
+   "id": "ex4-21",
+   "number": "21",
+   "name": "Team Magma's Mightyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Magma's Poochyena",
+   "attacks": [
+    {
+     "name": "Overrun",
+     "cost": [
+      "Fighting"
+     ],
+     "damage": "10",
+     "text": "Choose 1 of your opponent's Benched Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    },
+    {
+     "name": "Bite Off",
+     "cost": [
+      "Darkness",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40+",
+     "text": "If the Defending Pokémon is Pokémon-ex, this attack does 40 damage plus 40 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    262
+   ]
+  },
+  {
+   "id": "ex4-22",
+   "number": "22",
+   "name": "Team Magma's Rhydon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Team Magma's Rhyhorn",
+   "attacks": [
+    {
+     "name": "Second Strike",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "If the Defending Pokémon already has at least 2 damage counters on it, this attack does 20 damage plus 20 more damage."
+    },
+    {
+     "name": "Land Crush",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Flip a coin. If tails, discard an Energy card attached to Team Magma's Rhydon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Rare",
+   "artist": "T. Honda",
+   "dex": [
+    112
+   ]
+  },
+  {
+   "id": "ex4-23",
+   "number": "23",
+   "name": "Team Magma's Zangoose",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 70,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Call for Family",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for a Colorless Basic Pokémon or Basic Pokémon with Team Magma in its name and put it onto your Bench. Shuffle your deck afterward."
+    },
+    {
+     "name": "Team Play",
+     "cost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Does 10 damage times the number of Pokémon in play with Team Magma in its name."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare",
+   "artist": "Zu-Ka",
+   "dex": [
+    335
+   ]
+  },
+  {
+   "id": "ex4-24",
+   "number": "24",
+   "name": "Team Aqua's Cacnea",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Grass",
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Paralyzing Gaze",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Pin Missile",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Flip 4 coins. This attack does 10 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rules": [
+    "This Pokémon is both Grass Darkness type."
+   ],
+   "rarity": "Uncommon",
+   "artist": "K. Utsunomiya",
+   "dex": [
+    331
+   ]
+  },
+  {
+   "id": "ex4-25",
+   "number": "25",
+   "name": "Team Aqua's Carvanha",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Dark Lift",
+     "text": "If Team Aqua's Carvanha has any Darkness Energy attached to it, the Retreat Cost for Team Aqua's Carvanha is 0."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Slow-Acting Poison",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "At the end of your opponent's next turn, the Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Mt. TBT",
+   "dex": [
+    318
+   ]
+  },
+  {
+   "id": "ex4-26",
+   "number": "26",
+   "name": "Team Aqua's Corphish",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Double Pinchers",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+    },
+    {
+     "name": "Dark Poison",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Discard a basic Energy card attached to Team Aqua's Corphish or this attack does nothing. The Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Jungo Suzuki",
+   "dex": [
+    341
+   ]
+  },
+  {
+   "id": "ex4-27",
+   "number": "27",
+   "name": "Team Aqua's Electrike",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Random Spark",
+     "cost": [
+      "Lightning"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    },
+    {
+     "name": "Plasma",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, search your discard pile for a Lightning Energy card and attach it to Team Aqua's Electrike."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "M. Akiyama",
+   "dex": [
+    309
+   ]
+  },
+  {
+   "id": "ex4-28",
+   "number": "28",
+   "name": "Team Aqua's Lanturn",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Lightning"
+   ],
+   "evolvesFrom": "Team Aqua's Chinchou",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Auxiliary Light",
+     "text": "Once during your turn (before your attack), you may attach a basic Energy card from your hand to Team Aqua's Lanturn. Put 2 damage counters on Team Aqua's Lanturn. This power can't be used if Team Aqua's Lanturn is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Lightning Ball",
+     "cost": [
+      "Lightning",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Jungo Suzuki",
+   "dex": [
+    171
+   ]
+  },
+  {
+   "id": "ex4-29",
+   "number": "29",
+   "name": "Team Aqua's Manectric",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Lightning"
+   ],
+   "evolvesFrom": "Team Aqua's Electrike",
+   "attacks": [
+    {
+     "name": "Aqua Beam",
+     "cost": [
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "If the Defending Pokémon has Team Magma in its name, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Chaos Crush",
+     "cost": [
+      "Lightning",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "If the Defending Pokémon is Confused, discard an Energy card attached to the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "K. Utsunomiya",
+   "dex": [
+    310
+   ]
+  },
+  {
+   "id": "ex4-30",
+   "number": "30",
+   "name": "Team Aqua's Mightyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Aqua's Poochyena",
+   "attacks": [
+    {
+     "name": "Aqua Call",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Search your deck for Pokémon that has Team Aqua in its name, show up to 3 of them to your opponent, and put them into your hand. Shuffle your deck afterward."
+    },
+    {
+     "name": "Wave Splash",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "30"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    262
+   ]
+  },
+  {
+   "id": "ex4-31",
+   "number": "31",
+   "name": "Team Aqua's Sealeo",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Water"
+   ],
+   "evolvesFrom": "Team Aqua's Spheal",
+   "attacks": [
+    {
+     "name": "Aurora Beam",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    },
+    {
+     "name": "Knock Over",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "You may discard any Stadium card in play."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Metal",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Uncommon",
+   "artist": "T. Honda",
+   "dex": [
+    364
+   ]
+  },
+  {
+   "id": "ex4-32",
+   "number": "32",
+   "name": "Team Magma's Baltoy",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Psymist",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip 2 coins. For each heads, choose 1 of you opponent's Pokémon and put 1 damage counter on that Pokémon."
+    },
+    {
+     "name": "Pain Amplifier",
+     "cost": [
+      "Psychic",
+      "Colorless"
+     ],
+     "text": "Put 1 damage counter on each of your opponent's Pokémon that already has damage counters on it."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Atsuko Ujiie",
+   "dex": [
+    343
+   ]
+  },
+  {
+   "id": "ex4-33",
+   "number": "33",
+   "name": "Team Magma's Claydol",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Team Magma's Baltoy",
+   "attacks": [
+    {
+     "name": "Clay Curse",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Put 2 damage counters on your opponent's Pokémon in any way you like."
+    },
+    {
+     "name": "Clay Pulse",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Does 10 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Zu-Ka",
+   "dex": [
+    344
+   ]
+  },
+  {
+   "id": "ex4-34",
+   "number": "34",
+   "name": "Team Magma's Houndoom",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Team Magma's Houndour",
+   "attacks": [
+    {
+     "name": "Target Scorch",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "If the Defending Pokémon has Team Aqua in its name, the Defending Pokémon is now Burned."
+    },
+    {
+     "name": "Damage Burn",
+     "cost": [
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40+",
+     "text": "If the Defending Pokémon already has any damage counters on it, this attack does 40 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Ken Ikuji",
+   "dex": [
+    229
+   ]
+  },
+  {
+   "id": "ex4-35",
+   "number": "35",
+   "name": "Team Magma's Houndour",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Singe",
+     "cost": [
+      "Fire"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+    },
+    {
+     "name": "Dark Shock",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Atsuko Ujiie",
+   "dex": [
+    228
+   ]
+  },
+  {
+   "id": "ex4-36",
+   "number": "36",
+   "name": "Team Magma's Lairon",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 70,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Team Magma's Aron",
+   "attacks": [
+    {
+     "name": "Gnaw",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "20"
+    },
+    {
+     "name": "Land Sonic",
+     "cost": [
+      "Fighting",
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "If the Defending Pokémon already has any damage counters on it, the Defending Pokémon is now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Hiromichi Sugiyama",
+   "dex": [
+    305
+   ]
+  },
+  {
+   "id": "ex4-37",
+   "number": "37",
+   "name": "Team Magma's Mightyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 1"
+   ],
+   "hp": 80,
+   "types": [
+    "Darkness"
+   ],
+   "evolvesFrom": "Team Magma's Poochyena",
+   "abilities": [
+    {
+     "type": "Poké-Power",
+     "name": "Call for Help",
+     "text": "Once during your turn (before your attack), if Team Magma's Mightyena is your Active Pokémon, you may search your deck for a Pokémon with Team Magma in its name, show it to your opponent, and put it into your hand. Shuffle your deck afterward. This power can't be used if Team Magma's Mightyena is affected by a Special Condition."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Lunge",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "50",
+     "text": "Flip a coin. If tails, this attack does nothing."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    262
+   ]
+  },
+  {
+   "id": "ex4-38",
+   "number": "38",
+   "name": "Team Magma's Rhyhorn",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Double Damage",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Does 10 damage to each Defending Pokémon."
+    },
+    {
+     "name": "Horn Rush",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "Flip a coin. If tails, this attack does nothing."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Uncommon",
+   "artist": "Mt. TBT",
+   "dex": [
+    111
+   ]
+  },
+  {
+   "id": "ex4-39",
+   "number": "39",
+   "name": "Bulbasaur",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Grass"
+   ],
+   "attacks": [
+    {
+     "name": "Growth",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Attach a Grass Energy card from your hand to Bulbasaur."
+    },
+    {
+     "name": "Razor Leaf",
+     "cost": [
+      "Grass"
+     ],
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    1
+   ]
+  },
+  {
+   "id": "ex4-40",
+   "number": "40",
+   "name": "Cubone",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Bone Attack",
+     "cost": [
+      "Fighting"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If tails, this attack does nothing."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    104
+   ]
+  },
+  {
+   "id": "ex4-41",
+   "number": "41",
+   "name": "Jigglypuff",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Doubleslap",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+    },
+    {
+     "name": "Rest",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Remove all Special Conditions and 3 damage counters from Jigglypuff (all if there are less than 3). Jigglypuff is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    39
+   ]
+  },
+  {
+   "id": "ex4-42",
+   "number": "42",
+   "name": "Meowth",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Colorless"
+   ],
+   "attacks": [
+    {
+     "name": "Plunder",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Before doing damage, discard all Trainer cards attached to the Defending Pokémon (before they affect the damage)."
+    },
+    {
+     "name": "Scratch",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    52
+   ]
+  },
+  {
+   "id": "ex4-43",
+   "number": "43",
+   "name": "Pikachu",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Agility",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Pikachu during your opponent's next turn."
+    },
+    {
+     "name": "Thundershock",
+     "cost": [
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    25
+   ]
+  },
+  {
+   "id": "ex4-44",
+   "number": "44",
+   "name": "Psyduck",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Bubble",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    },
+    {
+     "name": "Confuse Ray",
+     "cost": [
+      "Psychic"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    54
+   ]
+  },
+  {
+   "id": "ex4-45",
+   "number": "45",
+   "name": "Slowpoke",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Amnesia",
+     "cost": [
+      "Psychic"
+     ],
+     "text": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+    },
+    {
+     "name": "Tail Strike",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    79
+   ]
+  },
+  {
+   "id": "ex4-46",
+   "number": "46",
+   "name": "Squirtle",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Shell Retreat",
+     "text": "As long as Squirtle has any Energy cards attached to it, damage done to Squirtle by an opponent's attack is reduced by 10 (after applying Weakness and Resistance)."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Tackle",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Ken Sugimori",
+   "dex": [
+    7
+   ]
+  },
+  {
+   "id": "ex4-47",
+   "number": "47",
+   "name": "Team Aqua's Carvanha",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Confuse Ray",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Poison Fang",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "The Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Yosuke Da Silva",
+   "dex": [
+    318
+   ]
+  },
+  {
+   "id": "ex4-48",
+   "number": "48",
+   "name": "Team Aqua's Carvanha",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Wave Splash",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Razor Fin",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Hiromichi Sugiyama",
+   "dex": [
+    318
+   ]
+  },
+  {
+   "id": "ex4-49",
+   "number": "49",
+   "name": "Team Aqua's Chinchou",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Confuse Ray",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Wave Splash",
+     "cost": [
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Kazuo Yazawa",
+   "dex": [
+    170
+   ]
+  },
+  {
+   "id": "ex4-50",
+   "number": "50",
+   "name": "Team Aqua's Corphish",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Toxic Grip",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "The Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Jungo Suzuki",
+   "dex": [
+    341
+   ]
+  },
+  {
+   "id": "ex4-51",
+   "number": "51",
+   "name": "Team Aqua's Corphish",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Slash",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Slow-Acting Poison",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "At the end of your opponent's next turn, the Defending Pokémon is now Poisoned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Jungo Suzuki",
+   "dex": [
+    341
+   ]
+  },
+  {
+   "id": "ex4-52",
+   "number": "52",
+   "name": "Team Aqua's Electrike",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Scratch",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Thundershock",
+     "cost": [
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "M. Akiyama",
+   "dex": [
+    309
+   ]
+  },
+  {
+   "id": "ex4-53",
+   "number": "53",
+   "name": "Team Aqua's Electrike",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Self Charge",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Attach an Energy card from your hand to Team Aqua's Electrike."
+    },
+    {
+     "name": "Tackle",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "M. Akiyama",
+   "dex": [
+    309
+   ]
+  },
+  {
+   "id": "ex4-54",
+   "number": "54",
+   "name": "Team Aqua's Poochyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Double Scratch",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10×",
+     "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+    },
+    {
+     "name": "Tail Slap",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    261
+   ]
+  },
+  {
+   "id": "ex4-55",
+   "number": "55",
+   "name": "Team Aqua's Poochyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Roar",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any."
+    },
+    {
+     "name": "Aqua Crush",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    261
+   ]
+  },
+  {
+   "id": "ex4-56",
+   "number": "56",
+   "name": "Team Aqua's Spheal",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Powder Snow",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10",
+     "text": "The Defending Pokémon is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Metal",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Nakaoka",
+   "dex": [
+    363
+   ]
+  },
+  {
+   "id": "ex4-57",
+   "number": "57",
+   "name": "Team Aqua's Spheal",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Rollout",
+     "cost": [
+      "Water"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Aqua Trance",
+     "cost": [
+      "Water",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "At the end of your opponent's next turn, the Defending Pokémon is now Asleep."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Metal",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Nakaoka",
+   "dex": [
+    363
+   ]
+  },
+  {
+   "id": "ex4-58",
+   "number": "58",
+   "name": "Team Magma's Aron",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Mud Slap",
+     "cost": [
+      "Fighting"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Tackle",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Katsura Tabata",
+   "dex": [
+    304
+   ]
+  },
+  {
+   "id": "ex4-59",
+   "number": "59",
+   "name": "Team Magma's Aron",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Dig Under",
+     "cost": [
+      "Fighting"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. This attack's damage isn't affected by Weakness or Resistance."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Katsura Tabata",
+   "dex": [
+    304
+   ]
+  },
+  {
+   "id": "ex4-60",
+   "number": "60",
+   "name": "Team Magma's Baltoy",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Peck",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Double Spin",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "20×",
+     "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Atsuko Ujiie",
+   "dex": [
+    343
+   ]
+  },
+  {
+   "id": "ex4-61",
+   "number": "61",
+   "name": "Team Magma's Baltoy",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Night Attack",
+     "cost": [
+      "Fighting"
+     ],
+     "text": "Put 1 damage counter on 1 of your opponent's Pokémon."
+    },
+    {
+     "name": "Spinning Attack",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Atsuko Ujiie",
+   "dex": [
+    343
+   ]
+  },
+  {
+   "id": "ex4-62",
+   "number": "62",
+   "name": "Team Magma's Houndour",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Combustion",
+     "cost": [
+      "Fire"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Super Singe",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "The Defending Pokémon is now Burned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Atsuko Ujiie",
+   "dex": [
+    228
+   ]
+  },
+  {
+   "id": "ex4-63",
+   "number": "63",
+   "name": "Team Magma's Houndour",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Kick Away",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any."
+    },
+    {
+     "name": "Steady Firebreathing",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Atsuko Ujiie",
+   "dex": [
+    228
+   ]
+  },
+  {
+   "id": "ex4-64",
+   "number": "64",
+   "name": "Team Magma's Numel",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Collect",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Draw a card."
+    },
+    {
+     "name": "Combustion",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Katsura Tabata",
+   "dex": [
+    322
+   ]
+  },
+  {
+   "id": "ex4-65",
+   "number": "65",
+   "name": "Team Magma's Poochyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 40,
+   "types": [
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Snarl",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Flip a coin. If heads, this attack does 10 damage to the Defending Pokémon. If tails, the Defending Pokémon is now Paralyzed."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    261
+   ]
+  },
+  {
+   "id": "ex4-66",
+   "number": "66",
+   "name": "Team Magma's Poochyena",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Darkness Call",
+     "cost": [
+      "Colorless"
+     ],
+     "text": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any."
+    },
+    {
+     "name": "Sharp Fang",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Shin-ichi Yoshikawa",
+   "dex": [
+    261
+   ]
+  },
+  {
+   "id": "ex4-67",
+   "number": "67",
+   "name": "Team Magma's Rhyhorn",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Double Stab",
+     "cost": [
+      "Fighting"
+     ],
+     "damage": "10×",
+     "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+    },
+    {
+     "name": "Second Strike",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "If the Defending Pokémon already has at least 2 damage counters on it, this attack does 10 damage plus 20 more damage."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Common",
+   "artist": "Yosuke Da Silva",
+   "dex": [
+    111
+   ]
+  },
+  {
+   "id": "ex4-68",
+   "number": "68",
+   "name": "Team Magma's Rhyhorn",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 60,
+   "types": [
+    "Fighting"
+   ],
+   "attacks": [
+    {
+     "name": "Ram",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10"
+    },
+    {
+     "name": "Knock Over",
+     "cost": [
+      "Fighting",
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "You may discard any Stadium card in play."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rarity": "Common",
+   "artist": "Yosuke Da Silva",
+   "dex": [
+    111
+   ]
+  },
+  {
+   "id": "ex4-69",
+   "number": "69",
+   "name": "Team Aqua Schemer",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Discard any 1 Pokémon from your hand. Then draw 3 cards. If you discarded a Pokémon with Team Aqua in its name, draw 4 cards instead."
+   ],
+   "rarity": "Common",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex4-70",
+   "number": "70",
+   "name": "Team Magma Schemer",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Discard any 1 Pokémon from your hand. Then draw 3 cards. If you discarded a Pokémon with Team Magma in its name, draw 4 cards instead."
+   ],
+   "rarity": "Common",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex4-71",
+   "number": "71",
+   "name": "Archie",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Search your deck for a Pokémon with Team Aqua in its name and put it onto your Bench. Shuffle your deck afterward. Treat the new Benched Pokémon as a Basic Pokémon. If it is a Stage 2 Pokémon, put 2 damage counters on that Pokémon."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex4-72",
+   "number": "72",
+   "name": "Dual Ball",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Flip 2 coins. For each heads, search your deck for a Basic Pokémon card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+   ],
+   "rarity": "Uncommon",
+   "artist": "\"Big Mama\" Tagawa"
+  },
+  {
+   "id": "ex4-73",
+   "number": "73",
+   "name": "Maxie",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Search your hand or discard pile for a Pokémon with Team Magma in its name and put it onto your Bench. Treat the new Benched Pokémon as a Basic Pokémon. If it is a Stage 2 Pokémon, put 2 damage counters on that Pokémon."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex4-74",
+   "number": "74",
+   "name": "Strength Charm",
+   "category": "Trainer",
+   "subtypes": [
+    "Pokémon Tool"
+   ],
+   "rules": [
+    "Attach Strength Charm to 1 of your Pokémon that doesn't already have a Pokémon Tool attached to it. If that Pokémon is Knocked Out, discard this card.",
+    "Whenever an attack from the Pokémon that Strength Charm is attached to does damage to the Active Pokémon (after applying Weakness and Resistance), the attack does 10 more damage. At the end of the turn in which this happens, discard Strength Charm."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Keiji Kinebuchi"
+  },
+  {
+   "id": "ex4-75",
+   "number": "75",
+   "name": "Team Aqua Ball",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Flip a coin. If heads, search your deck for a Pokémon that has Team Aqua in its name, show it to your opponent, and put it into your hand. If tails, search your deck for a Basic Pokémon that has Team Aqua in its name, show it to your opponent and put it into your hand. Shuffle your deck afterward."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ryo Ueda"
+  },
+  {
+   "id": "ex4-76",
+   "number": "76",
+   "name": "Team Aqua Belt",
+   "category": "Trainer",
+   "subtypes": [
+    "Pokémon Tool"
+   ],
+   "rules": [
+    "Attach Team Aqua Belt to 1 of your Pokémon with Team Aqua in its name that doesn't already have a Pokémon Tool attached to it. If that Pokémon is Knocked Out, discard this card.",
+    "At any time between turns, if the Pokémon Team Aqua Belt is attached to is your Active Pokémon, search your deck for a card that evolves from that Pokémon and put it on that Pokémon. (This counts as evolving that Pokémon.) Shuffle your deck afterward, then discard Team Aqua Belt."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita"
+  },
+  {
+   "id": "ex4-77",
+   "number": "77",
+   "name": "Team Aqua Conspirator",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Search your deck for up to 2 in any combination of Basic Pokémon with Team Aqua in its name and basic Energy cards, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex4-78",
+   "number": "78",
+   "name": "Team Aqua Hideout",
+   "category": "Trainer",
+   "subtypes": [
+    "Stadium"
+   ],
+   "rules": [
+    "This card stays in play when you play it. Discard this card if another Stadium card comes into play.",
+    "Each Pokémon that does not have Team Aqua in its name pays Colorless more to retreat."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Hiromichi Sugiyama"
+  },
+  {
+   "id": "ex4-79",
+   "number": "79",
+   "name": "Team Aqua Technical Machine 01",
+   "category": "Trainer",
+   "subtypes": [
+    "Technical Machine"
+   ],
+   "attacks": [
+    {
+     "name": "Miracle",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Choose 1 Special Condition. The Defending Pokémon is now affected by that Special Condition."
+    }
+   ],
+   "rules": [
+    "Attach this card to 1 of your Pokémon that has Team Aqua in its name. That Pokémon may use this card's attack instead of its own. At the end of your turn, discard Team Aqua Technical Machine 01."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita"
+  },
+  {
+   "id": "ex4-80",
+   "number": "80",
+   "name": "Team Magma Ball",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Flip a coin. If heads, search your deck for a Pokémon that has Team Magma in its name, show it to your opponent, and put it into your hand. If tails, search your deck for a Basic Pokémon that has Team Magma in its name, show it to your opponent and put it into your hand. Shuffle your deck afterward."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ryo Ueda"
+  },
+  {
+   "id": "ex4-81",
+   "number": "81",
+   "name": "Team Magma Belt",
+   "category": "Trainer",
+   "subtypes": [
+    "Pokémon Tool"
+   ],
+   "rules": [
+    "Attach Team Magma Belt to 1 of your Pokémon with Team Magma in its name that doesn't already have a Pokémon Tool attached to it. If that Pokémon is Knocked Out, discard this card.",
+    "At any time between turns, if the Pokémon Team Magma Belt is attached to is your Active Pokémon, search your deck for a card that evolves from that Pokémon and put it on that Pokémon. (This counts as evolving that Pokémon.) Shuffle your deck afterward, then discard Team Magma Belt."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita"
+  },
+  {
+   "id": "ex4-82",
+   "number": "82",
+   "name": "Team Magma Conspirator",
+   "category": "Trainer",
+   "subtypes": [
+    "Supporter"
+   ],
+   "rules": [
+    "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+    "Search your deck for up to 2 in any combination of Basic Pokémon with Team Magma in its name and basic Energy cards, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ken Sugimori"
+  },
+  {
+   "id": "ex4-83",
+   "number": "83",
+   "name": "Team Magma Hideout",
+   "category": "Trainer",
+   "subtypes": [
+    "Stadium"
+   ],
+   "rules": [
+    "This card stays in play when you play it. Discard this card if another Stadium card comes into play.",
+    "Whenever any player plays a Basic Pokémon that doesn't have Team Magma in its name from his or her hand, that player puts 1 damage counter on that Pokémon."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Ken Ikuji"
+  },
+  {
+   "id": "ex4-84",
+   "number": "84",
+   "name": "Team Magma Technical Machine 01",
+   "category": "Trainer",
+   "subtypes": [
+    "Technical Machine"
+   ],
+   "attacks": [
+    {
+     "name": "Crushing Magma",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "10",
+     "text": "Choose an Energy card attached to the Defending Pokémon and put that card at the bottom of your opponent's deck."
+    }
+   ],
+   "rules": [
+    "Attach this card to 1 of your Pokémon that has Team Magma in its name. That Pokémon may use this card's attack instead of its own. At the end of your turn, discard Team Magma Technical Machine 01."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Mitsuhiro Arita"
+  },
+  {
+   "id": "ex4-85",
+   "number": "85",
+   "name": "Warp Point",
+   "category": "Trainer",
+   "subtypes": [
+    "Item"
+   ],
+   "rules": [
+    "Your opponent switches 1 of his or her Defending Pokémon with 1 of his or her Benched Pokémon, if any. You switch 1 of your Active Pokémon with 1 of your Benched Pokémon, if any."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Keiji Kinebuchi"
+  },
+  {
+   "id": "ex4-86",
+   "number": "86",
+   "name": "Aqua Energy",
+   "category": "Energy",
+   "subtypes": [
+    "Special"
+   ],
+   "rules": [
+    "Aqua Energy can be attached only to a Pokémon with Team Aqua in its name. Aqua Energy provides Water and Darkness Energy but provides 2 Energy at a time. (Doesn't count as a basic Energy card when not in play and has no other effect than providing Energy.) At the end of your turn, discard Aqua Energy."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Takumi Akabane"
+  },
+  {
+   "id": "ex4-87",
+   "number": "87",
+   "name": "Magma Energy",
+   "category": "Energy",
+   "subtypes": [
+    "Special"
+   ],
+   "rules": [
+    "Magma Energy can be attached only to a Pokémon with Team Magma in its name. Magma Energy provides Fighting and /or Darkness Energy but provides 2 Energy at a time. (Doesn't count as a basic Energy card when not in play and has no other effect than providing Energy.) At the end of your turn, discard Magma Energy."
+   ],
+   "rarity": "Uncommon",
+   "artist": "Takumi Akabane"
+  },
+  {
+   "id": "ex4-88",
+   "number": "88",
+   "name": "Double Rainbow Energy",
+   "category": "Energy",
+   "subtypes": [
+    "Special"
+   ],
+   "rules": [
+    "Double Rainbow Energy can be attached only to an Evolved Pokémon (excluding Pokémon-ex). While in play, Double Rainbow Energy provides every type of Energy but provides 2 Energy at a time. (Doesn't count as a basic Energy when not in play and has no effect other than providing Energy.) Damage done to your opponent's Pokémon by the Pokémon Double Rainbow Energy is attached to is reduced by 10 (after applying Weakness and Resistance). When the Pokémon Double Rainbow Energy is attached to is no longer an Evolved Pokémon, discard Double Rainbow Energy."
+   ],
+   "rarity": "Rare",
+   "artist": "Takumi Akabane"
+  },
+  {
+   "id": "ex4-89",
+   "number": "89",
+   "name": "Blaziken ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 150,
+   "types": [
+    "Fire"
+   ],
+   "evolvesFrom": "Combusken",
+   "attacks": [
+    {
+     "name": "Blaze Kick",
+     "cost": [
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "30+",
+     "text": "Flip a coin. If heads, this attack does 30 damage plus 20 more damage. If tails, this attack does 30 damage and the Defending Pokémon is now Burned."
+    },
+    {
+     "name": "Volcanic Ash",
+     "cost": [
+      "Fire",
+      "Fire",
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Discard 2 Fire Energy attached to Blaziken ex and then choose 1 of your opponent's Pokémon. This attack does 100 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    },
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Hikaru Koike",
+   "dex": [
+    257
+   ]
+  },
+  {
+   "id": "ex4-90",
+   "number": "90",
+   "name": "Cradily ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 150,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Lileep",
+   "abilities": [
+    {
+     "type": "Poké-Body",
+     "name": "Primal Vibes",
+     "text": "As long as Cradily ex is your Active Pokémon, your opponent can't play a Pokémon from his or her hand to evolve his or her Active Pokémon."
+    }
+   ],
+   "attacks": [
+    {
+     "name": "Eerie Light",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "30",
+     "text": "The Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Acidic Poison",
+     "cost": [
+      "Grass",
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "60",
+     "text": "The Defending Pokémon is now Poisoned and Burned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    },
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Ryo Ueda",
+   "dex": [
+    346
+   ]
+  },
+  {
+   "id": "ex4-91",
+   "number": "91",
+   "name": "Entei ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Fire"
+   ],
+   "attacks": [
+    {
+     "name": "Searing Flame",
+     "cost": [
+      "Fire"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+    },
+    {
+     "name": "Bright Flame",
+     "cost": [
+      "Fire",
+      "Fire",
+      "Colorless"
+     ],
+     "damage": "90",
+     "text": "Discard 2 Energy attached to Entei ex."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Ryo Ueda",
+   "dex": [
+    244
+   ]
+  },
+  {
+   "id": "ex4-92",
+   "number": "92",
+   "name": "Raikou ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Lightning"
+   ],
+   "attacks": [
+    {
+     "name": "Dazzle Blast",
+     "cost": [
+      "Lightning"
+     ],
+     "damage": "10",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+    },
+    {
+     "name": "Lightning Tackle",
+     "cost": [
+      "Lightning",
+      "Lightning",
+      "Colorless"
+     ],
+     "damage": "70",
+     "text": "Flip a coin. If tails, Raikou ex does 20 damage to itself."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Ryo Ueda",
+   "dex": [
+    243
+   ]
+  },
+  {
+   "id": "ex4-93",
+   "number": "93",
+   "name": "Sceptile ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 150,
+   "types": [
+    "Grass"
+   ],
+   "evolvesFrom": "Grovyle",
+   "attacks": [
+    {
+     "name": "Green Heal",
+     "cost": [
+      "Grass"
+     ],
+     "text": "Remove 4 damage counters from each of your Pokémon that has Grass Energy attached. If that Pokémon has less than 4 damage counters, remove all of them."
+    },
+    {
+     "name": "Poison Ring",
+     "cost": [
+      "Grass",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "40",
+     "text": "The Defending Pokémon is now Poisoned. The Defending Pokémon can't retreat until the end of your opponent's next turn."
+    },
+    {
+     "name": "Slashing Strike",
+     "cost": [
+      "Grass",
+      "Grass",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "100",
+     "text": "Sceptile ex can't use Slashing Strike during your next turn."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    },
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Water",
+     "value": "-30"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Hikaru Koike",
+   "dex": [
+    254
+   ]
+  },
+  {
+   "id": "ex4-94",
+   "number": "94",
+   "name": "Suicune ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic",
+    "ex"
+   ],
+   "hp": 100,
+   "types": [
+    "Water"
+   ],
+   "attacks": [
+    {
+     "name": "Energy Flip",
+     "cost": [
+      "Water"
+     ],
+     "text": "Choose 1 of your opponent's Benched Pokémon. This attack does 10 damage to that Pokémon. You may move an Energy card attached to that Pokémon to another of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    },
+    {
+     "name": "Reverse Stream",
+     "cost": [
+      "Water",
+      "Water",
+      "Colorless"
+     ],
+     "damage": "50+",
+     "text": "You may return all basic Energy cards attached to Suicune ex to your hand. If you do, this attack does 50 damage plus 10 more damage for each basic Energy card you returned."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 2,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Ryo Ueda",
+   "dex": [
+    245
+   ]
+  },
+  {
+   "id": "ex4-95",
+   "number": "95",
+   "name": "Swampert ex",
+   "category": "Pokemon",
+   "subtypes": [
+    "Stage 2",
+    "ex"
+   ],
+   "hp": 150,
+   "types": [
+    "Fighting"
+   ],
+   "evolvesFrom": "Marshtomp",
+   "attacks": [
+    {
+     "name": "Hyper Pump",
+     "cost": [
+      "Colorless"
+     ],
+     "damage": "20+",
+     "text": "Does 20 damage plus 20 more damage for each basic Energy attached to Swampert ex but not used to pay for this attack's Energy cost. You can't add more than 80 damage in this way."
+    },
+    {
+     "name": "Crushing Wave",
+     "cost": [
+      "Water",
+      "Colorless",
+      "Colorless"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. After doing damage, flip a coin. If heads, your opponent discards an Energy card, if any, attached to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Grass",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 3,
+   "rules": [
+    "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+   ],
+   "rarity": "Rare Holo EX",
+   "artist": "Hikaru Koike",
+   "dex": [
+    260
+   ]
+  },
+  {
+   "id": "ex4-96",
+   "number": "96",
+   "name": "Absol",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 70,
+   "types": [
+    "Darkness"
+   ],
+   "attacks": [
+    {
+     "name": "Quick Attack",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "10+",
+     "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+    },
+    {
+     "name": "Feint Attack",
+     "cost": [
+      "Darkness",
+      "Darkness",
+      "Colorless"
+     ],
+     "text": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies or any other effects on that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Secret",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    359
+   ]
+  },
+  {
+   "id": "ex4-97",
+   "number": "97",
+   "name": "Jirachi",
+   "category": "Pokemon",
+   "subtypes": [
+    "Basic"
+   ],
+   "hp": 50,
+   "types": [
+    "Psychic"
+   ],
+   "attacks": [
+    {
+     "name": "Hypnoblast",
+     "cost": [
+      "Psychic"
+     ],
+     "damage": "10",
+     "text": "The Defending Pokémon is now Asleep."
+    },
+    {
+     "name": "Swift",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "damage": "20",
+     "text": "This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies or any other effects on the Defending Pokémon."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "retreatCost": 1,
+   "rarity": "Rare Secret",
+   "artist": "Mitsuhiro Arita",
+   "dex": [
+    385
+   ]
+  }
+ ]
+}
