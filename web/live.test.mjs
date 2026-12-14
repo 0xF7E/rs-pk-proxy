@@ -7,6 +7,7 @@ import { unzipSync } from "fflate";
 import assert from "node:assert/strict";
 
 const root = "/rs-pk-proxy/";
+const directory = process.argv.includes("--pages") ? "../docs/" : "dist/";
 const types = {
   ".js": "text/javascript",
   ".html": "text/html",
@@ -23,7 +24,7 @@ const server = createServer(async (req, res) => {
     assert(name.startsWith(root));
     const file = decodeURIComponent(name.slice(root.length)) || "index.html";
     assert(!file.split("/").includes(".."));
-    const bytes = await readFile("dist/" + file);
+    const bytes = await readFile(directory + file);
     res.writeHead(200, { "Content-Type": types[extname(file)] });
     res.end(bytes);
   } catch {

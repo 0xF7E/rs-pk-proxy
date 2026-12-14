@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proxy Studio · Pokémon</title>
+    <script type="module" crossorigin src="./assets/index-lLA6B51c.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CfLym5KZ.css">
+  </head>
+  <body>
+    <header>
+      <div class="finder">
+        <input
+          id="search"
+          type="search"
+          role="combobox"
+          aria-label="Find a card"
+          aria-autocomplete="list"
+          aria-controls="results"
+          aria-expanded="false"
+          placeholder="Search cards by name or set"
+          autocomplete="off"
+          disabled
+        />
+
+        <div id="results" role="listbox" aria-label="Printings" hidden></div>
+      </div>
+      <button
+        id="advanced"
+        aria-controls="filters"
+        aria-expanded="false"
+        disabled
+      >
+        Advanced
+      </button>
+      <button id="edit" disabled>Import decklist</button>
+      <form id="filters" hidden>
+        <div id="fields"></div>
+        <div class="line">
+          <label
+            ><input type="checkbox" name="legal" value="render" /> Renderable
+            only</label
+          >
+          <button type="button" id="syntax">Edit as query</button>
+          <button type="reset">Reset</button>
+          <button type="submit" id="show">Show results</button>
+        </div>
+        <details>
+          <summary>Search syntax</summary>
+          <p>
+            Combine filters with spaces, use OR for alternatives and - to
+            exclude.
+          </p>
+          <code>type:water (stage:basic OR stage:1) hp&gt;=80 -is:ex</code>
+          <code>ref:lunatone OR evolves:eevee</code>
+          <code>category:trainer is:supporter rarity:uncommon</code>
+          <code>move:"Energy Ball" resist:fighting</code>
+          <code>text:"draw a card" has:power legal:render</code>
+          <code>set:RS is:ex retreat&lt;=2 weak:lightning artist:arita</code>
+        </details>
+      </form>
+      <div id="advanced-results"></div>
+    </header>
+    <main>
+      <aside>
+        <div class="line">
+          <h2>My deck</h2>
+          <span id="count" aria-live="polite">0 cards</span>
+          <button id="clear" hidden>Clear deck</button>
+        </div>
+        <div id="list"></div>
+        <p id="empty">No cards yet.</p>
+        <button id="zip" class="primary" disabled>Download ZIP</button>
+      </aside>
+      <section hidden aria-label="Card preview">
+        <div class="bar">
+          <div class="switch">
+            <button id="prev" aria-label="Previous card">←</button
+            ><span id="position"></span
+            ><button id="next" aria-label="Next card">→</button>
+          </div>
+          <h2 id="selected"></h2>
+          <button id="zoom" aria-label="Enlarge preview" aria-pressed="false">
+            Enlarge
+          </button>
+        </div>
+        <div class="stage">
+          <div id="progress" role="status" hidden></div>
+          <canvas
+            width="1488"
+            height="2079"
+            aria-label="Rendered card"
+          ></canvas>
+        </div>
+        <div class="tools">
+          <button id="add" class="primary" hidden>Add to deck</button>
+          <button id="png" disabled>Download PNG</button>
+          <button id="art" title="Replace art" aria-label="Replace art">
+            <span>Replace art</span>
+          </button>
+          <button id="reset" hidden>Restore art</button>
+          <input
+            type="file"
+            id="file"
+            hidden
+            accept="image/png,image/jpeg,image/webp"
+          />
+        </div>
+      </section>
+    </main>
+    <div role="status" hidden id="status"></div>
+    <dialog aria-labelledby="dialogTitle">
+      <form>
+        <div class="line">
+          <h2 id="dialogTitle">Import decklist</h2>
+          <button type="button" id="close" aria-label="Close">×</button>
+        </div>
+        <div id="fields">
+          <div class="line">
+            <label for="text">Paste a decklist</label>
+            <button type="button" id="open">Open .txt</button>
+          </div>
+          <input id="deckfile" type="file" accept=".txt,text/plain" hidden />
+          <textarea
+            id="text"
+            rows="8"
+            placeholder="2 Latias ★ DX 105&#10;1 Rocket’s Poké Ball TRR 89"
+            spellcheck="false"
+          ></textarea>
+          <div id="error" role="alert"></div>
+        </div>
+        <div class="actions">
+          <button type="button" id="cancel">Cancel</button>
+          <button type="submit" class="primary" id="apply">Import deck</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

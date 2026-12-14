@@ -105,9 +105,13 @@ The first build downloads missing source images and compiles the library. Later 
 
 ### GitHub Pages
 
-Run `npm --prefix web run build` locally. Publish the contents of `web/dist/` including `.nojekyll`, with `index.html` at the publishing root. Paths are relative so the same files work under `/rs-pk-proxy/` or a custom domain. The build performs no deployment. Keep `images/`, `web/public/` and `web/.site/` out of the published directory. Check font and artwork redistribution permissions before public hosting.
+The committed `docs/` directory is the publishing root for Pages on `main`. It includes `index.html` and `.nojekyll`. Paths are relative so the same files work under a project path or a custom domain. Check font and artwork redistribution permissions before public hosting.
+
+To refresh the site, run `npm --prefix web run build -- --outDir ../docs --emptyOutDir` and commit the updated `docs/` directory. This command replaces everything in `docs/`, so keep only generated site files there. The ordinary build still writes to `web/dist/`. Neither command deploys the site.
 
 The site uses only static files and client-side Canvas. No API key, Python runtime or server function is needed on Pages. `scripts/web_site.py` stages templates, print plans, small previews, fonts, portraits, symbols and transparent masks. `data/web-crops.json` holds the registered rectangles. Regenerate those only when scan geometry changes with `python3 scripts/web_crops.py` using the cached source scans.
+
+Run `cd web && node live.test.mjs --pages` to test the generated `docs/` site under a local project path with live scan downloads.
 
 ### Rendering checks
 
