@@ -151,14 +151,18 @@ def main():
         else:
             variant = trainer_kind(card, entry, details) if is_trainer else template_variant(card, entry)
         art = args.art
-        spill = None
-        if art is None:
+        registered_star = art is None and not is_trainer and not is_energy and variant[1] == "Shining"
+        star_sources = []
+        if registered_star:
+            from proxy_stars import sources as star_files
+            star_sources = star_files(card["id"])
+            if not all(path.is_file() for path in star_sources):
+                raise ValueError(f'No registered illustration for {card["id"]}. Import the deck or pass --art.')
+        elif art is None:
             bundled = ASSETS / "art" / ART.get(card["id"], f'{card["id"]}.png')
             if not bundled.is_file():
                 raise ValueError(f'No bundled illustration for {card["id"]}. Pass an illustration image with --art.')
             art = bundled
-            if card["id"] == "ex8-107":
-                spill = ASSETS / "art/rayquaza-star-overhang.png"
         portrait = args.portrait
         evolution = card.get("evolvesFrom")
         if portrait and not evolution:
@@ -189,7 +193,7 @@ def main():
             work = Path(directory).resolve()
             symbol = set_symbol(entry, work)
             resources = ASSETS / "templates"
-            sources = [path.resolve() for path in (art, portrait, symbol, spill, args.energy_symbol)
+            sources = [path.resolve() for path in (art, portrait, symbol, *star_sources, args.energy_symbol)
                        if path is not None]
             sources.extend(path.resolve() for path in resources.iterdir() if path.is_file())
             for target in (output, layered):
@@ -207,7 +211,7 @@ def main():
                                                     details, args.dpi, layered=layered, measurements=measurements)
             else:
                 png, layered_file = render_proxy(cli, resources, work, card, entry, variant, art, portrait,
-                                                 symbol, args.dpi, spill=spill,
+                                                 symbol, args.dpi, registered_star=registered_star,
                                                   layered=layered, measurements=measurements,
                                                   energy_symbol=args.energy_symbol)
             deliver(png, output, args.force)

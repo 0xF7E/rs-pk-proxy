@@ -1,0 +1,21 @@
+{
+  "name": "proxy-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit --strict --target es2022 --moduleResolution bundler main.ts && vite build",
+    "preview": "vite preview",
+    "predev": "python3 ../scripts/web_assets.py --ensure && python3 ../scripts/web_site.py",
+    "prebuild": "python3 ../scripts/web_assets.py --ensure && python3 ../scripts/web_site.py",
+    "studio": "npm run build && vite preview --host 127.0.0.1 --port 4173 --strictPort"
+  },
+  "dependencies": {
+    "fflate": "0.8.2"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

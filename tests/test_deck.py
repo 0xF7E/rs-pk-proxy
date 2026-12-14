@@ -16,6 +16,20 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import deck  # noqa: E402
 
 
+class RegistrationTest(unittest.TestCase):
+    def test_early_footer_outlier_preserves_art_top_and_recovers_portrait(self):
+        scan = mock.Mock(width=600, height=825)
+        # Approximate ex2-3, whose bottom frame was originally detected at 375.
+        original = (1.194, 1.287, 14, 8.8)
+        with mock.patch.object(deck, "estimate_registration", return_value=original):
+            sx, sy, tx, ty = deck.frame_registration(scan, "Pokemon", "ex2-3")
+            self.assertEqual((sx, tx), (original[0], original[2]))
+            self.assertAlmostEqual((96 - ty) / sy, (96 - original[3]) / original[1])
+            self.assertAlmostEqual((492 - ty) / sy, 391, delta=2)
+            self.assertEqual(deck.frame_registration(scan, "Pokemon", "ex5-3"), original)
+            self.assertEqual(deck.frame_registration(scan, "Trainer", "ex2-90"), original)
+
+
 class DecklistTest(unittest.TestCase):
     def parse(self, text):
         with tempfile.TemporaryDirectory() as folder:
@@ -134,6 +148,17 @@ class ImagePoolTest(unittest.TestCase):
         item = deck.use_supplied({"id": "ex11-97"}, ("energy_symbol", "portrait"))
         self.assertEqual((item["energy_symbol"], item["portrait"]), (symbol, portrait))
         self.assertEqual(item["supplied"], ["energy_symbol", "portrait"])
+
+    def test_registered_star_uses_mask_unless_art_is_supplied(self):
+        import shutil
+        cid = "pop5-16"
+        shutil.copyfile(deck.ASSETS / "reference/pop5-16.webp", self.images / "scans/pop5-16.webp")
+        line = {"name": "Espeon Star", "set": "pop5", "number": "16", "count": 1}
+        remote = {"name": "Espeon Star", "image": "https://example.invalid/x"}
+        with mock.patch.object(deck, "tcgdex_record", return_value=remote):
+            self.assertNotIn("art", deck.prepare(line, self.images))
+            override = self.touch("upscaled", cid + ".png")
+            self.assertEqual(deck.prepare(line, self.images)["art"], override)
 
     def test_upscaled_overrides_bundled_art(self):
         bundled = next(name for name in deck.ART if (deck.ASSETS / "art" / deck.ART[name]).is_file())

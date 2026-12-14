@@ -1,0 +1,198 @@
+{
+  "base": [
+    65,
+    62
+  ],
+  "panelDots": [
+    109,
+    995
+  ],
+  "panel": [
+    141,
+    970
+  ],
+  "border": [
+    0,
+    0
+  ],
+  "trim": [
+    57,
+    190
+  ],
+  "stage1": [
+    266,
+    46
+  ],
+  "normal1": [
+    115,
+    104
+  ],
+  "burn1": [
+    115,
+    104
+  ],
+  "multiply1": [
+    115,
+    104
+  ],
+  "soft1": [
+    115,
+    104
+  ],
+  "add1": [
+    115,
+    104
+  ],
+  "stage2": [
+    266,
+    46
+  ],
+  "normal2": [
+    105,
+    98
+  ],
+  "burn2": [
+    105,
+    98
+  ],
+  "multiply2": [
+    105,
+    98
+  ],
+  "soft2": [
+    105,
+    98
+  ],
+  "add2": [
+    105,
+    98
+  ],
+  "single": [
+    1280,
+    76
+  ],
+  "dual": [
+    743,
+    997
+  ],
+  "fade-Lightning": [
+    65,
+    58
+  ],
+  "orb-Lightning": [
+    1280,
+    76
+  ],
+  "fade-Psychic": [
+    65,
+    58
+  ],
+  "orb-Psychic": [
+    1280,
+    76
+  ],
+  "fade-Metal": [
+    58,
+    57
+  ],
+  "orb-Metal": [
+    1279,
+    76
+  ],
+  "fade-Fire": [
+    63,
+    60
+  ],
+  "orb-Fire": [
+    1280,
+    76
+  ],
+  "fade-Grass": [
+    65,
+    60
+  ],
+  "orb-Grass": [
+    1280,
+    76
+  ],
+  "fade-Water": [
+    65,
+    62
+  ],
+  "orb-Water": [
+    1280,
+    76
+  ],
+  "fade-Fighting": [
+    65,
+    62
+  ],
+  "orb-Fighting": [
+    1280,
+    76
+  ],
+  "First-Lightning": [
+    750,
+    1009
+  ],
+  "Second-Lightning": [
+    1137,
+    1005
+  ],
+  "First-Psychic": [
+    750,
+    1009
+  ],
+  "Second-Psychic": [
+    1137,
+    1005
+  ],
+  "First-Metal": [
+    750,
+    1009
+  ],
+  "Second-Metal": [
+    1137,
+    1005
+  ],
+  "First-Fire": [
+    750,
+    1009
+  ],
+  "Second-Fire": [
+    1137,
+    1005
+  ],
+  "First-Grass": [
+    750,
+    1009
+  ],
+  "Second-Grass": [
+    1137,
+    1005
+  ],
+  "First-Water": [
+    750,
+    1009
+  ],
+  "Second-Water": [
+    1137,
+    1005
+  ],
+  "First-Fighting": [
+    750,
+    1009
+  ],
+  "Second-Fighting": [
+    1137,
+    1005
+  ],
+  "First-Darkness": [
+    750,
+    1009
+  ],
+  "Second-Darkness": [
+    1137,
+    1005
+  ]
+}

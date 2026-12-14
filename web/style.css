@@ -1,0 +1,42 @@
+body { font: 16px system-ui; max-width: 1050px; margin: 1rem auto; padding: 0 .75rem; }
+h2 { font-size: 1rem; margin: 0; }
+header, .line, .row, .pick, .step, .bar, .tools, .actions, [role=option] {
+  display: flex; align-items: center; gap: .4rem;
+}
+header, .tools, .line, .bar { flex-wrap: wrap; }
+header { padding-bottom: .75rem; border-bottom: 1px solid #ccc; }
+.finder { flex: 1 1 16rem; position: relative; }
+input, textarea { font-size: 1rem; width: 100%; box-sizing: border-box; padding: .3rem; }
+button { min-height: 30px; font-size: .9rem; }
+#results { position: absolute; z-index: 1; background: white; border: 1px solid; width: 100%; max-height: 60vh; overflow: auto; }
+[role=option] { padding: .3rem; cursor: pointer; }
+[role=option]:hover, [aria-selected=true], .active .pick { background: #e0edff; }
+[aria-disabled=true] { color: #555; cursor: default; }
+[role=option] span:last-child, #clear, #zoom { margin-left: auto; }
+main { display: grid; grid-template-columns: 39% 1fr; gap: 1.5rem; margin-top: 1rem; }
+#list { margin: .5rem 0; max-height: 70vh; overflow: auto; }
+.row { padding: .2rem 0; }
+.pick { flex: 1; text-align: left; background: none; border: none; padding: .15rem; }
+.pick:hover { text-decoration: underline; }
+small { display: block; }
+img { width: 32px; }
+.step button { min-width: 28px; }
+canvas { display: block; width: min(100%, 48vh); margin: 1rem auto; }
+.enlarged canvas { width: 100%; }
+.tools { justify-content: center; }
+.switch { white-space: nowrap; }
+#position { margin: 0 .3rem; }
+dialog { width: 26rem; }
+dialog .line { justify-content: space-between; margin-bottom: .6rem; }
+.actions { justify-content: end; margin-top: .5rem; }
+#error, #status { color: #980000; }
+#status { position: fixed; bottom: 0; background: white; }
+@media (max-width: 800px) {
+  header { justify-content: space-between; }
+  .finder { order: 1; flex-basis: 100%; }
+  main { grid-template-columns: 100%; }
+  section { grid-row: 1; }
+  #list { max-height: none; }
+  .row, .step { gap: .2rem; }
+  .pick img { display: none; }
+}

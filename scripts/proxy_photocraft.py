@@ -41,7 +41,8 @@ TYPE_PROFILES = json.loads(
 STAGES = {"Basic": "BASIC", "Stage 1": "STAGE 1", "Stage 2": "STAGE 2"}
 ENERGIES = ("Colorless", "Darkness", "Fighting", "Fire", "Grass", "Lightning", "Metal", "Psychic", "Water")
 FRAME_VARIANTS = {"ex": "ex Border", "Star": "Shining"}
-TEMPLATE_SETS = {f"ex{i}" for i in range(5, 17)}
+# Use the Hidden Legends frame for earlier EX Pokémon too, without e-Reader strips.
+TEMPLATE_SETS = {f"ex{i}" for i in range(1, 17)}
 # EX Ruby & Sapphire to Team Magma vs Team Aqua Trainers share the Hidden
 # Legends Trainer frame (scan overlays of ex1-83, ex3-87, ex4-69 on ex5-92).
 # Not drawn: the e-Reader logo (ex1-ex3) and the Aqua/Magma marks (ex4).
@@ -159,7 +160,10 @@ def template_variant(card, entry):
     modifiers = card.get("weaknesses", []) + card.get("resistances", [])
     costs = {element for move in card.get("attacks", []) for element in move["cost"]}
     costs.update(item["type"] for item in modifiers)
-    if (card["category"] != "Pokemon" or entry["id"] not in TEMPLATE_SETS
+    # The two POP Series 5 Stars share the EX Shining layout.
+    pop_star = (entry["id"] == "pop5" and card["id"] in {"pop5-16", "pop5-17"}
+                and frame == "Shining")
+    if (card["category"] != "Pokemon" or (entry["id"] not in TEMPLATE_SETS and not pop_star)
             or len(types) != 1 or types[0] not in ENERGIES
             or set(subtypes) - {*STAGES, *FRAME_VARIANTS} or len(special) > 1
             or (card["name"].startswith("Dark ") and frame != "regular")
@@ -473,6 +477,10 @@ def fit_native_type(app, layer, profile, *, target=None):
     return app.call("engine.execute", **command("type.edit", layer=layer, move=move))["bounds"]
 
 
+def owner_prefix(title):
+    return next((p for p in TYPE_PROFILES["ownerPrefix"]["prefixes"] if title.startswith(p + " ")), None)
+
+
 def native_header(app, card, frame, title, prefix, face, measurements, element):
     """Fit the selected native header layers from Pokemon.psd."""
     owner = TYPE_PROFILES["ownerPrefix"]
@@ -513,8 +521,13 @@ def native_header(app, card, frame, title, prefix, face, measurements, element):
             params["color"] = color
         app.call("engine.execute", **command("type.setStyle", **params))
     set_id = card["id"].split("-")[0]
-    name = fit_native_type(app, name_id, type_profile("pokemonName", set_id))
-    hp = fit_native_type(app, hp_id, type_profile("pokemonHP", set_id))
+    def header_target(key):
+        if measurements and measurements.get("registeredHeader"):
+            return scan_box_to_template(measurements, measurements[key])
+        return None
+
+    name = fit_native_type(app, name_id, type_profile("pokemonName", set_id), target=header_target("titleInk"))
+    hp = fit_native_type(app, hp_id, type_profile("pokemonHP", set_id), target=header_target("hpInk"))
     limit = hp[0] - NAME_HP_GAP - (SUFFIX_ROOM if frame in FRAME_VARIANTS.values() else 0)
     if name[2] > limit:
         # Condense horizontally about the left edge, as the printed cards do.
@@ -529,8 +542,7 @@ def native_header(app, card, frame, title, prefix, face, measurements, element):
             "type.edit", layer=name_id, move=[name[0] - bounds[0], 0],
         ))["bounds"]
     if measurements:
-        # The header is family geometry, not a per-card fit. A reviewed scan
-        # box only verifies it: a miss over 6 template px is a layout error.
+        # Verify the final ink against the scan for both family and registered headers.
         for label, bounds, key in (("Name", name, "titleInk"), ("HP", hp, "hpInk")):
             target = scan_box_to_template(measurements, measurements[key])
             miss = max(abs(edge - goal) for edge, goal in zip(bounds, target))
@@ -781,7 +793,7 @@ class CardFace:
         self.text("Collector number", f'{card["number"]}/{printed_total(card, entry)}', 655, 999, 17,
                   style="italic", align="right", font="Futura Md BT", color=ink)
         rarity = card.get("rarity")
-        gold = "#be921b" if rarity == "Rare Holo Star" else ink
+        gold = "#be921b" if "Star" in card.get("subtypes", []) else ink
         self.rarity_mark(rarity, 666, 993, 11, gold)
         with Image.open(symbol) as image:
             self.graphic(image, 693, 987, 30, 30)
@@ -922,7 +934,7 @@ def render_trainer(cli, resources, work, card, entry, kind, art, symbol, details
 
 
 def render_proxy(cli, resources, work, card, entry, variant, art, portrait, symbol, dpi, *,
-                 spill, layered=None, measurements=None, energy_symbol=None):
+                 registered_star=False, layered=None, measurements=None, energy_symbol=None):
     stage, frame, element, second = variant
     holon = holon_rule(card)
     if holon and not energy_symbol:
@@ -947,24 +959,20 @@ def render_proxy(cli, resources, work, card, entry, variant, art, portrait, symb
     face.footer(card, entry, symbol)
     overlay = work / "symbols.png"
     art_layer = work / "art.png"
-    art_size = (609, 376) if spill else (631, 396)
-    with Image.open(art) as illustration:
-        illustration = illustration.convert("RGBA")
-        if spill:
-            illustration.resize(face.pixels(art_size), Image.Resampling.LANCZOS).save(art_layer)
-        else:
-            ImageOps.fit(illustration, face.pixels(art_size), method=Image.Resampling.LANCZOS).save(art_layer)
-    if spill:
-        # Map the masked crop at (6, 184) to the same coordinates as the main
-        # illustration crop at (43, 78), then place it above the PSD's art frame.
-        spill_scale = (art_size[0] / 514, art_size[1] / 311)
-        x = 69 + (6 - 43) * spill_scale[0]
-        y = 107 + (184 - 78) * spill_scale[1]
-        with Image.open(spill) as image:
-            w, h = (pixels * factor for pixels, factor in zip(image.size, spill_scale))
-            spill_layer = work / "art-overhang.png"
-            image.resize(face.pixels((w, h)), Image.Resampling.LANCZOS).save(spill_layer)
-        spill_center = (x + w / 2, y + h / 2)
+    if registered_star:
+        from proxy_stars import artwork
+        illustration, foreground, dx, dy = artwork(card["id"])
+        art_size = (609, 376)
+        sx, sy = art_size[0] / illustration.width, art_size[1] / illustration.height
+        illustration.convert("RGBA").resize(face.pixels(art_size), Image.Resampling.LANCZOS).save(art_layer)
+        w, h = foreground.width * sx, foreground.height * sy
+        spill_layer = work / "art-overhang.png"
+        foreground.resize(face.pixels((w, h)), Image.Resampling.LANCZOS).save(spill_layer)
+        spill_center = (69 + dx * sx + w / 2, 107 + dy * sy + h / 2)
+    else:
+        with Image.open(art) as source:
+            ImageOps.fit(source.convert("RGBA"), face.pixels((631, 396)),
+                         method=Image.Resampling.LANCZOS).save(art_layer)
 
     with PhotoCraft(cli, resources, work) as app:
         app.call("doc.open", path="Pokemon.psd")
@@ -972,7 +980,7 @@ def render_proxy(cli, resources, work, card, entry, variant, art, portrait, symb
         if (document["width"], document["height"]) != TEMPLATE_SIZE:
             raise ValueError("Unexpected canvas size in Pokemon.psd.")
         title = face.title_text(card, frame)
-        prefix = next((p for p in TYPE_PROFILES["ownerPrefix"]["prefixes"] if title.startswith(p + " ")), None)
+        prefix = owner_prefix(title)
         steps, texture, top = frame_steps(
             document, stage, frame, element, portrait, face.dark, second, delta=delta_species(card),
             owner=bool(prefix), rocket=card["name"].startswith("Rocket's "), holon=bool(holon),
@@ -983,10 +991,10 @@ def render_proxy(cli, resources, work, card, entry, variant, art, portrait, symb
         steps = [
             resize(size, dpi),
             command("layer.select", layer=texture),
-            place(art_layer, face.pixels((373.5, 295 if spill else 294))),
+            place(art_layer, face.pixels((373.5, 295 if registered_star else 294))),
             command("layer.select", layer=top),
         ]
-        if spill:
+        if registered_star:
             steps.append(place(spill_layer, face.pixels(spill_center)))
         app.apply(steps)
         face.header(card, stage, frame, portrait, right, calibration)

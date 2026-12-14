@@ -74,6 +74,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from proxy import ASSETS, ART, CACHE, PORTRAITS, ROOT, file_id, lookup, read_json  # noqa: E402
 from proxy_photocraft import CARD_MM  # noqa: E402
+from proxy_stars import MASKS as STAR_MASKS, scan_path as star_scan  # noqa: E402
 from proxy_energy import crop_basic_from_scan, crop_special_from_scan  # noqa: E402
 from proxy_holon import crop_symbol as crop_holon_symbol, holon_rule  # noqa: E402
 from scan_registration import estimate_registration  # noqa: E402
@@ -279,13 +280,35 @@ def compare(card, remote):
     return issues
 
 
-def crop(scan, registration, box):
-    """Cut a template-space box out of a scan at the scan's own resolution."""
+def crop(scan, registration, box, *, size=None):
+    """Cut a template-space box at the requested size or native scan resolution."""
     sx, sy, tx, ty = registration
     left, top, right, bottom = box
     source = ((left - tx) / sx, (top - ty) / sy, (right - tx) / sx, (bottom - ty) / sy)
-    size = (round(source[2] - source[0]), round(source[3] - source[1]))
+    size = size or (round(source[2] - source[0]), round(source[3] - source[1]))
     return scan.resize(size, Image.Resampling.LANCZOS, box=source)
+
+
+def frame_registration(scan, category, cid):
+    sx, sy, tx, ty = estimate_registration(scan, category)
+    if category == "Pokemon" and cid.partition("-")[0] in {"ex1", "ex2", "ex3"}:
+        # An e-Reader footer can pull the fit up by ~15px, cutting off
+        # both the illustration and the evolution portrait. Preserve the
+        # detected top edge and use the median axis ratio of these scans
+        # (1.027 at 600x825) only for outliers beyond the normal range.
+        aspect = (scan.width / scan.height) / (600 / 825)
+        if sy > sx * aspect * 1.05:
+            top = (ART_BOX[category][1] - ty) / sy
+            sy = sx * aspect * 1.027
+            ty = ART_BOX[category][1] - top * sy
+    return sx, sy, tx, ty
+
+
+def illustration_crop(scan, registration, card):
+    """Map the registered window straight to the print grid, preserving both axes."""
+    box = ART_BOX[card["category"]]
+    size = (round((box[2] - box[0]) * 1488 / 747), round((box[3] - box[1]) * 2079 / 1038))
+    return crop(scan, registration, box, size=size)
 
 
 def use_supplied(item, keys):
@@ -379,7 +402,7 @@ def prepare(line, out):
         return item
     with Image.open(scan_path) as source:
         scan = source.convert("RGB")
-    registration = estimate_registration(scan, card["category"])
+    registration = frame_registration(scan, card["category"], cid)
     item["registration"] = [round(v, 4) for v in registration]
     raw = IMAGES / "raw"
     bundled = ASSETS / "art" / ART.get(cid, f"{cid}.png")
@@ -387,8 +410,11 @@ def prepare(line, out):
     if bundled.is_file():
         shutil.copyfile(bundled, art)  # so the bundled art can be upscaled too
     else:
-        crop(scan, registration, ART_BOX[card["category"]]).save(art)
-        item["art"] = str(art)
+        illustration_crop(scan, registration, card).save(art)
+        # For a registered Star the renderer needs the full source window,
+        # including the parts outside the frame. use_supplied still wins.
+        if cid not in STAR_MASKS or not star_scan(cid).is_file():
+            item["art"] = str(art)
     if holon_rule(card):
         # A Holon's Pokémon prints its provided Energy in a capsule on its rule box.
         symbol = raw / IMAGE_NAMES["energy_symbol"].format(iid)

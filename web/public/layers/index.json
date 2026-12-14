@@ -1,0 +1,310 @@
+{
+  "trainer-base": [
+    2,
+    0
+  ],
+  "trainer-frame": [
+    0,
+    0
+  ],
+  "trainer-rocket": [
+    166,
+    1777
+  ],
+  "trainer-holon": [
+    91,
+    1019
+  ],
+  "energy-base": [
+    65,
+    62
+  ],
+  "energy-frame": [
+    0,
+    0
+  ],
+  "energy-panel": [
+    59,
+    1424
+  ],
+  "energy-rules": [
+    59,
+    1424
+  ],
+  "wash-Colorless": [
+    63,
+    58
+  ],
+  "texture-Colorless": [
+    63,
+    62
+  ],
+  "type-Colorless": [
+    1278,
+    74
+  ],
+  "wash-Darkness": [
+    63,
+    58
+  ],
+  "texture-Darkness": [
+    65,
+    62
+  ],
+  "type-Darkness": [
+    1280,
+    76
+  ],
+  "metal-Darkness": [
+    58,
+    56
+  ],
+  "wash-Fighting": [
+    63,
+    58
+  ],
+  "texture-Fighting": [
+    65,
+    62
+  ],
+  "type-Fighting": [
+    1278,
+    74
+  ],
+  "metal-Fighting": [
+    58,
+    56
+  ],
+  "darkness-Fighting": [
+    65,
+    62
+  ],
+  "wash-Fire": [
+    63,
+    58
+  ],
+  "texture-Fire": [
+    63,
+    60
+  ],
+  "type-Fire": [
+    1280,
+    76
+  ],
+  "metal-Fire": [
+    58,
+    56
+  ],
+  "darkness-Fire": [
+    63,
+    60
+  ],
+  "wash-Grass": [
+    63,
+    58
+  ],
+  "texture-Grass": [
+    65,
+    60
+  ],
+  "type-Grass": [
+    1280,
+    76
+  ],
+  "metal-Grass": [
+    58,
+    56
+  ],
+  "darkness-Grass": [
+    65,
+    60
+  ],
+  "wash-Lightning": [
+    63,
+    58
+  ],
+  "texture-Lightning": [
+    65,
+    58
+  ],
+  "type-Lightning": [
+    1280,
+    76
+  ],
+  "metal-Lightning": [
+    58,
+    56
+  ],
+  "darkness-Lightning": [
+    65,
+    58
+  ],
+  "wash-Metal": [
+    61,
+    56
+  ],
+  "texture-Metal": [
+    58,
+    56
+  ],
+  "type-Metal": [
+    1280,
+    76
+  ],
+  "wash-Psychic": [
+    63,
+    58
+  ],
+  "texture-Psychic": [
+    65,
+    58
+  ],
+  "type-Psychic": [
+    1278,
+    74
+  ],
+  "metal-Psychic": [
+    58,
+    56
+  ],
+  "darkness-Psychic": [
+    65,
+    58
+  ],
+  "wash-Water": [
+    63,
+    58
+  ],
+  "texture-Water": [
+    65,
+    62
+  ],
+  "type-Water": [
+    1278,
+    74
+  ],
+  "metal-Water": [
+    58,
+    56
+  ],
+  "darkness-Water": [
+    65,
+    62
+  ],
+  "yellow": [
+    0,
+    0
+  ],
+  "artbox": [
+    103,
+    192
+  ],
+  "shining-artbox": [
+    103,
+    192
+  ],
+  "holon": [
+    178,
+    1496
+  ],
+  "rocket": [
+    1227,
+    1723
+  ],
+  "circle": [
+    57,
+    915
+  ],
+  "name-trim": [
+    65,
+    190
+  ],
+  "ex": [
+    0,
+    0
+  ],
+  "stage0": [
+    79,
+    967
+  ],
+  "bar0": [
+    344,
+    987
+  ],
+  "stage1": [
+    63,
+    58
+  ],
+  "bar1": [
+    499,
+    987
+  ],
+  "stage2": [
+    60,
+    58
+  ],
+  "bar2": [
+    499,
+    987
+  ],
+  "stage3": [
+    62,
+    58
+  ],
+  "delta-ex": [
+    0,
+    0
+  ],
+  "delta-stage0": [
+    65,
+    122
+  ],
+  "delta-bar0": [
+    344,
+    987
+  ],
+  "delta-stage1": [
+    63,
+    58
+  ],
+  "delta-bar1": [
+    499,
+    987
+  ],
+  "delta-stage2": [
+    60,
+    58
+  ],
+  "delta-bar2": [
+    499,
+    987
+  ],
+  "delta-stage3": [
+    0,
+    0
+  ],
+  "wash-darkness-Fighting": [
+    63,
+    58
+  ],
+  "wash-darkness-Fire": [
+    63,
+    58
+  ],
+  "wash-darkness-Grass": [
+    63,
+    58
+  ],
+  "wash-darkness-Lightning": [
+    63,
+    58
+  ],
+  "wash-darkness-Psychic": [
+    63,
+    58
+  ],
+  "wash-darkness-Water": [
+    63,
+    58
+  ]
+}

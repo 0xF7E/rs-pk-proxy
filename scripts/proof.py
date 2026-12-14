@@ -10,10 +10,9 @@ from statistics import median
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from deck import ART_BOX, PORTRAIT_BOX, crop
+from deck import PORTRAIT_BOX, crop, frame_registration, illustration_crop
 from proxy_energy import crop_basic_from_scan, crop_special_from_scan
 from proxy_holon import crop_symbol as crop_holon_symbol, holon_rule
-from scan_registration import estimate_registration
 from proxy import ASSETS, ROOT
 from proxy_runtime import font_source
 
@@ -38,6 +37,14 @@ EXAMPLES = (
 # The first set has measured body boxes. These exercise the generated layouts
 # with independent scan crops, even when the checkout has personal overrides.
 FRAME_EXAMPLES = (
+    ("Lapras ex (RS 99)", "Lapras ex", "ex1-99"),
+    ("ex2-5", "Flareon", "ex2-5"),
+    ("ex3-10", "Salamence", "ex3-10"),
+    ("ex4-9", "Team Magma's Groudon", "ex4-9"),
+    ("Gengar ex (RG 108)", "Gengar ex", "ex6-108"),
+    ("pop5-16", "Espeon Star", "pop5-16"),
+    ("pop5-17", "Umbreon Star", "pop5-17"),
+    ("Latias (DX 105)", "Latias Star", "ex8-105"),
     ("Dark Electrode (TRR 4)", "Dark Electrode", "ex7-4"),
     ("Dark Hypno (TRR 6)", "Dark Hypno", "ex7-6"),
     ("Dark Steelix (TRR 10)", "Dark Steelix", "ex7-10"),
@@ -113,8 +120,12 @@ def frame_inputs(card, work):
     else:
         with Image.open(path) as source:
             scan = source.convert("RGB")
-        registration = estimate_registration(scan, "Pokemon")
-        crop(scan, registration, ART_BOX["Pokemon"]).save(art)
+        registration = frame_registration(scan, "Pokemon", cid)
+        if "Star" in card.get("subtypes", []):
+            # Use the registered art and foreground, as in the browser.
+            args = []
+        else:
+            illustration_crop(scan, registration, card).save(art)
         if card.get("evolvesFrom"):
             portrait = work / "portrait.png"
             crop(scan, registration, PORTRAIT_BOX).save(portrait)

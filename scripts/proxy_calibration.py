@@ -2,7 +2,7 @@
 
 import json
 import statistics
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Optional
 
@@ -29,6 +29,46 @@ class InkTarget:
     # A virtual (unmeasured) paragraph's last line has a predicted natural
     # width. Its right edge follows the shared horizontal scale, not the box.
     natural: bool = False
+
+
+# Fractions of digit height, measured from the English scans. The 14-unit
+# suffix column follows 31-unit digits. Plus and times sit on the baseline,
+# while the short dash sits about a third of the way up.
+DAMAGE_MARKS = {
+    "+": (0.39, 0.39, 0.0),
+    "×": (0.43, 0.43, 0.0),
+    "-": (0.24, 0.11, 0.28),
+}
+
+
+def damage_mark(text):
+    if not text[:-1].isdigit():
+        return None
+    symbol = {"x": "×", "−": "-"}.get(text[-1], text[-1])
+    if symbol not in DAMAGE_MARKS:
+        return None
+    width, height, lift = DAMAGE_MARKS[symbol]
+    # Gengar ex has a two-pixel gap at 600 × 825. Put the spare width
+    # before the plus, keeping its outer edge on the guide.
+    return dict(symbol=symbol, reserve=0.45, width=width, height=height, lift=lift,
+                bold=symbol == "+", inset=0 if symbol == "+" else (0.45 - width) / 2)
+
+
+def ink_parts(target):
+    """Fit the digits and the modifier independently inside the damage box."""
+    mark = damage_mark(target.text) if target.label.endswith(" damage") else None
+    if not mark:
+        yield target
+        return
+    left, top, right, bottom = target.box
+    h = bottom - top
+    end = right - h * mark["reserve"]
+    x = right - h * (mark["inset"] + mark["width"])
+    y = bottom - h * mark["lift"]
+    yield replace(target, text=target.text[:-1], box=(left, top, end, bottom))
+    yield replace(target, label=target.label + " modifier", text=mark["symbol"],
+                  style="bold" if mark["bold"] else target.style,
+                  box=(x, y - h * mark["height"], x + h * mark["width"], y))
 
 
 def registration(profile):
@@ -186,7 +226,8 @@ class BodyCalibration:
 
     def render(self, app):
         tolerance = max(2, self.extent(1.5, 0)[0])
-        fitted = [(target, *self.fit(app, target, tolerance)) for target in self.targets]
+        fitted = [(target, *self.fit(app, target, tolerance)) for line in self.targets
+                  for target in ink_parts(line)]
         # A printed paragraph has one size and one horizontal scale. Justified
         # lines reach the right margin by wider word spaces, not wider
         # letters. The least-stretched line shows the natural setting.
@@ -208,6 +249,10 @@ class BodyCalibration:
 
     def fit(self, app, target, tolerance):
         """Create one line and fit its size and horizontal scale to its box."""
+        # A normal line tolerance can absorb a quarter of a small mark.
+        # Fit it to one output pixel so repeated signs have the same weight.
+        if target.label.endswith(" damage modifier"):
+            tolerance = min(tolerance, 1)
         display, _ = self.display_text(target.text)
         left, top, right, bottom = target.box
         sx, sy = self.face.scale
@@ -255,7 +300,9 @@ class BodyCalibration:
         info = app.call("engine.execute", command="type.info", params={"layer": layer_id})
         em = size * info["pxPerPt"]
         tracking = 0.0
-        for _ in range(2):
+        # Condensed lines with inline symbols can need more than two passes
+        # because PhotoCraft also scales the space tracking horizontally.
+        for _ in range(5):
             x0, _, x1, _, _ = self.ink_extent(app, layer_id)
             extra = (target.box[2] - target.box[0]) - (x1 - x0)
             if abs(extra) < 0.5:

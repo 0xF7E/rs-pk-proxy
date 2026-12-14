@@ -20,3 +20,9 @@ card_images_*/
 /Make Proxies.app/
 /fonts/*
 !/fonts/README.md
+/web/dist/
+/web/dist-test/
+/web/public/fonts/
+/web/public/library/
+/web/.site/
+/web/public/cards/
